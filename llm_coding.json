@@ -1,29 +1,219 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T01:42:22.283870",
+ "generated_at": "2026-11-29T10:59:32.386451",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 1,
- "n_coded": 1,
- "n_relevant": 0,
+ "n_articles": 26,
+ "n_coded": 26,
+ "n_relevant": 3,
  "stats": {
-  "api_calls": 1,
+  "api_calls": 25,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 0,
-  "input_uncached": 240,
+  "cache_read": 282288,
+  "input_uncached": 5030,
   "folded": 0
  },
  "articles": {
+  "https://economictimes.indiatimes.com/news/international/world-news/south-korea-spy-agency-denies-offering-china-intel-on-taiwan/articleshow/136258486.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "South Korea spy agency denies offering China intel on Taiwan - The Economic Times"
+  },
+  "https://www.ddaily.co.kr:443/page/view/2026112909023807146": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "HBM4·파운드리 승진자 몰아준 삼성 인사… 젠슨 황 복귀 속 美 대중 규제 변수 부상 [위클리반도체] - 디지털데일리"
+  },
+  "https://www.ddaily.co.kr:443/page/view/2026112909582414310": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "현대차그룹, 美 모하비 사막서 3540만㎞ 달렸다…미래차 검증 확대 - 디지털데일리"
+  },
+  "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-denies-taiwan-intelligence-bargain-with-china-over-detained-agents/articleshow/136259812.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "South Korea denies Taiwan intelligence bargain with China over detained agents - The Times of India"
+  },
+  "https://www.politika.rs/scc/clanak/807256/kim-dzong-un-mogao-bi-pocetkom-decembra-da-poseti-kinu": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Ким Џонг Ун могао би почетком децембра да посети Кину"
+  },
+  "https://www.asiaone.com:443/asia/south-koreas-lee-says-north-korea-china-summit-hard-predict-though-desirable": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable, Asia News - AsiaOne"
+  },
+  "https://gds.it/articoli/mondo/2026/11/29/lintelligence-di-seul-monitora-una-possibile-visita-di-kim-in-cina-33202741-9992-428e-b858-411192288d6b/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 8,
+   "title": "L'intelligence di Seul monitora una possibile visita di Kim in Cina - Giornale di Sicilia"
+  },
+  "https://english.hani.co.kr/arti/english_edition/e_northkorea/438299.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "South Korean government impeded Russian team's Cheonan investigation: Donald Gregg"
+  },
+  "https://www.koreaherald.com/article/10952894": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Could Xi bring Kim and Trump back to the table? - The Korea Herald"
+  },
+  "https://www.fnnews.com/news/202611260754357239": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "[단독] 서울집 경매 10건 중 4건 외지인 낙찰…대구서도 올라왔다 - 파이낸셜뉴스"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02040166645650640&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "美 광주 팹 견제에 李 “할 일 하면 된다”…中경제협력은 \"실력\"(종합)"
+  },
+  "https://www.koreaherald.com/article/10952871": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Hyundai Glovis deploys world’s largest vehicle carrier - The Korea Herald"
+  },
+  "https://www.rfj.ch/rfj/Actualite/economie/20261129-Seoul-dement-avoir-propose-a-Pekin-des-elements-sur-Taiwan.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Séoul dément avoir proposé à Pékin des éléments sur Taïwan - RFJ votre radio régionale"
+  },
+  "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-makes-deepwater-oil-exploration-more-attractive-to-foreign-players-scraps-revenue-share-bidding/articleshow/136259322.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Ultra-deepwater oil blocks: India woos global oil companies with revised deepwater auction rules; drops revenue sharing - The Economic Times"
+  },
+  "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Samsung robot launch: Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know - The Economic Times"
+  },
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/11/29/south-korea-s-lee-says-north-korea-china-summit-hard-to-predict-though-desirable": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "South Korea’s Lee says North Korea-China summit hard to predict, though desirable - Internazionale"
+  },
   "https://www.hankookilbo.com/news/article/A2026112908370004122": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
    "title": "12월 초 북중 정상회담 급부상…단둥 철로 가림막에 방중 관측-국제ㅣ한국일보"
+  },
+  "https://www.heraldk.com/article/2026112817020831149": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "김정은 ‘방중’ 루트에 가림막 쳐졌다…12월 북중 정상회담 정황 속속 포착 - 헤럴드경제 미주판"
+  },
+  "https://www.fnnews.com/news/202611291133237148": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "\"김정은·시진핑, 12월 회담 가능성\"…압록강변 호텔 예약 중단 - 파이낸셜뉴스"
+  },
+  "https://www.munhwa.com:443/article/11634840": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "“조폭특검 300명…‘공소취소’ 쇠파이프 휘두를 것” 장동혁의 말 | 문화일보"
+  },
+  "https://www.yna.co.kr/view/AKR20261129024900073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "한일경제계, 양국의회에 출입국·결제 간소화 등 협력 과제 건의 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261129045900001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261129034000504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "전문가들 \"김정은 방중 이유 충분\"…북미 징검다리 역할엔 견해차 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261129004000001": {
+   "tags": {
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[일문일답] 趙의장 \"한일미래대화 복원…높아진 韓 위상 확인\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261128051900030": {
+   "tags": {
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[게시판] 2차 한일 농업정책 담당관 교류회 한국서 개최 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261129003900001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\" | 연합뉴스"
   }
  }
 }
