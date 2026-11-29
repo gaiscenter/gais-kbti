@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "prompt_version": 3,
-  "saved_at": "2026-11-29T10:57:47.253316",
+  "saved_at": "2026-11-29T19:34:39.354183",
   "entries": {
     "https://www.hankookilbo.com/news/article/A2026112908370004122|046|pos": {
       "ok": false,
@@ -2031,6 +2031,496 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 예 — 북한의 군사력 증강(신형 구축함 건조·배치, 미사일·어뢰 시험)이 남한과 미국의 안보에 직접적인 위협을 가하는 행위로서 한반도 간 사건이 명확히 다루어지고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 군사 위협 증대, 핵 무기 운반 능력 강화, 안보 도전 가중을 다루는 명백히 부정적·갈등적 내용이나, GoldsteinScale +0.4는 협력적·긍정적 상호작용을 "
+      }
+    },
+    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003287387&PAGE_CD=N0002&CMPT_CD=M0112|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "이기인도 용인으로...천하람은 두고 경기남부 집결하는 개혁신당",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 내 정당(개혁신당)의 경기남부 지역 집결 활동을 다루고 있으며, 한국과 북한 간 국가급 행위자의 상호작용이 아닌 국내 정치 뉴스입니다. 조건2: 아니오 — 기사 내용은 국내 정당의 지역 활동 관련 정치 뉴스로, 한-북 간 협력이나 우호적 상호작용과 무관합니다. 최종: 아니오"
+      }
+    },
+    "https://www.skai.gr/news/world/pos-o-kim-giongk-oun-katafernei-na-agnoei-ton-tramp-kai-na-anaptyssei-to-pyriniko-oplostas|100|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Πώς ο Κιμ Γιονγκ Ουν καταφέρνει να αγνοεί τον Τραμπ και να επεκτείνει το πυρηνικό οπλοστάσιο της Β. Κορέας",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국(트럼프)과 북한(김정은) 간의 외교적 접촉 시도이며, 한국은 전혀 등장하지 않습니다. 조건2: 예 — 북한의 거부·침묵·무시와 핵무기 확장이라는 내용이 \"갈등적/부정적\" 논조와 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 한국-북한 간 사건이 아니므로 조건3 검토 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.thenews.com.pk/latest/1425263-kim-jong-un-vows-expansion-of-north-koreas-nuclear-weapons-deployment-amid-us-tensions|012|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Jong Un vows expansion of North Korea's nuclear weapons deployment amid US tensions",
+      "text_len": 1393,
+      "paragraph_1": "Kim Jong Un defended the country's nuclear expansion by accusing the US and its allies of increasing military threats in the region",
+      "paragraph_2": "North Korean leader Kim Jong Un has called for the wider deployment of tactical nuclear weapons as the country expands its nuclear production capabilities amid rising tensions with the United States and South Korea.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 예 — 북한의 핵무기 전술 배치 확대는 한국의 안보에 직접 겨냥된 행위이며, 한국 국방부가 \"평양의 계획에 대한 우려를 표명\"하고 \"유엔 결의 준수를 촉구\"한 것으로 보아 한국-북한 간 직접적인 사건입니다. 조건2: 예 — 북한의 핵무기 전술 배치 확대 의도, 전쟁 선포 경고, 미국-한국 연합의 위협 비난이라는 기사의 실제 내용이 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 아니오"
+      }
+    },
+    "https://www.yakimaherald.com/news/nation_and_world/world/south-korea-lets-a-north-korean-fisherman-resettle-in-south-and-returns-six-others/article_7a7844ae-42e3-5e0d-902a-0817b82a4a8b.html|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea lets a North Korean fisherman resettle in South and returns six others | World | yakimaherald.com",
+      "text_len": 2232,
+      "paragraph_1": "SEOUL, South Korea (AP) — Seoul said Friday that one of seven North Koreans rescued off a fishing boat drifting near a South Korean island earlier this month chose to resettle in the South.",
+      "paragraph_2": "South Korea's Unification Ministry said it let the six others return to North Korea aboard their boat across the Koreas’ eastern maritime border Friday morning.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 북한 어선 7명의 구조 및 귀환 사건으로, 한국과 북한 정부 간의 직접적인 국가급 행위(군사행동, 위협, 정책 결정 등)가 아니라 개별 난민/탈북자 처리라는 인도적 차원의 사건입니다. 조건2: 예 — 기사의 실제 논조는 한국이 북한 주민을 인도적으로 구조하고 본인의 선택을 존중하여 귀환 또는 정착을 허용한 것으로 긍정적이며, GoldsteinScale +2.8("
+      }
+    },
+    "https://english.hani.co.kr/arti/english_edition/e_northkorea/438299.html|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korean government impeded Russian team's Cheonan investigation: Donald Gregg",
+      "text_len": 2500,
+      "paragraph_1": "By Kwon Tae-ho, Washington correspondent",
+      "paragraph_2": "WASHINGTON — Former Korea Society chairman and former United States Ambassador to South Korea Donald Gregg, who raised doubts about the South Korean government's Cheonan investigation findings in a piece for the International Herald Tribune, claims that the South Korean government impeded an investigation by a Russian team of experts. In a telephone interview with the Hankyoreh on Friday, Gregg said that the South Korean government “must remove all doubts by announcing in detail the findings of the Joint Investigation Group” (JIG). In his International Herald Tribune contribution Wednesday, Gregg wrote that the Russian team \"concluded that [the Cheonan's] sinking was more likely due to a mine than to a torpedo.\"",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 천안함 침몰 조사에 대한 한국 정부의 대응과 러시아·중국 조사팀의 접근 제한에 관한 것으로, 한국과 중국 간의 직접적인 국가 행위(위협, 무력시위, 영공·영해 침범 등)가 아니라 제3국(러시아)을 통한 간접적 언급일 뿐입니다. 조건2: 예 — 한국 정부가 조사팀의 접근을 제한했다는 비판적 내용이 기사의 핵심이므로, 부정적 논조와 일치합니다. 조건3: 아"
+      }
+    },
+    "https://www.rbc.ru/politics/29/11/2026/6b0be7fe6dec7e10aee15110|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Лидер КНДР Ким Чен Ын может встретиться с председателем КНР Си Цзиньпином в Китае в начале декабря — Kyodo — РБК",
+      "text_len": 2500,
+      "paragraph_1": "О признаках подготовки к встрече, в частности, свидетельствует появление в Даньдуне вокруг соединяющей Северную Корею и Китай железной дороги строительных защитных экранов, пишет Kyodo",
+      "paragraph_2": "Си Цзиньпин и Ким Чен Ын\n(Фото: Xie Huanchi / XinHua / Global Look Press)",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한-중국 간 정상회담 가능성을 주로 다루고 있으며, 남한은 제3자로서 이 사건을 관찰하고 평가하는 입장만 제시하고 있어 남한-북한 간의 직접적인 국가급 행위 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 대상은 북한-중국 외교 관계(정상회담)이므로 GDELT 분류의 \"NORTH KOREA -> SOUTH KOREA\" 방향 자체가 적절하지 않습니다. 최종: 아니"
+      }
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea shows off new 'Fountain of Wisdom' AI chatbot — homegrown LLM bans socio-political queries and warns users they are 'fully responsible' for consequences | Tom's Hardware",
+      "text_len": 2500,
+      "paragraph_1": "A chatbot called “AI Service System 1.0, Fountain of Wisdom” has been shown off during the National Exhibition of IT Successes in Pyongyang, Democratic People’s Republic of Korea, or North Korea. According to U.S.-based think tank 38 North , the hermit kingdom revealed the project during its annual IT exhibition, held between October 19 and 30, 2026, in the capital. The large language model (LLM) was reportedly developed by the AI Technology Research Institute, formerly called the Faculty of Information Science, at Kim Il Sung University in Pyongyang, in cooperation with Phurunhanul Trading Co., which also sells smartphones in the country.",
+      "paragraph_2": "The banner proudly declares it as “Development of our style generative AI model,” with “our style” often denoting an indigenously developed product. Nevertheless, it remains unclear whether North Korea somehow developed and trained its own AI model, fine-tuned an open-source model and trained it using its own data, built a retrieval system from approved sources, or is simply using an existing prompt-engineered model. However, it’s widely known that Pyongyang has close ties to Beijing, so it’s plausible that it accomplished this with assistance from Chinese AI companies.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 AI 챗봇 개발 및 공개라는 북한 국내 기술 사건을 다루고 있으며, 한국-북한 두 국가 간의 직접적인 상호작용(군사행동, 위협, 영토 침범 등)이나 한쪽이 다른 쪽을 겨냥한 행위가 전혀 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.leparisien.fr/international/ukraine/plus-de-700-000-soldats-russes-morts-en-ukraine-le-kremlin-suggere-de-ne-pas-preter-attention-a-cette-estimation-25-11-2026-YLW3LAJAXJACZGQTLYC73VTWXU.php|072|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Plus de 700 000 soldats russes morts en Ukraine ? Le Kremlin suggère « de ne pas prêter attention » à cette estimation",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 러시아-우크라이나 전쟁에서의 러시아 군사 사상자 추정치에 관한 것이며, 한국과 러시아 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 러시아의 군사적 손실에 관한 부정적/갈등적 내용이므로 긍정적 코드(GoldsteinScale +8.3)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://article.wn.com/view/2026/11/24/South_Korea_says_several_Russian_aircraft_flew_into_its_air__d/|151|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "South Korea says several Russian aircraft flew into its air defense zone",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 러시아 항공기가 한국의 방공식별구역(ADIZ)에 침입한 사건으로, 한국의 안보에 직접 영향을 주는 한-러 양국 간의 직접적인 사건입니다. 조건2: 예 — 영공 침범은 명백한 갈등적·부정적 행위이며, 기사의 논조도 한국이 \"문제 제기\"하는 형태로 부정적 톤을 유지하고 있습니다. 조건3: 예 — 부정적 논조는 러시아의 일방적 행위(영공 침범)에서 비롯되었으며, 한국(코딩된 당사자"
+      }
+    },
+    "https://www.express.co.uk/news/world/2268724/south-korea-scrambles-fighter-jets-russia|151|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea scrambles fighter jets as Russian planes swarm airspace - WW3 fears explode",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 예 — 한국이 러시아 군용기의 영공 침범에 대응하여 전투기를 출동시킨 사건으로, 한국과 러시아 두 국가 간의 직접적인 안보 충돌 사건입니다. 조건2: 예 — 기사 제목과 내용이 러시아 군용기의 영공 침입과 한국의 대응을 다루고 있으며, 이는 명백한 갈등적·부정적 사건으로 GoldsteinScale -7.2 점수와 일치합니다. 조건3: 아니오 — 기사의 부정적 논조가 한국과 러시아 사"
+      }
+    },
+    "https://www.themoscowtimes.com/2026/11/24/south-korea-says-russian-military-planes-entered-its-air-defense-zone-a94358|112|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "South Korea Says Russian Military Planes Entered Its Air Defense Zone",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 한국이 러시아 군용기의 방공식별구역 진입을 보도한 것으로, 한국과 러시아 두 국가 간의 영공/영해 침범 사건을 직접 다루고 있습니다. 조건2: 예 — 러시아 군용기의 영공 침범이라는 실질적 갈등 행위를 보도한 것으로, 부정적 코드와 논조가 일치합니다. 조건3: 예 — 부정적 논조는 러시아의 일방적 행위(영공 침범)에서 비롯된 것이며, 한국의 주장/보도이므로 두 나라 중 당사자"
+      }
+    },
+    "https://www.thehindu.com/education/schools/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Why India’s research ambitions need to begin in school - The Hindu",
+      "text_len": 2033,
+      "paragraph_1": "You don’t have any Active Subscription.",
+      "paragraph_2": "Subscribed with another email? Logout and Login with that one.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 인도의 연구개발 투자에 관한 교육 논평이며, 한국과 중국은 R&D 투자 비율의 비교 사례로만 언급되어 있고, 한국-중국 간 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "http://www.newstomato.com/ReadNews.aspx?no=1322002|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "관세율 15% 유지에 ‘안도’…해외 생산기지 관세율 ‘근심’",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 관세 정책이 한국 기업들에 미치는 경제적 영향을 다루고 있으나, 한국 정부와 미국 정부 간의 직접적인 국가 간 사건(협상, 성명, 정책 결정 등)이 아니라 한국 기업들의 경제적 반응을 보도하는 것으로, 양국 정부 간의 직접적인 상호작용이 명확하지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 관세 인상에 대한 \"근심\"과 \"안도\" 등 불확실성과 경제적 부담"
+      }
+    },
+    "https://wiadomosci.onet.pl/swiat/kim-naciska-na-rozwoj-broni-atomowej-odwiedzil-tajne-placowki-jadrowe/msy6f6c|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Dzong Un wzywa do rozbudowy arsenału atomowego. Odwiedził tajne obiekty jądrowe",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 핵무기 개발에 관한 내용이며, 미국과 남한 사이의 직접적인 상호작용이나 한쪽이 다른 쪽을 겨냥한 행위를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조(북한의 핵 위협 증대)는 갈등적·위협적이므로, GoldsteinScale +7.0(협력적/긍정적)이라는 점수와 완전히 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.makeuseof.com/phone-signal-bars-lying-to-you/|172|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Your phone's signal bars are lying to you, and I have the numbers to prove it",
+      "text_len": 2500,
+      "paragraph_1": "When a website doesn't load or a text doesn't send, the first thing I check is my phone's signal bars. Puzzlingly, I encounter situations where my phone is showing multiple signal bars, but I clearly can't connect to the internet. The explanation is simpler than you might think: your phone's signal bars aren't an accurate representation of your current signal strength . There isn't a universal standard used to convert real-time signal strength into the tiny, glanceable icon in our status bars.",
+      "paragraph_2": "As a result, multiple phones connected to the same network with identical signal strength might show a different number of signal bars. Apple, Google, and Samsung all calculate signal bars differently, working with cellular carriers. This means that one bar might actually beat four — and there's a way to check how your phone's signal bars correlate to its actual radio strength.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 휴대폰 신호 표시 방식에 대한 기술 설명 기사일 뿐, 한국과 미국(또는 한국-미국) 간의 국가급 행위나 안보 관련 사건을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 기술적·중립적이며, Samsung, Apple, Google의 신호 표시 계산 방식 차이를 객관적으로 설명하는 것으로 갈등적이거나 부정적이지 않습니다. 조건3: 아니오 — 국가 간 행"
+      }
+    },
+    "https://www.hurriyetdailynews.com/south-korea-denies-offering-china-intel-on-taiwan-229951|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea denies offering China intel on Taiwan - World News",
+      "text_len": 2371,
+      "paragraph_1": "People gather to watch election results near the campaign headquarters of Democratic Progressive Party (DPP) Taipei mayoral candidate Puma Shen in Taipei on November 28, 2026. (AFP Photo)",
+      "paragraph_2": "South Korea ’s spy agency denied on Nov. 29 that it had offered to provide China with intelligence on Taiwan in exchange for the release of a South Korean held by Beijing.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 국정원이 중국에 억류된 한국인 석방을 위해 협상하는 과정에서 제기된 주장(타이완 정보 제공 제의)을 다루고 있으나, 이는 국가 간 직접적인 군사행동·위협·무력시위가 아니라 외교적 협상 사건이며, 나아가 기사의 주요 내용은 한국이 그러한 제의를 했다는 주장을 \"부인\"하는 것입니다. 조건2: 아니오 — 기사의 실제 논조는 한국 국정원이 혐의를 명확히 부인하고 협상"
+      }
+    },
+    "https://www.busan.com/view/busan/view.php?code=2026112915301662477|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "김정은 방중 임박 징후 곳곳서 포착… 북미 대화 징검다리 되나 - 부산일보",
+      "text_len": 2500,
+      "paragraph_1": "김정은 방중 임박 징후 곳곳서 포착… 북미 대화 징검다리 되나",
+      "paragraph_2": "단둥 철도 가림막·호텔 예약 중단 내달 초 북중 정상회담 가능성 급부상 북미 대화 조건, 시진핑에 전달할 듯",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 행위자는 북한(김정은)과 중국(시진핑)이며, 한국은 \"정부도 관련 동향을 예의주시하고 있다\"는 수동적 관찰자 역할만 하고 있어 한국-중국 간 직접적인 국가 행위가 아닙니다. 조건2: 예 — 북중 정상회담 추진, 외교 채널 확대, 대화 중재 역할 등 협력적이고 우호적인 내용으로 긍정적 Goldstein Scale(+7.0)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.svoboda.org/a/osj-agressorov-kak-voyna-v-ukraine-pomogaet-protivnikam-zapada/33906933.html|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "\"Ось агрессоров\". Как война в Украине помогает противникам Запада",
+      "text_len": 2500,
+      "paragraph_1": "Эта ссылка открывает доступ даже там, где сайт заблокирован. \nНажмите, чтобы скопировать в буфер обмена",
+      "paragraph_2": "Американский контр-адмирал в отставке Марк Монтгомери предупреждает, что Россия, Китай, Иран и Северная Корея всё активнее координируют свои военные, технологические и экономические усилия, чтобы бросить вызов Западу по нескольким направлениям.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 러시아-우크라이나 전쟁, 미국의 Starshield 시스템, 러시아의 유럽 대상 하이브리드 작전을 다루고 있으며, 중국과 한국 간의 직접적인 국가급 행위나 사건을 전혀 다루지 않습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
+      }
+    },
+    "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-denies-taiwan-intelligence-bargain-with-china-over-detained-agents/articleshow/136259812.cms|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea denies Taiwan intelligence bargain with China over detained agents",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 한국-중국 간 직접적인 국가급 행위가 존재하는지 확인할 수 없으며, 제목만으로는 한국이 중국을 대상으로 한 행위(또는 그 반대)가 명확하지 않습니다. 조건2: 아니오 — 기사 본문이 제공되지 않아 실제 논조를 확인할 수 없습니다. 조건3: 아니오 — 기사 본문이 제공되지 않아 부정적 논조의 출처(두 나라 간 행위 자체인지 제3자 반응인지)를 판단"
+      }
+    },
+    "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - CNA",
+      "text_len": 2500,
+      "paragraph_1": "President Lee Jae Myung added that South Korea had intelligence suggesting Kim could visit China, but such a trip had not been confirmed.",
+      "paragraph_2": "South Korean President Lee Jae-myung attends a welcome banquet for the Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting at the Shenzhen International Communication Center in Shenzhen, Guangdong province, China on Nov 18, 2026. (File photo: Pool via Reuters/Maxim Shemetov)",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한-중국 정상회담 가능성에 대한 한국 대통령의 평가이며, 한국과 북한 간의 직접적인 군사행동, 위협, 무력시위 등 상호작용을 다루지 않고 있습니다. 조건2: 해당 없음 — 조건1이 충족되지 않아 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.freemalaysiatoday.com/category/world/2026/11/29/south-korea-s-lee-says-north-korea-china-summit-hard-to-predict-though-desirable|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea’s Lee says North Korea-China summit hard to predict, though desirable | FMT",
+      "text_len": 2412,
+      "paragraph_1": "“There are so many variables, and it is not a situation that can be reliably predicted,” Lee was quoted as saying to the presidential press corps while hiking on a mountain in Seoul.",
+      "paragraph_2": "Lee also said South Korea would play whatever role it could and that easing tensions between the two Koreas was important, the report said.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한-중국 정상회담 가능성과 북한의 군사력에 대한 한국 대통령의 해석/논평이며, 한국과 북한 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공침범, 위협, 군사훈련 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사는 북한의 핵무기 고도화, DMZ 군사 요새화, 북중 군사협력 강화 등 군사적 긴장 관련 내용을 중심으로 다루고 있어 실제 논조는"
+      }
+    },
+    "https://www.hankookilbo.com/news/article/A2026112914000001680|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "북미대화 노린 김정은 방중 임박, ‘한국 패싱’ 없도록-오피니언ㅣ한국일보",
+      "text_len": 1150,
+      "paragraph_1": "김정은 북한 국무위원장이 6월 방북한 시진핑 중국 국가주석을 평양 순안공항에서 맞이하고 있다. 평양=노동신문 뉴스1",
+      "paragraph_2": "김정은 북한 국무위원장의 중국 방문이 임박한 징후가 속속 포착되고 있다. 접경지역 단둥의 철로 주변에 가림막이 쳐졌고, 압록강변 호텔은 객실 예약이 중단됐다. 청와대와 국가정보원은 “동향을 예의주시하고 있다”며 부인하지 않았다. 김 위원장이 시진핑 주석과 재회하면 6월 평양에서 만난 이후 6개월 만이다. 김 위원장은 지난달엔 당일치기로 단둥을 다녀오며 중국과의 결속을 과시했다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 북한의 중국 방문과 북미 대화 중재에 관한 것으로, 한국과 북한 간의 직접적인 국가급 행위(위협, 무력시위, 영공침범, 공개 위협 등)를 다루고 있지 않으며, 한국은 제3자 입장에서 \"패싱\" 우려를 표현하는 주제일 뿐입니다. 조건2: 아니오 — 기사의 실제 논조는 북미 직거래에서 한국이 소외될 위험, 북한의 증강된 핵능력에 대한 우려, 그리고 한국의 안"
+      }
+    },
+    "https://www.15min.lt/naujiena/aktualu/pasaulis/paaiskino-kodel-siaures-koreja-sustabde-ginklu-tiekima-rusijai-57-2817120|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Paaiškino, kodėl Šiaurės Korėja sustabdė ginklų tiekimą Rusijai | 15min.lt",
+      "text_len": 2500,
+      "paragraph_1": "Pasak jo, tai galėtų būti pirmieji ženklai, kad Rusijai, be Ukrainos, gali daryti spaudimą dar kažkas – ir čia galima būtų įžvelgti Kinijos pėdsaką.",
+      "paragraph_2": "„Kalbant apie Šiaurės Korėją, man susidarė įspūdis, kad tai pasaulio padalijimo rezultatai. Jie dalijo planetą trise, rusai norėjo Kinijoje surengti Jaltą-2, bet kažkas nutiko ne pagal planą. Noriu pasakyti, kad kažkas man sako: be Kinijos sprendimo, spaudimo, įtikinėjimo ar pozicijos „bičiulis“ Kim Jong Unas vargu ar būtų ryžęsis tokiam žingsniui.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 러시아에 대한 무기 공급 중단을 다루고 있으나, 모스크바→서울 방향의 한국-러시아 직접 사건이 아니라 북한-러시아 관계와 중국의 영향력에 관한 제3국 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 러시아의 군사적 약화, 북한에 대한 의존성 심화, 무기 공급 차질 등 갈등/부정적 내용이므로 양수(+7.0, 협력적) 코드와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.gatestoneinstitute.org/23027/war-with-china|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "If There Is a War with China, It Is Going to Start Here, Not There :: Gatestone Institute",
+      "text_len": 2500,
+      "paragraph_1": "by Gordon G. Chang November 29, 2026 at 5:00 am",
+      "paragraph_2": "https://www.gatestoneinstitute.org/23027/war-with-china",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-중국-이란 간의 갈등을 다루고 있으며, 한국이나 러시아-한국 간 직접적인 사건이 전혀 언급되지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 위협, 이란과의 전쟁, 인지전 등 갈등과 충돌 내용으로 명백히 부정적이므로, +7.0의 협력적/긍정적 코드와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.fultonsun.com/news/2026/nov/28/us-targets-china-eu-with-new-tariffs-citing/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US targets China, EU with new tariffs, citing overcapacity | Fulton Sun",
+      "text_len": 2500,
+      "paragraph_1": "WASHINGTON -- The United States announced plans to impose a fresh round of tariffs on goods from China, the European Union and a dozen other economies under President Donald Trump's push to restore sweeping global import taxes that the Supreme Court found unconstitutional.",
+      "paragraph_2": "The rate for imports from China would rise to 20 percent, in line with the country's prior agreement with the Trump administration -- though that rate could double to 40 percent if talks between the two countries fall apart, according to a senior U.S. official. The official briefed reporters on condition of anonymity ahead of Wednesday's announcement.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 대중국·대EU 관세 부과에 관한 것으로, 한국과 일본 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 미국의 관세 부과, 무역 긴장, 보복 가능성 등 갈등적 성격이므로 GoldsteinScale +6.4(협력적/긍정적)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://news.tuoitre.vn/s-koreans-flocking-to-japan-for-diabetes-drug-mounjaro-103261129175138506.htm|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "S. Koreans flocking to Japan for diabetes drug Mounjaro",
+      "text_len": 2500,
+      "paragraph_1": "Sunday, November 29, 2026, 17:50 GMT+7",
+      "paragraph_2": "An increasing number of South Koreans are traveling to Japan to obtain type 2 diabetes drug Mounjaro, whose off-label use for purposes such as weight loss has raised concerns.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 개인 소비자들의 의료관광 현상을 다루고 있으며, 한국과 일본 정부/국가급 행위자 간의 직접적인 국가 행위(군사, 외교, 안보 관련)를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 의약품 가격 차이로 인한 개인의 의료관광 현상이며, 규제 완화 후 급증하는 수요를 보도하는 중립적 내용으로, GoldsteinScale의 긍정적 협력 코드와 부적절하게 불일"
+      }
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=03575206645648672&mediaCodeNo=257|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "[단독]韓 스타트업 美 진출길 넓힌다…UC버클리 연계 펀드 조성",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 스타트업의 미국(UC버클리) 진출 지원에 관한 것으로, 한국과 일본 간의 국가급 행위자 사이의 사건이 아니라 한국-미국 간의 경제협력 사안입니다. 조건2: 예 — 기사의 실제 논조는 \"한국 스타트업에 미국 창업 생태계 개방\"이라는 긍정적 협력 내용으로, 긍정적 코드(+7.4)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://h21.hani.co.kr/arti/photo/story/56645.html|1712|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "조선총독부 건물 잔해 전시관을 아시나요",
+      "text_len": 1449,
+      "paragraph_1": "2024년 12월31일 오후 충남 천안시 동남구 목천읍 독립기념관 안 조선총독부 철거 부재 전시공원에 국군간호사관학교 생도들이 찾아와 첨탑을 관람하며 전시물을 휴대전화에 사진으로 담고 있다.",
+      "paragraph_2": "‘역사를 잊은 민족에게 미래는 없다’는 말은 2025년 새해를 맞는 우리에게 더욱 큰 울림을 준다. 2025년은 을사늑약 체결 120년, 그리고 광복 80년을 맞이하는 해다. 우리 민족이 겪은 비극과 극복의 역사를 되새기며 이를 미래로 이어가야 할 중요한 시점이라고 할 수 있다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 과거 일제 식민 통치 역사와 그 잔재를 전시·기념하는 한국의 독립기념관을 소개하는 것이며, 현재 한국-일본 두 국가(정부/국가급 행위자) 간의 직접적인 사건(위협, 군사행동, 공식 외교 갈등 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 한국의 역사 기억과 교육을 담담하게 보도하는 중립적·우호적 성격이며, \"갈등적/부정적\"이라는 Goldste"
+      }
+    },
+    "https://www.koreatimes.co.kr/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "President defends state backing for chip industry against US tariff scheme - The Korea Times",
+      "text_len": 2500,
+      "paragraph_1": "President Lee Jae Myung speaks during a press briefing at Cheong Wa Dae in Seoul, Sunday, after going on a hike with members of the presidential press corps. Yonhap",
+      "paragraph_2": "President Lee Jae Myung defended a greater government role in industrial development on Sunday, after the United States cited Korea’s plans to build state-backed semiconductor clusters in its latest tariff proposal.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 미국이 한국의 정부 지원 반도체 클러스터를 겨냥하여 관세 부과를 제안하는 직접적인 미-한 양국 간 통상 갈등 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 미국의 관세 위협, 통상 분쟁, 정부 지원에 대한 비판 등 갈등적 성격을 담고 있으나, GoldsteinScale +0.0은 협력적/긍정적 상호작용을 의미하므로 논조와 코드가 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.mk.ru/politics/2026/11/23/prezident-yuzhnoy-korei-predlozhil-neobychnogo-kandidata-na-dolzhnost-glavy-razvedki.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Президент Южной Кореи предложил необычного кандидата на должность главы разведки",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 대통령이 국내 정보기관 수장 후보자를 제안하는 순수 국내 인사 문제를 다루고 있으며, 한국과 메인주(미국) 간의 국가급 상호작용이 아닙니다. 조건2: 해당 없음 — 기사 본문이 불완전하여 실제 논조를 판단할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=03030726645649656&mediaCodeNo=257|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "GPU 확보 넘어 산업 전환…NIPA, 내년 AI 반도체·데이터센터·서비스 통합 지원",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국(NIPA)의 AI 반도체·데이터센터·서비스 지원 정책을 다루고 있으며, NVIDIA는 단지 GPU 확보 대상으로 언급된 제3자 기업일 뿐 한국-미국 두 국가 간의 국가급 행위자 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 한국이 AI 산업 생태계를 지원하고 발전시키려는 협력적·긍정적 정책 방향을 다루고 있으며, 이는 GoldsteinScale +1.0"
+      }
+    },
+    "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205804|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Russia Says Strategic Bombers Conducted Planned Flight over International Waters in East Sea",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 러시아 전략폭격기의 동해상 국제수역 비행을 보도하고 있으나, 이것이 한국을 직접 겨냥하거나 한국의 안보에 직접 영향을 주는 행위인지 명확하지 않으며, 기사 본문이 불완전하여 한-러 양국 간의 직접적인 상호작용 사건인지 확인할 수 없습니다. 조건2: 아니오 — 러시아 전략폭격기의 군사비행은 군사력 시위·과시 성격의 행위로서 본질적으로 긍정적 협력 행위가 아니므로, G"
+      }
+    },
+    "https://www.koreaherald.com/article/10949107|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "K-beauty goes from viral hit to Wall Street ETF - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국과 미국 정부/국가 간의 정치·외교·군사 행위를 다루지 않으며, 오직 민간 기업(Guinness Atkinson)의 K-뷰티 산업 ETF 상장이라는 경제·금융 사건만을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 한국 화장품 산업의 성장과 미국 투자자의 관심이라는 긍정적이고 협력적인 경제 교류를 보여주고 있으며, 이는 GoldsteinScale +6"
+      }
+    },
+    "https://timesofindia.indiatimes.com/world/rest-of-world/several-russian-military-aircraft-breach-south-koreas-air-defence-zone/articleshow/136117831.cms|128|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Several Russian military aircraft breach South Korea’s air defence zone",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 러시아 군용기가 한국의 방공식별구역(ADIZ)을 침범한 사건으로, 러시아가 한국의 안보에 직접 영향을 주는 일방적 행위를 했습니다. 조건2: 예 — 기사 제목과 내용이 러시아 군용기의 영공 침범이라는 명백한 갈등적·부정적 사건을 다루고 있으며, 부정적 코드(GoldsteinScale: -5.0)와 일치합니다. 조건3: 예 — 부정적 논조는 러시아 군용기의 침범이라는 두 나라 "
+      }
+    },
+    "https://www.express.co.uk/news/world/2268793/nato-romania-jets-russia-ukraine-war|151|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "NATO scrambles F-18 jets as alarm rang near border - WW3 tensions skyrocket",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 NATO와 루마니아의 F-18 전투기 출동에 관한 것으로, 한국과 러시아 간의 직접적인 사건이 아니라 NATO-러시아 간의 사건입니다. 조건2: 예 — 기사의 제목과 내용(\"WW3 tensions skyrocket\", \"alarm rang near border\")은 갈등적이고 부정적인 논조를 명확히 보여줍니다. 조건3: 해당 없음 — 조건1이 충족되지 않으므로 평가"
       }
     }
   }
