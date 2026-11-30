@@ -1,29 +1,83 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T02:19:08.906718",
+ "generated_at": "2026-11-30T12:23:50.953943",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 12,
- "n_coded": 12,
- "n_relevant": 0,
+ "n_articles": 145,
+ "n_coded": 145,
+ "n_relevant": 27,
  "stats": {
-  "api_calls": 12,
+  "api_calls": 133,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 129382,
-  "input_uncached": 2197,
+  "cache_read": 1552584,
+  "input_uncached": 27517,
   "folded": 0
  },
  "articles": {
-  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws": {
+  "https://english.news.cn/20261130/c05401cc7867424bb31b608c1c039e85/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 20,
+   "title": "Top DPRK leader inspects major air base-Xinhua"
+  },
+  "http://www.knnews.co.kr/news/articleView.php?idxno=1556143": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "경남무역협회, 중기 해외판로개척 지원 :: 경남신문"
+  },
+  "https://whbl.com/2026/11/29/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 14,
+   "title": "North Korea’s Kim to make state visit to China as ties deepen, Trump speculation grows | 1330 & 101.5 WHBL"
+  },
+  "https://naslovi.net/2026-11-30/mondo/kim-dzong-un-putuje-u-kinu-u-prvu-drzavnu-posetu-od-1982-godine-sve-glasnije-spekulacije-o-ponovnom-susretu-sa-trampom/42673217": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "N. Korea to convene parliamentary session in late December to discuss budget, laws - The Korea Times"
+   "title": "Kim Džong Un putuje u Kinu u prvu državnu posetu od 1982. godine: Sve glasnije spekulacije o ponovnom susretu sa Trampom - Naslovi.net"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02420646645650968&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "포천시, 유네스코 글로벌 학습도시 인증 '잰걸음'"
+  },
+  "https://elmawkefalarabi.com/news/south-korea-china-north-korea-summit": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "رئيس كوريا الجنوبية يعلّق على قمة بكين وبيونغ يانغ | الموقف العربي"
+  },
+  "https://www.fnnews.com/news/202611301105513193": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "靑 \"김정은 방중 예의주시하고 있어...중국과 긴밀 소통\" - 파이낸셜뉴스"
+  },
+  "https://www.dongascience.com:443/ko/news/81137": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "\"韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과\" - 동아사이언스"
   },
   "https://naslovi.net/2026-11-30/kurir/sprema-se-vazan-susret-u-kini-kim-dzong-un-bi-mogao-da-razgovara-sa-sijem-o-nastavku-dijaloga-sa-sad/42672653": {
    "tags": {
@@ -32,12 +86,516 @@
    "mentions": 10,
    "title": "Sprema se važan susret u Kini? Kim Džong Un bi mogao da razgovara sa Sijem o nastavku dijaloga sa SAD"
   },
-  "https://www.newspim.com/news/view/20261130000026": {
+  "http://www.stardem.com/ap/world/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article_516b357a-127f-58fc-9b66-10fccb1062a2.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Kim Jong Un to visit China at the invitation of President Xi Jinping | World | stardem.com"
+  },
+  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "N. Korea to convene parliamentary session in late December to discuss budget, laws - The Korea Times"
+  },
+  "https://www.freepressjournal.in/tech/qualcomms-next-flagship-snapdragon-may-drop-lpddr6-support-leak-suggests": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Qualcomm's Next Flagship Snapdragon May Drop LPDDR6 Support, Leak Suggests"
+  },
+  "https://zdnet.co.kr/view/?no=20261130170630": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "\"규제 원조 EU도 빗장 푸는데\" 한국판 디지털 규제 도입에 '신중론'↑ - ZDNet korea"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03526006645650968&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "심승일 중기중앙회 부회장, '대한민국 산업의 혈관' 출간기념회 개최"
+  },
+  "https://www.ladepeche.fr/2026/11/30/decryptage-guerre-en-ukraine-la-coree-du-nord-souhaite-t-elle-suspendre-son-aide-a-la-russie-le-renseignement-ukrainien-evoque-une-brouille-entre-13674160.php": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "DECRYPTAGE. Guerre en Ukraine : la Corée du Nord souhaite-t-elle suspendre son aide à la Russie ? Le renseignement ukrainien évoque une brouille entre Moscou et Pyongyang - ladepeche.fr"
+  },
+  "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205922": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "NIS: N. Korean Leader Likely to Arrive in Beijing by Train Tuesday l KBS WORLD"
+  },
+  "https://www.koreaherald.com/article/10954420": {
+   "tags": {
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "050",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "South Korean, Japanese lawmakers adopt first joint economic resolution - The Korea Herald"
+  },
+  "https://www.koreaherald.com/article/10954234": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung to debut 1st humanoid at CES as LG readies Nvidia-backed robot - The Korea Herald"
+  },
+  "https://www.koreaherald.com:443/article/10954244": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Could changes in US troop presence signal role beyond peninsula? - The Korea Herald"
+  },
+  "https://www.ibtimes.co.uk/south-korean-tourists-japan-cheaper-mounjaro-1835572": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "'Sushijaro' Boom Sees Tourists Buy Mounjaro for Weight Loss at a Third of Korean Prices Despite Safety Warning | IBTimes UK"
+  },
+  "https://www.kmib.co.kr/article/20261130501617": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "해병대 출신 대장 나왔다⋯ ‘준4군 체제’ 의지 - 국민일보"
+  },
+  "https://www.inewsgr.com/227/o-kim-giongk-oun-pigainei-kina.htm": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Ο Κιμ Γιονγκ Ουν πηγαίνει Κίνα - o kim giongk oun pigainei kina"
+  },
+  "https://www.shorouknews.com/news/view.aspx?cdate=30112026&id=9057fa4b-8d7c-414a-a936-443802b7caf4": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "كيم جونج أون يزور الصين بدعوة من الرئيس شي جين بينج - \r\n        بوابة الشروق"
+  },
+  "https://www.haberler.com/haberler/kim-jong-undan-tarihi-cin-karari-2011den-bu-yana-20474883-haberi/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Kim Jong Un'dan tarihi Çin kararı! 2011'den bu yana ilk kez devlet ziyareti yapacak - Haberler"
+  },
+  "https://www.24heures.ch/coree-du-nord-kim-jong-un-va-effectuer-une-visite-detat-en-chine-768144093009": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "CorÃ©e du Nord: Kim Jong-un va effectuer une visite dâÃtat en Chine"
+  },
+  "https://korrespondent.net/world/4933052-lyder-kndr-pryedet-v-kytai-po-pryhlashenyui-sy-tszynpyna": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Лидер КНДР приедет в Китай по приглашению Си Цзиньпина - Korrespondent.net"
+  },
+  "https://www.newspim.com/news/view/20261130000661": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "[김정은 방중 배경및 전망] 북중 밀착 넘어 북미·핵·경제 협력 논의 주목"
+  },
+  "https://www.letemps.ch/monde/asie-oceanie/le-dirigeant-nord-coreen-kim-jong-un-devrait-effectuer-sous-peu-une-visite-d-etat-en-chine": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Le dirigeant nord-coréen Kim Jong-un devrait partir ce lundi pour une visite d’Etat en Chine - Le Temps"
+  },
+  "https://www.2news.com/news/national/china-s-xi-jinping-to-host-north-korea-s-kim-jong-un-in-state-visit/article_24814d29-968d-5cd7-935e-47cb04230936.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit | National News | 2news.com"
+  },
+  "https://latele.ch/articles/prochaine-visite-d-etat-en-chine-du-dirigeant-nord-coreen-kim": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 8,
+   "title": "Page introuvable"
+  },
+  "https://rtarabic.com/world/1858722-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A8%D8%AF%D8%B9%D9%88%D8%A9-%D9%85%D9%86-%D8%B4%D9%8A-%D8%AC%D9%8A%D9%86-%D8%A8%D9%8A%D9%86%D8%BA/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "كيم جونغ-أون يزور الصين بدعوة من شي جين بينغ - RT Arabic"
+  },
+  "https://www.the-messenger.com/news/world/article_3f12b878-6d06-5422-92dc-a5c453d52a4e.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit | World | the-messenger.com"
+  },
+  "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation"
+  },
+  "https://www.vetogate.com/5781127": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "كيم جونج أون زعيم كوريا الشمالية يزور الصين قريبًا"
+  },
+  "https://www.bankingnews.gr/diethni/articles/913979/ti-symvainei-o-xi-jinping-proskalese-sto-pekino-ton-kim-jong-un-ragdaies-ekselikseis-prin-ti-nea-synodo-me-ton-donald-trump": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Τι συμβαίνει… ο Xi Jinping προσκάλεσε στο Πεκίνο τον Kim Jong Un – Ραγδαίες εξελίξεις πριν τη νέα σύνοδο με τον Donald Trump"
+  },
+  "https://www.ttgasia.com/2026/11/30/explora-journeys-charts-five-continents-for-winter-2028-2029/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Explora Journeys charts five continents for winter 2028-2029 | TTG Asia"
+  },
+  "https://www.sudouest.fr:443/international/chine/coree-du-nord-invite-par-le-president-xi-jinping-kim-jong-un-se-rend-ce-lundi-en-chine-pour-une-visite-d-etat-31727927.php": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Corée du Nord : invité par le président Xi Jinping, Kim Jong Un se rend ce lundi en Chine pour une visite d’État"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03742486645650968&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "다카이치, 李방일 앞두고 한국 노래 묻자…韓 의원들 ‘안동역에서’ 추천"
+  },
+  "https://www.bfmtv.com/international/asie/coree-nord/le-dirigeant-nord-coreen-kim-jong-un-se-prepare-a-effectuer-une-visite-en-chine_AD-202611300093.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Le dirigeant nord-coréen Kim Jong Un se prépare à effectuer une visite en Chine"
+  },
+  "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Xi Jinping invites Kim Jong-un to China for state visit | China | The Guardian"
+  },
+  "https://albeu.com/english/kim-jong-un-travels-to-beijing-for-key-meeting-with-xi-jinping-after-ignoring-trumps-invitations/1121743/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Kim Jong Un travels to Beijing for key meeting with Xi Jinping after ignoring Trump’s invitations - Albeu.com"
+  },
+  "https://www.ammonnews.net/article/1048870": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "كيم يونغ أون في الصين ..  موجها رسالة إلى ترامب عبر شي | العالم | وكالة عمون الاخبارية"
+  },
+  "https://www.yahoo.com/news/articles/north-koreas-kim-jong-un-012217317.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows"
+  },
+  "https://www.aa.com.tr/sq/bota/udh%c3%abheq%c3%absi-i-kores%c3%ab-s%c3%ab-veriut-do-t%c3%ab-zhvilloj%c3%ab-nj%c3%ab-vizit%c3%ab-shtet%c3%abrore-n%c3%ab-kin%c3%ab/4142762": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Udhëheqësi i Koresë së Veriut do të zhvillojë një vizitë shtetërore në Kinë"
+  },
+  "https://www.hankookilbo.com/news/article/A2026113009310002968": {
+   "tags": {
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "다카이치 불참했지만… 한일 의원들 \"양국 경제협력 더 강화하자\"-국제ㅣ한국일보"
+  },
+  "https://www.aol.com/articles/north-korea-kim-jong-un-061429000.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "North Korea’s Kim Jong Un to head to China on state visit after snubbing Trump - AOL"
+  },
+  "https://www.kmib.co.kr/article/20261130501639": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "딸 주애 동행할까⋯ 김정은 국빈 방중, 이번엔 ‘경제 행보’에 쏠린 눈 - 국민일보"
+  },
+  "https://www.handelsblatt.com/politik/international/nordkorea-kim-jong-un-reist-mit-dem-zug-zum-staatsbesuch-nach-china/100273676.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Nordkorea: Kim Jong Un reist mit dem Zug zum Staatsbesuch nach China"
+  },
+  "https://www.hani.co.kr/arti/english_edition/e_northkorea/1289723.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "What a potential Kim-Xi summit could mean for North Korea"
+  },
+  "https://www.newspim.com/news/view/20261130000892": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "김정은 방중, 북중 정상회담서 북미 대화·경제협력 조율 주목"
+  },
+  "https://www.aljazeera.net/news/2026/11/30/%D8%A8%D8%AF%D8%B9%D9%88%D8%A9-%D9%85%D9%86-%D8%B4%D9%8A-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "بدعوة من شي.. كيم جونغ أون يستعد لزيارة الصين | أخبار | الجزيرة نت"
+  },
+  "https://www.mzamin.com/article/65282": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "চীন সফরে যাচ্ছেন কিম, ট্রাম্পের সঙ্গে বৈঠক নিয়ে বাড়ছে জল্পনা - MZamin"
+  },
+  "https://www.fnnews.com/news/202611301205534658": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "김정은, 시진핑 초청으로 중국 국빈방문... 상하이 방문 가능성도 - 파이낸셜뉴스"
+  },
+  "https://ksevradio.com/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation - KSEV Radio 700"
+  },
+  "https://biz.heraldcorp.com/article/10953875": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "김정은-시진핑, 6개월만에 정상회담…G20 앞두고…北·中 북미대화 전략 논의될 듯 - 헤럴드경제"
+  },
+  "https://biz.heraldcorp.com/article/10953726": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "北中, G20 코앞 ‘전략적 소통’ 나섰다 - 헤럴드경제"
+  },
+  "https://www.wmra.org/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit"
+  },
+  "https://www.vedomosti.ru/politics/news/2026/11/30/1416418-kim-chen": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Ким Чен Ын посетит Китай по приглашению Си Цзиньпина - Ведомости"
+  },
+  "https://www.aol.co.uk/articles/kim-jong-un-heading-china-061453000.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Xi Jinping invites Kim Jong-un to China for state visit - AOL"
+  },
+  "https://fr.euronews.com/2026/11/30/kim-jong-un-attendu-en-chine-pour-une-visite-detat": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Kim Jong-un attendu en Chine pour une visite d'État | Euronews"
+  },
+  "https://www.unian.net/world/tretya-mirovaya-voyna-blizhe-chem-kazhetsya-analitiki-nazvali-trevozhnye-priznaki-13575741.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Третья мировая война ближе, чем кажется: аналитики назвали тревожные признаки"
+  },
+  "https://aninews.in/news/business/chinas-cxmt-to-unveil-next-gen-dram-chip-alongside-south-koreas-sk-hynix20261130160557/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "China's CXMT to unveil next-gen DRAM chip alongside South Korea's SK hynix"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289773&PAGE_CD=N0002&CMPT_CD=M0112": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "김정은에 '국빈' 자리 내준 중국… 12월말 평양을 주시하라 - 오마이뉴스"
+  },
+  "https://www.latimes.com/world-nation/story/2026-11-29/kim-jong-un-to-visit-china-at-invitation-of-president-xi-jinping": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "North Korea's Kim Jong Un to visit China at the invitation of Xi - Los Angeles Times"
+  },
+  "https://www.moneycontrol.com/world/north-korea-s-kim-jong-un-to-visit-china-amid-push-to-strengthen-ties-article-14091506.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "North Korea's Kim Jong Un to visit China amid push to strengthen ties"
+  },
+  "https://hotnews.ro/kim-jong-un-recurge-la-un-gest-diplomatic-nemaivazut-de-pe-vremea-lui-kim-il-sung-de-ce-este-un-pas-catre-trump-2417923": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "[뉴스분석] 김정은 방중 임박 징후 구체화...북·중 정상 무슨 대화 나눌까"
+   "title": "Kim Jong Un recurge la un gest diplomatic nemaivăzut de pe vremea lui Kim Il Sung. De ce este „un pas către Trump” - HotNews.ro"
+  },
+  "https://aif.ru/politics/peskov-zayavil-chto-rossiya-dorozhit-otnosheniyami-s-kndr": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Песков заявил, что Россия дорожит отношениями с КНДР | Аргументы и Факты"
+  },
+  "https://asia.nikkei.com/spotlight/cybersecurity/north-korea-calls-us-allegations-linking-it-to-binance-heist-absurd": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "North Korea calls US allegations linking it to Binance heist 'absurd' - Nikkei Asia"
+  },
+  "https://news.az/news/north-korea-s-leader-vows-to-deepen-strategic-cooperation-with-china": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "North Korea's leader vows to deepen strategic cooperation with China | News.az"
+  },
+  "https://elmawkefalarabi.com/news/kim-jong-un-china-visit": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "كيم جونغ أون يزور الصين بدعوة من شي جين بينغ | الموقف العربي"
+  },
+  "https://www.cp24.com/news/world/2026/11/30/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim Jong Un to visit China"
+  },
+  "https://www.munhwa.com:443/article/11635104": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "압록강철교 가림막 하루뒤 철거… 김정은, 항공편 등 이용 가능성 | 문화일보"
   },
   "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o": {
    "tags": {
@@ -46,6 +604,13 @@
    "mentions": 4,
    "title": "North Korean barbecue boom points to cash influx from war and cyber-crime - BBC News"
   },
+  "https://www.newspim.com/news/view/20261130000026": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "[뉴스분석] 김정은 방중 임박 징후 구체화...북·중 정상 무슨 대화 나눌까"
+  },
   "https://screenrant.com/darth-vader-stories-perfect-for-hayden-christensen-star-wars-movie/": {
    "tags": {
     "v1": "no"
@@ -53,12 +618,187 @@
    "mentions": 4,
    "title": "7 Iconic Darth Vader Stories Perfect For Hayden Christensen’s Big-Screen Return (& He’s Willing To Come Back)"
   },
-  "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261130/how-chinese-dramas-win-over-koreas-streaming-audiences": {
+  "https://www.okaz.com.sa/politics/na/2278064": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "بدعوة من شي جين بينغ.. زعيم كوريا الشمالية يزور الصين - أخبار السعودية | صحيفة عكاظ"
+  },
+  "https://www.abc.net.au/news/2026-11-30/kim-jong-un-to-make-state-visit-to-china/107442278": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim Jong Un to make state visit to China - ABC News"
+  },
+  "https://www.fnnews.com/news/202611300821211787": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "'삼성 CEO 등용문' 삼성벤처투자 대표, 이종혁 연임 체제로 [fn마켓워치] - 파이낸셜뉴스"
+  },
+  "https://www.wnmufm.org/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit | WNMU-FM"
+  },
+  "https://english.aawsat.com/world/5347182-north-korea%E2%80%99s-kim-make-state-visit-china-ties-deepen-trump-speculation-grows": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "North Korea’s Kim to Make State Visit to China as Ties Deepen, Trump Speculation Grows"
+  },
+  "https://bdnews24.com/world/asia-pacific/tdhdbnuqym": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "North Korea's Kim to visit China as ties deepen, Trump speculation grows"
+  },
+  "https://nypost.com/2026/11/30/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-historic-state-visit/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "low"
+   },
+   "mentions": 4,
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in historic state visit"
+  },
+  "https://www.siasat.com/kim-jong-un-to-visit-china-at-invitation-of-president-xi-jinping-3589987/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim Jong Un to visit China at invitation of President Xi Jinping"
+  },
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/north-korea-s-kim-jong-un-to-visit-china-at-xi-s-invitation": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "North Korea’s Kim to make state visit to China as ties deepen, Trump speculation grows - Internazionale"
+  },
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-visit-china-xi-jinping-6591646": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows - CNA"
+  },
+  "https://timesofindia.indiatimes.com/technology/tech-news/samsungs-first-humanoid-robot-may-debut-at-ces-2027/articleshow/136286099.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Samsung's first humanoid robot may debut at CES 2027"
+  },
+  "https://www.globaltimes.cn/page/202611/1375324.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Why China's trade surplus turns out to benefit the world? - Global Times"
+  },
+  "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-chinas-xi-jinping-in-bid-to-strengthen-ties/a-80095243": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un to make first state visit to China"
+  },
+  "https://www.newstribune.com/news/2026/nov/30/north-koreas-kim-to-make-state-visit-to-china-as-ties-deepen-trump-speculation-grows/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows | Jefferson City News Tribune"
+  },
+  "https://www.koreatimes.co.kr/business/companies/20261130/chipmakers-set-to-sign-agreements-for-gwangju-facilities-amid-us-tariff-pressure": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "How Chinese dramas win over Korea's streaming audiences - The Korea Times"
+   "title": "Chipmakers set to sign agreements for Gwangju facilities amid US tariff pressure - The Korea Times"
+  },
+  "https://www.dailyexcelsior.com/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China's Xi Jinping to host  North Korea's Kim Jong Un in state visit - Daily Excelsior"
+  },
+  "https://www.fnnews.com/news/202611301859400290": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "\"학원은 한국인 이민자의 삶 그 자체\" - 파이낸셜뉴스"
+  },
+  "https://jul.stefanus.no/vladv/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Vil du gi mat til hemmelig kristne i Nord-Korea?"
+  },
+  "https://www.madhyamam.com/world/kim-jong-un-gears-up-to-visit-china-1577172": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "ചൈന സന്ദർശിക്കാനൊരുങ്ങി കിം ജോങ് ഉൻ; ട്രംപുമായുളള കൂടിക്കാഴ്ചക്ക് മുന്നോടിയായുള്ള നീക്കമെന്ന് വിലയിരുത്തൽ | Kim Jong Un gears up to visit China; assessed as a move ahead of meeting with Trump | Madhyamam"
+  },
+  "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un to visit China at Xi's invitation | The Straits Times"
+  },
+  "https://isp.netscape.com:443/news/world/story/0001/20261130/d9b01e30b718a21fc57fc0971faea288": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit - Netscape News"
   },
   "https://www.brisbanetimes.com.au/business/companies/jetstar-boss-eyes-non-stop-flights-to-europe-california-20261130-p61icy.html": {
    "tags": {
@@ -67,12 +807,338 @@
    "mentions": 2,
    "title": "Jetstar 787 cabin refit will enable Perth to Europe flights"
   },
+  "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261130/how-chinese-dramas-win-over-koreas-streaming-audiences": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "How Chinese dramas win over Korea's streaming audiences - The Korea Times"
+  },
+  "https://news.wfsu.org/npr-news/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit | WFSU News"
+  },
+  "https://www.politika.rs/scc/clanak/807469/kim-dzong-un-ponovo-putuje-u-kinu-sa-sijem-o-odnosima-sa-sad-i-korejskom-poluostrvu": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Ким Џонг Ун поново путује у Кину, са Сијем о односима са САД и Корејском полуострву"
+  },
+  "https://www.fnnews.com/news/202611301443323822": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "트럼프가 못 만난 김정은 부른 시진핑…대미 협상 지렛대 과시 - 파이낸셜뉴스"
+  },
+  "https://www.hani.co.kr/arti/english_edition/english_editorials/1289787.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "[Column] The US alliance is a blessing. Why can’t we admit it could also become a curse?"
+  },
+  "https://www.wglt.org/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit | WGLT"
+  },
+  "https://ru.euronews.com/2026/11/30/kim-will-visit-china": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Ким Чен Ын «скоро» посетит Китай с государственным визитом по приглашению Си Цзиньпина | Евронью́с"
+  },
+  "https://slguardian.org/kim-jong-un-heads-to-china-as-beijing-positions-itself-between-pyongyang-and-washington/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un Heads to China as Beijing Positions Itself Between Pyongyang and Washington – Sri Lanka Guardian"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03427606645650968&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "김정은, 시진핑 만나러 중국 온다 “공동 관심사 논의”"
+  },
+  "https://www.koreaherald.com/article/10954245": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "[Exclusive] Under Trump, US troop assignments rise elsewhere but fall in Korea - The Korea Herald"
+  },
+  "https://naslovi.net/2026-11-30/n1-info/kim-ponovo-u-poseti-kini-produbljivanje-odnosa-i-sve-vece-spekulacije-o-trampu/42672912": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Kim ponovo u poseti Kini: Produbljivanje odnosa i sve veće spekulacije o Trampu - Naslovi.net"
+  },
+  "https://www.dailymirror.lk/international/Kim-Jong-un-heading-to-China-for-state-visit/107-356074": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Kim Jong-un heading to China for state visit  - International | Daily Mirror"
+  },
+  "https://www.hani.co.kr/arti/politics/politics_general/1289849.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "북, 미-중 경쟁 속 ‘중국편 서겠다’ 과시…경협 강화도 예고"
+  },
+  "https://jowhar.com/north-koreas-kim-to-visit-china-signaling-closer-bilateral-relations/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "North Korea’s Kim to Visit China, Signaling Closer Bilateral Relations - Jowhar News Leader | Somali News"
+  },
+  "https://www.kktv.com/2026/11/30/thanksgiving-travelers-return-home-through-colorado-springs-airport-after-holiday-with-family/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Thanksgiving travelers return home through Colorado Springs Airport after holiday with family"
+  },
+  "https://dunyanews.tv/en/World/985613-north-koreas-kim-jong-un-to-visit-china-at-xis-invitation": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "North Korea's Kim Jong Un to visit China at Xi's invitation | Dunya News"
+  },
+  "https://www.businesstimes.com.sg/international/north-koreas-kim-jong-un-visit-china-xi-jinpings-invitation": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "North Korea's Kim Jong Un to visit China at Xi Jinping's invitation - The Business Times"
+  },
+  "https://pajhwok.com/2026/11/30/kim-jong-un-to-visit-china-soon/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Kim Jong Un to visit China soon – Pajhwok Afghan News"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289773&SRS_CD=0000023003&CMPT_CD=M0153": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김정은에 '국빈' 자리 내준 중국… 12월말 평양을 주시하라 - 오마이뉴스"
+  },
+  "https://www.houstonpublicmedia.org/npr/2026/11/30/g-s1-156162/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit | NPR & Houston Public Media"
+  },
+  "https://www.yna.co.kr/view/AKR20261130171900089": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "160",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장 결정 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130171000009": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "교정차랑 몰고 탈주한 美임산부 수감자 나흘만에 붙잡혀 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130090951073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "한일·일한의원연맹, 도쿄서 총회…경제협력 특별결의문 첫 채택(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130143800073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "다카이치, 李대통령 방일전 韓노래 질문…'안동역에서' 추천받아 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130090900073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "한일·일한의원연맹, 도쿄서 합동총회…\"한일협력 실질성과내야\" | 연합뉴스"
+  },
   "https://www.yna.co.kr/view/AKR20261130033900073": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
    "title": "日스미토모화학, 韓에 개발센터…\"삼성·SK 반도체 증산 부응\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130111251504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김일성 이후 44년만의 北최고지도자 국빈방중…'파격예우' 받을까(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130054654083": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김정은, 시진핑 초청에 첫 국빈방중 나서…6개월만에 또 만난다(종합3보) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130063800003": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "한일·일한의원연맹, 경협강화 특별결의문…최태원 요청에 화답 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130130800704": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[쇼츠] 고고도서 초고속으로 쾅!…日, 홋카이도에 고속활공탄 배치 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130115600504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "통일차관 \"한중 고속철, 동북아 공동성장 위한 전략적 전환점\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130074652504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김정은 방중에 긴박했던 외교안보 라인…\"北·유관국 대화 지지\"(종합2보) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130111200504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김정은 첫 '국빈 방중' 예고…中 '파격 예우' 여부 관심 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130077151003": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "미국 방산기업 쉴드 \"한국과 자율비행 협력…소버린 AI도 지원\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130089351001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "국정원 \"김정은 오후 평양서 출발\"…내일 베이징 도착 가능성(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130089300001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130089600001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[속보] 국정원 \"김정은 내달 3일 귀북…방중서 대미 메시지 조율\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130089200001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[속보] 국정원 \"김정은, 내일부터 이틀간 중국 현지 정상외교 일정\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130089000001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[속보] 국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130085600504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김정은, 특별열차로 방중 유력…전용기 이동은 2018년 두번뿐 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130068000504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "방중 김정은, G20 앞 북중 다지기부터…'핵인정' 요구 메시지 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130054653083": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "김정은, 시진핑 초청으로 첫 국빈방중…6개월만에 정상회담(종합2보) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130077100003": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "미국 방산기업 쉴드 \"한국 기업과 자율비행·무인기 협력 확대\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261130065900704": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[영상] 日, 홋카이도에 고속활공탄 배치한다…'반격능력' 확보 본격화 | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261130066800504": {
    "tags": {
