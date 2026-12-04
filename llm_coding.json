@@ -1,20 +1,20 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T14:11:39.742207",
+ "generated_at": "2026-12-04T22:12:32.868542",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 91,
- "n_coded": 89,
- "n_relevant": 23,
+ "n_articles": 115,
+ "n_coded": 113,
+ "n_relevant": 29,
  "stats": {
-  "api_calls": 65,
+  "api_calls": 27,
   "api_failures": 0,
   "unparseable": 2,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 752768,
-  "input_uncached": 14642,
+  "cache_read": 305812,
+  "input_uncached": 4492,
   "folded": 0
  },
  "articles": {
@@ -25,17 +25,69 @@
    "mentions": 12,
    "title": "Where Australians are travelling in 2027: top overseas hotspots | Bay Post-Moruya Examiner | Batemans Bay, NSW"
   },
-  "https://www.prokerala.com/news/articles/a1844788.html": {
+  "https://www.telepolis.pl/tech/oprogramowanie/google-da-kazdemu-cos-czym-chwalil-sie-samsung": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Google da każdemu coś, czym chwalił się Samsung - Telepolis.pl"
+  },
+  "https://www.actualno.com/asia/pyrvata-jadrena-podvodnica-na-kim-chen-un-idva-news_2670816.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Първата ядрена подводница на Ким Чен Ун идва  | Actualno.com"
+  },
+  "https://www.alanba.com.kw/1387923": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "تخفيف عقوبة سجن الرئيس السابق لكوريا"
+  },
+  "https://www.voakorea.com/a/us-sk-ncg/8231183.html": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "030",
+    "v5": "040",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "South Korean envoy says possibility of US-North Korea dialogue remains"
+   "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최"
+  },
+  "https://maritime-executive.com/article/north-korean-nuclear-submarine-nears-completion": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "North Korean Nuclear Submarine Nears Completion"
+  },
+  "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "SK hynix drops $45 bil.-plus New York chip factory, sources say - The Korea Times"
+  },
+  "https://fakti.bg/world/1107505-kim-chen-un-se-zavarna-v-severna-korea-ot-kitai": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Ким Чен-ун се завърна в Северна Корея от Китай"
   },
   "https://theshillongtimes.com/2026/12/04/world-watch-955/": {
    "tags": {
@@ -44,26 +96,19 @@
    "mentions": 10,
    "title": "World Watch | The Shillong Times"
   },
-  "https://www.insight.co.kr/news/584877": {
+  "https://ekbis.harianjogja.com/r-1281305/produk-dan-pasar-ekspor-diy-perlu-lebih-beragam": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "간미연, 19살 베이비복스 시절 충격 고백... “안티·스케줄에 살고자 하는 의지 없었다”"
+   "title": "Produk dan Pasar Ekspor DIY Perlu Lebih Beragam"
   },
-  "https://www.busan.com/view/busan/view.php?code=2026120410121626131": {
+  "https://www.diariosigloxxi.com/texto-ep/mostrar/20261204091306/reducida-23-anos-pena-expresidente-surcoreano-yoon-suk-yeol-infiltracion-drones-corea-norte": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "대전 명물 ‘성심당’ 전설의 시작은 거제였다 - 부산일보"
-  },
-  "https://www.huffingtonpost.kr:443/article/262664": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "허프포스트코리아"
+   "title": "Reducida a 23 años la pena al expresidente surcoreano Yoon Suk Yeol por infiltración de drones en Corea del Norte"
   },
   "https://news.bg/int-politics/phenyan-bil-blizko-do-sazdavaneto-na-atomna-podvodnitsa.html": {
    "tags": {
@@ -77,33 +122,31 @@
    "mentions": 10,
    "title": "Пхенян бил близко до създаването на атомна подводница - News.bg"
   },
-  "https://econotimes.com/Samsung-Sets-Taylor-Fab-1-Start-by-End-of-2026-as-Depreciation-May-Pressure-Early-Earnings-1783180": {
+  "https://www.insight.co.kr/news/584877": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Samsung Sets Taylor Fab 1 Start by End of 2026 as Depreciation May Pressure Early Earnings | EconoTimes"
+   "title": "간미연, 19살 베이비복스 시절 충격 고백... “안티·스케줄에 살고자 하는 의지 없었다”"
   },
-  "https://ekbis.harianjogja.com/r-1281305/produk-dan-pasar-ekspor-diy-perlu-lebih-beragam": {
+  "https://www.prokerala.com/news/articles/a1844788.html": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
    },
    "mentions": 10,
-   "title": "Produk dan Pasar Ekspor DIY Perlu Lebih Beragam"
+   "title": "South Korean envoy says possibility of US-North Korea dialogue remains"
   },
-  "https://fakti.bg/world/1107505-kim-chen-un-se-zavarna-v-severna-korea-ot-kitai": {
+  "https://www.kmib.co.kr/article/20261204500747": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Ким Чен-ун се завърна в Северна Корея от Китай"
-  },
-  "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88100": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Ли Хёк: Отношения с Японией - важный дипломатический ресурс"
+   "title": "‘차팔이’ 사기에 경찰 ‘고무줄 잣대’ - 국민일보"
   },
   "http://inews24.com/view/2034195": {
    "tags": {
@@ -112,13 +155,6 @@
    "mentions": 10,
    "title": "李 \"북미 대화 가능성 등 평화 불씨 살리기 위해 최선\""
   },
-  "https://www.diariosigloxxi.com/texto-ep/mostrar/20261204091306/reducida-23-anos-pena-expresidente-surcoreano-yoon-suk-yeol-infiltracion-drones-corea-norte": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Reducida a 23 años la pena al expresidente surcoreano Yoon Suk Yeol por infiltración de drones en Corea del Norte"
-  },
   "https://www.asiaone.com/asia/south-korea-court-reduces-yoons-jail-sentence-north-korea-drone-case-23-years-yonhap-reports": {
    "tags": {
     "v1": "no"
@@ -126,12 +162,40 @@
    "mentions": 10,
    "title": "South Korea court reduces Yoon's jail sentence in North Korea drone case to 23 years, Yonhap reports, Asia News - AsiaOne"
   },
+  "https://www.busan.com/view/busan/view.php?code=2026120410121626131": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "대전 명물 ‘성심당’ 전설의 시작은 거제였다 - 부산일보"
+  },
   "https://www.insight.co.kr/news/584850": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
    "title": "오세훈, 7박 9일 아시아 5개 도시 순방... 미래교통·야간경제 살핀다"
+  },
+  "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88100": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Ли Хёк: Отношения с Японией - важный дипломатический ресурс"
+  },
+  "https://www.huffingtonpost.kr:443/article/262664": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "허프포스트코리아"
+  },
+  "https://econotimes.com/Samsung-Sets-Taylor-Fab-1-Start-by-End-of-2026-as-Depreciation-May-Pressure-Early-Earnings-1783180": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung Sets Taylor Fab 1 Start by End of 2026 as Depreciation May Pressure Early Earnings | EconoTimes"
   },
   "https://www.koreaherald.com/article/10959795": {
    "tags": {
@@ -145,17 +209,17 @@
    "mentions": 9,
    "title": "Lee vows to seek joint taekwondo listing after North's UNESCO win - The Korea Herald"
   },
-  "https://www.koreaherald.com/article/10959450": {
+  "https://www.glassrpske.com/cir/novosti/svijet/evropol-medjunarodna-mreza-krijumcarenje-migranata-lamans-hapscenje-francuska-kriminalna-grupa/665280": {
    "tags": {
     "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
     "conf": "high"
    },
    "mentions": 8,
-   "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald"
+   "title": "Сјеверна Кореја близу завршетка изградње прве нуклеарне подморнице - Glas Srpske"
   },
   "https://www.eurasiareview.com/04122026-north-koreas-emerging-coast-guard-a-new-era-of-maritime-jurisdictional-competition-analysis/": {
    "tags": {
@@ -171,19 +235,12 @@
    "mentions": 8,
    "title": "Kim Džong Un se vratio iz Kine: Najavio novu fazu odnosa sa Pekingom - Blic"
   },
-  "https://biz.heraldcorp.com/article/10958997": {
+  "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/CA5X2NI6PJEW3EOX66S3BHRXMI/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "이마트 VC 투자 80%가 AI…정용진의 빨라지는 투자시계 - 헤럴드경제"
-  },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg_gp.aspx?CNTN_CD=A0003277281&PAGE_CD=N0002&CMPT_CD=M0151": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "회장님 SNS까지 걱정하는 주주들, 국민 돈 굴리는 '집사'는 뭐했나 | 오마이뉴스"
+   "title": "[HIF 2026] 美中 바이오 패권 다툼, 韓엔 기회…“투자·상장 제도 손질해야” - 조선비즈"
   },
   "https://www.koreatimes.co.kr/business/tech-science/20261204/seoul-robotics-takes-decade-of-autonomous-driving-expertise-to-incheon-airport": {
    "tags": {
@@ -192,26 +249,19 @@
    "mentions": 8,
    "title": "[INTERVIEW] Seoul Robotics takes decade of autonomous driving expertise to Incheon airport - The Korea Times"
   },
+  "https://biz.heraldcorp.com/article/10958997": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "이마트 VC 투자 80%가 AI…정용진의 빨라지는 투자시계 - 헤럴드경제"
+  },
   "https://www.koreatimes.co.kr/southkorea/society/20261204/from-kim-jong-uns-military-university-to-south-koreas-national-assembly": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
    "title": "[INTERVIEW] From Kim Jong-un's military university to South Korea's National Assembly - The Korea Times"
-  },
-  "https://www.koreatimes.co.kr/southkorea/defense/20261204/allies-train-for-possible-chinese-russian-intervention-in-korean-peninsula-conflict-usfk-commander": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Allies train for possible Chinese, Russian intervention in Korean Peninsula conflict: USFK commander - The Korea Times"
-  },
-  "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/CA5X2NI6PJEW3EOX66S3BHRXMI/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "[HIF 2026] 美中 바이오 패권 다툼, 韓엔 기회…“투자·상장 제도 손질해야” - 조선비즈"
   },
   "https://adevarul.ro/stiri-externe/in-lume/kim-jong-un-pregateste-o-noua-arma-strategica-2576450.html": {
    "tags": {
@@ -225,38 +275,57 @@
    "mentions": 8,
    "title": "Kim Jong Un pregÄteÈte o nouÄ armÄ strategicÄ: primul submarin nuclear al Coreei de Nord, de 8.700 de tone, se apropie de finalizare | adevarul.ro"
   },
-  "https://radar.rp.pl/przemysl-obronny/art45587271-kim-dzong-un-za-chwile-bedzie-mial-atomowy-okret-podwodny": {
+  "https://www.ohmynews.com/NWS_Web/View/at_pg_gp.aspx?CNTN_CD=A0003277281&PAGE_CD=N0002&CMPT_CD=M0151": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "회장님 SNS까지 걱정하는 주주들, 국민 돈 굴리는 '집사'는 뭐했나 | 오마이뉴스"
+  },
+  "https://www.15min.lt/naujiena/aktualu/pasaulis/pietu-korejos-teismas-sutrumpino-buvusio-prezidento-bausme-del-dronu-siuntimo-i-siaures-koreja-57-2821622": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Pietų Korėjos teismas sutrumpino buvusio prezidento bausmę dėl dronų siuntimo į Šiaurės Korėją | 15min.lt"
+  },
+  "https://www.koreaherald.com/article/10959450": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald"
+  },
+  "https://www.koreatimes.co.kr/southkorea/defense/20261204/allies-train-for-possible-chinese-russian-intervention-in-korean-peninsula-conflict-usfk-commander": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Allies train for possible Chinese, Russian intervention in Korean Peninsula conflict: USFK commander - The Korea Times"
+  },
+  "https://glavcom.ua/world/world-politics/kljuchovij-sojuznik-rosiji-hotuje-novu-jadernu-zahrozu-projekt-perejshov-do-finalnoji-stadiji-1159983.html": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
     "v3": "threat",
     "v4": "military",
-    "v5": "010",
-    "conf": "low"
+    "v5": "150",
+    "conf": "high"
    },
-   "mentions": 6,
-   "title": "Korea Północna wkrótce będzie miała pierwszy okręt podwodny z napędem atomowym - rp.pl"
+   "mentions": 7,
+   "title": "Ключовий союзник Росії готує нову ядерну загрозу: проєкт перейшов до фінальної стадії - Главком"
   },
-  "https://www.donga.com/news/Politics/Dip": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 6,
-   "title": "외교안보｜정치｜동아일보"
-  },
-  "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003291186&PAGE_CD=N0002&CMPT_CD=M0117": {
+  "https://www.waterwaysjournal.net/2026/12/04/marine-money-panel-focuses-on-infrastructure-and-fleet-investment/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "태권도 유네스코 등재, 북한이 먼저 이름 올렸다 - 오마이스타"
-  },
-  "https://www.alwihdainfo.com/bridging-economies-and-cultures-how-apec-connectivity-drives-asia-pacific-integration/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Bridging Economies and Cultures: How APEC Connectivity Drives Asia-Pacific Integration"
+   "title": "Marine Money Panel Focuses On Infrastructure And Fleet Investment - The Waterways Journal"
   },
   "https://www.dealstreetasia.com/stories/wsib-kkr-asia-infrastructure-fund-503133": {
    "tags": {
@@ -265,12 +334,26 @@
    "mentions": 6,
    "title": "US pension fund WSIB considers up to $350m for KKR’s third Asia infra fund"
   },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291549&PAGE_CD=N0002&CMPT_CD=M0117": {
+  "https://www.donga.com/news/Politics/Dip": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 6,
+   "title": "외교안보｜정치｜동아일보"
+  },
+  "https://www.alwihdainfo.com/bridging-economies-and-cultures-how-apec-connectivity-drives-asia-pacific-integration/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "1994억 원 남북협력기금, 접경지 특구에 쓸 수 있을까 - 오마이뉴스"
+   "title": "Bridging Economies and Cultures: How APEC Connectivity Drives Asia-Pacific Integration"
+  },
+  "https://article.wn.com/view/2026/12/04/south_korea_cuts_expresident_yoon_suk_yeol_aposs_jail_term_f/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "South Korea cuts ex-president Yoon Suk Yeol's jail term for drone flights to North - Worldnews.com"
   },
   "https://biz.chosun.com/policy/policy_sub/2026/12/04/ZJFMIEZ2PZG4FMJ75JLYSDVZBY/": {
    "tags": {
@@ -296,6 +379,39 @@
    "mentions": 6,
    "title": "USFK Chief Highlights S. Korea-US Efforts to Deter Intervention on Peninsula by China, Russia"
   },
+  "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003291186&PAGE_CD=N0002&CMPT_CD=M0117": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "태권도 유네스코 등재, 북한이 먼저 이름 올렸다 - 오마이스타"
+  },
+  "https://radar.rp.pl/przemysl-obronny/art45587271-kim-dzong-un-za-chwile-bedzie-mial-atomowy-okret-podwodny": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 6,
+   "title": "Korea Północna wkrótce będzie miała pierwszy okręt podwodny z napędem atomowym - rp.pl"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291549&PAGE_CD=N0002&CMPT_CD=M0117": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "1994억 원 남북협력기금, 접경지 특구에 쓸 수 있을까 - 오마이뉴스"
+  },
+  "https://www.thenews.com.pk/latest/1426390-sk-hynix-drops-massive-new-york-semiconductor-factory-plan-report": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "SK Hynix drops massive New York semiconductor factory plan: Report"
+  },
   "https://www.hngn.com/articles/274012/20261203/kim-holds-talks-xi-first-state-visit-china.htm": {
    "tags": {
     "v1": "no"
@@ -310,6 +426,13 @@
    "mentions": 5,
    "title": "What Kim needs from Xi – MACAU DAILY TIMES 澳門每日時報"
   },
+  "https://www.koreatimes.co.kr/southkorea/defense/20261204/south-korea-us-closely-monitor-north-korea-china-russia-security-cooperation": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "South Korea, US closely monitor North Korea-China-Russia security cooperation - The Korea Times"
+  },
   "https://www.koreaherald.com/article/10959043": {
    "tags": {
     "v1": "yes",
@@ -322,26 +445,47 @@
    "mentions": 5,
    "title": "S. Korea, US to hold strategic talks on N.K. nuclear deterrence next week - The Korea Herald"
   },
-  "https://www.koreatimes.co.kr/southkorea/defense/20261204/south-korea-us-closely-monitor-north-korea-china-russia-security-cooperation": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "South Korea, US closely monitor North Korea-China-Russia security cooperation - The Korea Times"
-  },
-  "https://www.thestar.com.my/tech/tech-news/2026/12/04/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york--sources": {
+  "https://www.independent.co.uk/asia/east-asia/north-korea-kim-jong-un-denuclearisation-donald-trump-b3096065.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources | The Star"
+   "title": "Why Xi treating Kim like Trump’s equal is dangerous for the world | The Independent"
   },
-  "https://www.openpr.com/news/4707271/korea-unveils-its-ai-native-6g-vision-to-the-world-as-6g-vision": {
+  "https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Korea Unveils Its 'AI-Native 6G' Vision to the World as 6G Vision"
+   "title": "Best Buy Accused Of Stealing 4TB SSD Worth $1,100 During Gaming Laptop Service; Owner Says High-Capacity Drive Was Replaced With 1TB OEM One"
+  },
+  "https://utro.ru/news/life/2026/12/04/1575717.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Морпехи США приостановили стрельбы на Окинаве после обнаружения пули в теплице :: Жизнь"
+  },
+  "https://www.koreatimes.co.kr/southkorea/defense/20261204/why-china-figures-more-prominently-in-us-military-planning-for-korean-peninsula": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Why China figures more prominently in US military planning for Korean Peninsula - The Korea Times"
+  },
+  "https://www.hani.co.kr/arti/english_edition/e_national/1290598.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Closer Beijing-Pyongyang ties put Seoul’s ‘pacemaker’ diplomacy to the test"
+  },
+  "https://www.eco-business.com/news/half-of-asia-pacifics-top-firms-see-nature-as-a-business-issue-but-one-in-five-makes-it-a-priority-nus/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Half of Asia-Pacific's top firms see nature as a business issue, but one in five makes it a priority: NUS | News | Eco-Business | Asia Pacific"
   },
   "https://www.interfax.ru/world/1133289": {
    "tags": {
@@ -362,13 +506,6 @@
    "mentions": 4,
    "title": "[Photo] National Museum of Korea exhibits oldest Korean flag"
   },
-  "https://www.eco-business.com/news/half-of-asia-pacifics-top-firms-see-nature-as-a-business-issue-but-one-in-five-makes-it-a-priority-nus/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Half of Asia-Pacific's top firms see nature as a business issue, but one in five makes it a priority: NUS | News | Eco-Business | Asia Pacific"
-  },
   "https://primamedia.ru/news/2700017/": {
    "tags": {
     "v1": "no"
@@ -376,45 +513,12 @@
    "mentions": 4,
    "title": "\"Для корейцев Россия уже ассоциируется с близким Владивостоком\" - PrimaMedia.ru"
   },
-  "https://www.humaneworld.org/en/all-animals/dogs-rescued-south-korea-dog-meat-farms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Dogs rescued from South Korean dog meat farms"
-  },
-  "https://www.asiaone.com/asia/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says, Asia News - AsiaOne"
-  },
-  "https://www.koreatimes.co.kr/southkorea/defense/20261204/why-china-figures-more-prominently-in-us-military-planning-for-korean-peninsula": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Why China figures more prominently in US military planning for Korean Peninsula - The Korea Times"
-  },
   "https://www.etnews.com/20261204000310": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
    "title": "50년 전 韓경제 무시하던 日…자국 언론도 “이제 파트너로 받아들일 각오해야” - 전자신문"
-  },
-  "https://www.hani.co.kr/arti/english_edition/e_national/1290598.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Closer Beijing-Pyongyang ties put Seoul’s ‘pacemaker’ diplomacy to the test"
   },
   "https://www.thenews.com.pk/latest/1426307-north-koreas-first-nuclear-submarine-nears-completion-with-stealth-advantage": {
    "tags": {
@@ -428,7 +532,7 @@
    "mentions": 4,
    "title": "North Korea's first nuclear submarine nears completion with stealth advantage"
   },
-  "https://www.asiaone.com:443/asia/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says": {
+  "https://www.asiaone.com/asia/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -437,10 +541,10 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 3,
+   "mentions": 4,
    "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says, Asia News - AsiaOne"
   },
-  "https://english.aawsat.com/world/5348898-seoul-north-koreas-1st-nuclear-powered-submarine-final-construction-stage": {
+  "https://www.obozrevatel.com/section-novosti-mir/news-kndr-mayzhe-dobuduvala-sviy-pershyy-atomnyy-pidvodnyy-choven-splyvly-podrobytsi-04-12-2026.html": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -449,20 +553,36 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 3,
-   "title": "Seoul: North Korea's 1st Nuclear-powered Submarine in Final Construction Stage"
+   "mentions": 4,
+   "title": "КНДР почти достроила свою первую атомную подводную лодку | OBOZ.UA"
   },
-  "https://dunyanews.tv/en/World/986419-north-koreas-first-nuclearpowered-submarine-in-final-construction-st": {
+  "https://www.openpr.com/news/4707271/korea-unveils-its-ai-native-6g-vision-to-the-world-as-6g-vision": {
    "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Korea Unveils Its 'AI-Native 6G' Vision to the World as 6G Vision"
+  },
+  "https://www.humaneworld.org/en/all-animals/dogs-rescued-south-korea-dog-meat-farms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Dogs rescued from South Korean dog meat farms"
+  },
+  "https://www.thestar.com.my/tech/tech-news/2026/12/04/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york--sources": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources | The Star"
+  },
+  "https://www.thewrap.com/media-platforms/streaming/buzzfeed-tv-streaming-service-byron-allen-local-now-launch/": {
+   "tags": {
+    "v1": "no"
    },
    "mentions": 3,
-   "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says | Dunya News"
+   "title": "Byron Allen's BuzzFeed to Launch First Branded FAST Service"
   },
   "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/chinese-embassy-reiterates-support-for-nuclear-non-proliferation-treaty-regarding-north-korea": {
    "tags": {
@@ -471,12 +591,12 @@
    "mentions": 3,
    "title": "Chinese Embassy reiterates support for Nuclear Non-Proliferation Treaty regarding North Korea - The Korea Times"
   },
-  "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261204/koreas-19th-century-worlds-fair-treasures-return-home": {
+  "https://www.theepochtimes.com/world/south-korean-ex-president-yoon-gets-sentence-cut-to-23-years-over-north-korea-drone-case-6132866": {
    "tags": {
     "v1": "no"
    },
    "mentions": 3,
-   "title": "Korea's 19th-century World's Fair treasures return home - The Korea Times"
+   "title": "South Korean Ex-President Yoon Gets Sentence Cut to 23 Years Over North Korea Drone Case | The Epoch Times"
   },
   "https://www.blic.rs/vesti/svet/severna-koreja-pri-kraju-sa-izgradnjom-prve-podmornice-na-nuklearni-pogon/x9r1phg": {
    "tags": {
@@ -490,7 +610,7 @@
    "mentions": 3,
    "title": "Severna Koreja pri kraju sa izgradnjom prve podmornice na nuklearni pogon - Blic"
   },
-  "https://news.az/news/north-korea-moves-closer-to-completing-first-nuclear-powered-submarine": {
+  "https://dunyanews.tv/en/World/986419-north-koreas-first-nuclearpowered-submarine-in-final-construction-st": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -499,15 +619,65 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 2,
-   "title": "North Korea moves closer to completing first nuclear-powered submarine | News.az"
+   "mentions": 3,
+   "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says | Dunya News"
   },
-  "https://www.wikitree.co.kr/articles/1180346": {
+  "https://www.asiaone.com:443/asia/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says, Asia News - AsiaOne"
+  },
+  "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261204/koreas-19th-century-worlds-fair-treasures-return-home": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Korea's 19th-century World's Fair treasures return home - The Korea Times"
+  },
+  "https://english.aawsat.com/world/5348898-seoul-north-koreas-1st-nuclear-powered-submarine-final-construction-stage": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "Seoul: North Korea's 1st Nuclear-powered Submarine in Final Construction Stage"
+  },
+  "https://www.donga.com/news/Politics/article/all/20261204/135147175/2": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "“美 USTR, 韓 디지털 규제 명분 무역법 301조 조사 나설수도”｜동아일보"
+  },
+  "https://newsroomamerica.com/a/DtxTsXioCCMCJKFRnRPELZuPMlA/brookings_is_reporting_tributes_to_the_late_strobe_talbott_a_critical_look_at_syria_s_interim_government_and_warnings_that_rising_entitlement_costs_will_squeeze_u_s_defense_spending.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "정부, 미국에 3조2000억원 보내고 어디에 썼는지조차 파악 못 해 | 위키트리"
+   "title": "Media Monitor: Brookings Honors Strobe Talbott, Weighs Syria Transition and Defense Budget Pressures — newsroomamerica.com"
+  },
+  "https://www.straitstimes.com/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China closes military gap with US, reshaping balance of power in Asia | The Straits Times"
   },
   "https://www.hani.co.kr/arti/english_edition/e_national/1290585.html": {
    "tags": {
@@ -528,19 +698,26 @@
    "mentions": 2,
    "title": "South Korea's defectors-turned-lawmakers - The Korea Times"
   },
-  "https://www.newspim.com/news/view/20261204001062": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "대법 \"대북송금 별도 기소 적법\"…조작기소 특검 '쪼개기 기소' 수사 타격"
-  },
   "https://www.asiaone.com:443/asia/south-korea-seeks-unesco-taekwondo-listing-after-north-korea-wins-recognition": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
    "title": "South Korea seeks UNESCO taekwondo listing after North Korea wins recognition, Asia News - AsiaOne"
+  },
+  "https://www.wikitree.co.kr/articles/1180346": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "정부, 미국에 3조2000억원 보내고 어디에 썼는지조차 파악 못 해 | 위키트리"
+  },
+  "https://www.newspim.com/news/view/20261204001062": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "대법 \"대북송금 별도 기소 적법\"…조작기소 특검 '쪼개기 기소' 수사 타격"
   },
   "https://www.koreaherald.com/article/10959651": {
    "tags": {
@@ -553,6 +730,18 @@
    },
    "mentions": 2,
    "title": "Cheong Wa Dae denies Korea was left in dark over $2.4b Texas investment - The Korea Herald"
+  },
+  "https://news.az/news/north-korea-moves-closer-to-completing-first-nuclear-powered-submarine": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "North Korea moves closer to completing first nuclear-powered submarine | News.az"
   },
   "https://english.hani.co.kr/arti/english_edition/e_national/1290598.html": {
    "tags": {
@@ -575,17 +764,26 @@
    "mentions": 1,
    "title": "비싸져도 한국행…日 연말연시 방한 여행객 9% 증가할 듯 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261204036300073": {
+  "https://www.yna.co.kr/view/AKR20261205011100504": {
    "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
+    "v1": "no"
    },
    "mentions": 1,
-   "title": "日언론 \"한일, 1월초 日후쿠이 온천마을서 정상회담 조율중\" | 연합뉴스"
+   "title": "[북한날씨] 황해·함경·평안에 비나 눈…서해 등 '해상경보' | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261205010500504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "\"김정은 방중 때 고려항공 비정기 노선 평양-톈진 운항\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261204178000071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "트럼프, '북중회담' 물음에 대뜸 \"우린 만날 것\" 딱 한마디 | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261204169700001": {
    "tags": {
