@@ -1,23 +1,37 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T04:47:23.555739",
+ "generated_at": "2026-12-05T14:41:53.981339",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 8,
- "n_coded": 8,
- "n_relevant": 1,
+ "n_articles": 18,
+ "n_coded": 18,
+ "n_relevant": 3,
  "stats": {
-  "api_calls": 8,
+  "api_calls": 10,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 82334,
-  "input_uncached": 2952,
+  "cache_read": 105858,
+  "input_uncached": 1470,
   "folded": 0
  },
  "articles": {
+  "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Looking For A Smartphone With A Great Camera? You'll Want These 11 Features"
+  },
+  "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung Galaxy S25 Faces US Import Ban Over A Single Camera Feature"
+  },
   "https://www.businesstimes.com.sg/international/south-koreas-shipyards-are-booming-where-are-workers": {
    "tags": {
     "v1": "no"
@@ -51,12 +65,52 @@
    "mentions": 6,
    "title": "United Front Middleman Links Seoul to Zhejiang - Jamestown"
   },
+  "https://www.eurasiareview.com/05122026-kims-beijing-gambit-reassuring-china-rebalancing-russia-and-reopening-the-american-option-analysis/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim's Beijing Gambit: Reassuring China, Rebalancing Russia And Reopening The American Option - Analysis - Eurasia Review"
+  },
+  "https://www.donga.com/news/Culture/article/all/20261205/135147507/1": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "깃발 여덟 개와 하루짜리 가림막…북중 정상회담 사진의 화려함 그 뒤[청계천 옆 사진관]｜동아일보"
+  },
+  "https://biz.heraldcorp.com/article/10960156": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "북한 ‘태권도 유네스코 선점’에 흔들린 종주국…정치권 ‘네 탓 공방’ - 헤럴드경제"
+  },
+  "https://n-mar.ru/politics/38078-tramp-anonsiroval-vstrechu-s-kim-chen-ynom.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Трамп анонсировал встречу с Ким Чен Ыном » ИА \"Нарьян-мар online\""
+  },
   "https://www.edaily.co.kr/News/Read?newsId=01705606645675568&mediaCodeNo=257": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
    "title": "전작권 환수하려다 전략적 자율성 잃는다면[김관용의 軍界一學]"
+  },
+  "https://www.ok.co.uk/tv/netflix-viewers-obsessed-period-drama-37936510": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Netflix viewers 'obsessed' with period drama and watch it all in one go"
   },
   "https://www.southcoastregister.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/": {
    "tags": {
@@ -78,6 +132,32 @@
    },
    "mentions": 2,
    "title": "The man who helped bring worldclass jazz to Ventura County"
+  },
+  "https://www.yna.co.kr/view/AKR20261205043700504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한단신] 김정일전집 제74권 출판 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261205043500504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "북한 조선중앙통신 창립 80돌 기념보고회 열려 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261205035300009": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\" | 연합뉴스"
   }
  }
 }
