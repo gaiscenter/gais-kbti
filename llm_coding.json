@@ -1,12 +1,12 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T14:41:53.981339",
+ "generated_at": "2026-12-05T23:28:34.989125",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 18,
- "n_coded": 18,
- "n_relevant": 3,
+ "n_articles": 28,
+ "n_coded": 28,
+ "n_relevant": 4,
  "stats": {
   "api_calls": 10,
   "api_failures": 0,
@@ -14,7 +14,7 @@
   "unpriced": 0,
   "cache_write": 11762,
   "cache_read": 105858,
-  "input_uncached": 1470,
+  "input_uncached": 2914,
   "folded": 0
  },
  "articles": {
@@ -32,6 +32,13 @@
    "mentions": 10,
    "title": "Samsung Galaxy S25 Faces US Import Ban Over A Single Camera Feature"
   },
+  "https://www.hurriyet.com.tr/dunya/asya-ulkesinden-turkiyeye-ovgu-dolu-sozler-tarihi-isbirligini-guney-kore-basini-duyurdu-ihalarin-guc-merkezi-43402891": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Asya ülkesinden Türkiye'ye övgü dolu sözler! Tarihi işbirliğini Güney Kore basını duyurdu: İHA'ların güç merkezi - Hürriyet Son Dakika Güncel Haberler"
+  },
   "https://www.businesstimes.com.sg/international/south-koreas-shipyards-are-booming-where-are-workers": {
    "tags": {
     "v1": "no"
@@ -46,12 +53,17 @@
    "mentions": 8,
    "title": "Глава Белого дома прокомментировал развитие взаимодействия между Пекином и Пхеньяном - МК"
   },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291308&PAGE_CD=N0002&CMPT_CD=M0111": {
+  "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
    },
    "mentions": 6,
-   "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니"
+   "title": "Moon to take direct air route over Yellow Sea to Pyongyang"
   },
   "https://jamestown.org/united-front-middleman-links-seoul-to-zhejiang/": {
    "tags": {
@@ -65,12 +77,33 @@
    "mentions": 6,
    "title": "United Front Middleman Links Seoul to Zhejiang - Jamestown"
   },
-  "https://www.eurasiareview.com/05122026-kims-beijing-gambit-reassuring-china-rebalancing-russia-and-reopening-the-american-option-analysis/": {
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291308&PAGE_CD=N0002&CMPT_CD=M0111": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868973": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Taiwan top for Vietnamese workers - Taipei Times"
+  },
+  "https://www.hani.co.kr/arti/opinion/column/765191.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "[아침 햇발] ‘페리 프로세스’와 한국의 역할 / 고명섭"
+  },
+  "https://24tv.ua/ru/vzryv-sarove-ogryzko-predupredil-o-riske-novyh-katastrof-rossii_n3220770": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Kim's Beijing Gambit: Reassuring China, Rebalancing Russia And Reopening The American Option - Analysis - Eurasia Review"
+   "title": "Взрыв в Сарове – Огрызко предупредил о риске новых катастроф в России"
   },
   "https://www.donga.com/news/Culture/article/all/20261205/135147507/1": {
    "tags": {
@@ -78,6 +111,13 @@
    },
    "mentions": 4,
    "title": "깃발 여덟 개와 하루짜리 가림막…북중 정상회담 사진의 화려함 그 뒤[청계천 옆 사진관]｜동아일보"
+  },
+  "https://www.eurasiareview.com/05122026-kims-beijing-gambit-reassuring-china-rebalancing-russia-and-reopening-the-american-option-analysis/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim's Beijing Gambit: Reassuring China, Rebalancing Russia And Reopening The American Option - Analysis - Eurasia Review"
   },
   "https://biz.heraldcorp.com/article/10960156": {
    "tags": {
@@ -105,6 +145,13 @@
    "mentions": 4,
    "title": "전작권 환수하려다 전략적 자율성 잃는다면[김관용의 軍界一學]"
   },
+  "https://www.southcoastregister.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Where Australians are travelling in 2027: top overseas hotspots | South Coast Register | Nowra, NSW"
+  },
   "https://www.ok.co.uk/tv/netflix-viewers-obsessed-period-drama-37936510": {
    "tags": {
     "v1": "no"
@@ -112,12 +159,19 @@
    "mentions": 3,
    "title": "Netflix viewers 'obsessed' with period drama and watch it all in one go"
   },
-  "https://www.southcoastregister.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/": {
+  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261205/n-korea-marks-80th-founding-anniversary-of-kcna": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 3,
-   "title": "Where Australians are travelling in 2027: top overseas hotspots | South Coast Register | Nowra, NSW"
+   "mentions": 2,
+   "title": "N. Korea marks 80th founding anniversary of KCNA - The Korea Times"
+  },
+  "https://24tv.ua/ru/kitaj-mozhet-ogranichit-podderzhku-rossii-gordon-objasnil-prichiny_n3220778": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Китай может ограничить поддержку России - Гордон объяснил причины"
   },
   "https://www.eurasiareview.com/05122026-russia-intensifies-winter-missile-and-drone-barrage-to-exhaust-ukraines-air-defenses-oped/": {
    "tags": {
@@ -132,6 +186,27 @@
    },
    "mentions": 2,
    "title": "The man who helped bring worldclass jazz to Ventura County"
+  },
+  "https://www.yna.co.kr/view/AKR20261206007700504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한날씨] 전 지역 대체로 흐림…곳에 따라 비·눈 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261206007300504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "北노동신문 \"김정은 방중으로 북중관계 새로운 전략적 단계로\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261204101800504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "북한서도 스마트폰 '간편 기부'…\"핵잠·군함 제작비 모금 강요\" | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261205043700504": {
    "tags": {

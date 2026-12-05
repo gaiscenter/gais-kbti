@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:40:43.819697",
+  "generated_at": "2026-12-05T23:26:44.313991",
   "query_date": "2026-12-05",
   "total_rows": 304,
   "dates": [
@@ -100,7 +100,7 @@
       -1.7265,
       -1.7302,
       0.6797,
-      0.7619
+      0.175
     ],
     "PRK_response": [
       4.1994,
@@ -133,7 +133,7 @@
       -0.8128,
       -0.9522,
       -0.3273,
-      -1.1702
+      -1.2397
     ],
     "JPN_threat": [
       -1.163,
@@ -401,8 +401,8 @@
     ]
   },
   "current": {
-    "PRK_threat": 0.7619,
-    "PRK_response": -1.1702,
+    "PRK_threat": 0.175,
+    "PRK_response": -1.2397,
     "JPN_threat": -0.9021,
     "JPN_response": -1.6957,
     "CHN_threat": -0.6236,
@@ -458,7 +458,7 @@
           -1.7265,
           -1.7302,
           0.6797,
-          0.7619
+          0.175
         ],
         "PRK_response": [
           4.1994,
@@ -491,7 +491,7 @@
           -0.8128,
           -0.9522,
           -0.3273,
-          -1.1702
+          -1.2397
         ],
         "JPN_threat": [
           -1.163,
@@ -759,8 +759,8 @@
         ]
       },
       "current": {
-        "PRK_threat": 0.7619,
-        "PRK_response": -1.1702,
+        "PRK_threat": 0.175,
+        "PRK_response": -1.2397,
         "JPN_threat": -0.9021,
         "JPN_response": -1.6957,
         "CHN_threat": -0.6236,
@@ -1146,7 +1146,7 @@
           -1.733,
           -1.1625,
           0.0487,
-          0.6667
+          -0.05
         ],
         "PRK_response": [
           3.5008,
@@ -1179,10 +1179,10 @@
           -1.9044,
           -1.788,
           -2.3403,
-          -1.1667
+          -1.796
         ],
         "JPN_threat": [
-          -2.6338,
+          -2.3168,
           -2.5373,
           0.1143,
           -1.7513,
@@ -1212,7 +1212,7 @@
           1.3435,
           -2.422,
           -1.8041,
-          -0.7125
+          -0.5273
         ],
         "JPN_response": [
           -2.8625,
@@ -1278,7 +1278,7 @@
           -2.8332,
           -2.2351,
           -1.2472,
-          -3.0013
+          -2.9015
         ],
         "CHN_response": [
           -1.9109,
@@ -1311,7 +1311,7 @@
           -2.2682,
           -1.7902,
           -1.8622,
-          -3.3521
+          -3.3291
         ],
         "USA_threat": [
           -3.5424,
@@ -1344,7 +1344,7 @@
           -1.9022,
           -2.0896,
           -1.5118,
-          -1.768
+          -1.3339
         ],
         "USA_response": [
           -2.3531,
@@ -1447,12 +1447,11 @@
         ]
       },
       "carried_forward": {
-        "JPN_response": true,
-        "CHN_response": true,
-        "RUS_threat": true,
-        "PRK_response": true,
+        "JPN_threat": true,
         "CHN_threat": true,
-        "JPN_threat": true
+        "CHN_response": true,
+        "JPN_response": true,
+        "RUS_threat": true
       }
     },
     "military": {
@@ -3504,8 +3503,8 @@
         ]
       },
       "carried_forward": {
-        "CHN_threat": true,
         "CHN_response": true,
+        "CHN_threat": true,
         "JPN_response": true,
         "RUS_response": true,
         "PRK_response": true,
@@ -3545,7 +3544,7 @@
           -0.0093,
           -0.0246,
           -0.0044,
-          -0.4619
+          -0.2857
         ],
         "PRK_response": [
           2.1069,
@@ -3578,7 +3577,7 @@
           -0.0566,
           -0.0373,
           -0.0,
-          -0.0
+          -0.9378
         ],
         "JPN_threat": [
           -0.4857,
@@ -3846,8 +3845,8 @@
         ]
       },
       "current": {
-        "PRK_threat": -0.4619,
-        "PRK_response": -0.0,
+        "PRK_threat": -0.2857,
+        "PRK_response": -0.9378,
         "JPN_threat": 0.0,
         "JPN_response": -1.0572,
         "CHN_threat": -0.9986,
@@ -4233,7 +4232,7 @@
           -0.0493,
           0.8071,
           -0.9238,
-          -0.3966
+          -0.2857
         ],
         "PRK_response": [
           1.3444,
@@ -4266,7 +4265,7 @@
           -1.1069,
           -0.2,
           -1.7857,
-          -1.1646
+          -0.9375
         ],
         "JPN_threat": [
           0.0,
@@ -4536,8 +4535,7 @@
       "carried_forward": {
         "RUS_threat": true,
         "RUS_response": true,
-        "JPN_response": true,
-        "PRK_threat": true
+        "JPN_response": true
       }
     },
     "cyber": {
@@ -4888,35 +4886,35 @@
     "window_days": 30,
     "run_date": "2026-12-05",
     "events": {
-      "total_events_matched": 9087,
-      "total_mentions_matched": 35487,
+      "total_events_matched": 9112,
+      "total_mentions_matched": 35576,
       "military_events": 232,
       "military_mentions": 948,
       "supply_events": 251,
       "supply_mentions": 1182,
-      "diplomatic_events": 989,
-      "diplomatic_mentions": 3709,
+      "diplomatic_events": 994,
+      "diplomatic_mentions": 3727,
       "by_partner": {
         "PRK": {
-          "events_all": 1678,
+          "events_all": 1694,
           "events_military": 65,
           "events_supply": 9,
-          "events_diplomatic": 155
+          "events_diplomatic": 160
         },
         "JPN": {
-          "events_all": 1174,
+          "events_all": 1178,
           "events_military": 19,
           "events_supply": 64,
           "events_diplomatic": 64
         },
         "CHN": {
-          "events_all": 2793,
+          "events_all": 2797,
           "events_military": 5,
           "events_supply": 81,
           "events_diplomatic": 528
         },
         "USA": {
-          "events_all": 2334,
+          "events_all": 2335,
           "events_military": 30,
           "events_supply": 85,
           "events_diplomatic": 131
@@ -4942,130 +4940,134 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-05",
-      "checked": 114,
-      "flagged": 104,
+      "checked": 120,
+      "flagged": 109,
       "flagged_urls": [
-        "https://macaudailytimes.com.mo/xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit.html",
-        "https://www.mk.ru/politics/2026/11/28/aziatskaya-strana-podnyala-istrebiteli-posle-priblizheniya-rossiyskikh-raketonoscev.html",
-        "https://www.deccanchronicle.com/world/asia/kim-xi-summit-key-takeaways-from-north-korea-leaders-china-visit-2010530",
-        "https://weeklyblitz.net/2026/12/04/south-koreas-dangerous-drift-toward-beijing-threatens-the-us-alliance-and-indo-pacific-security/",
-        "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
-        "https://www.dw.com/en/what-did-north-koreas-kim-get-out-of-china-state-visit-with-xi/a-80129915",
-        "https://www.asiaone.com:443/asia/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says",
-        "https://jowhar.com/north-koreas-kim-to-visit-china-signaling-closer-bilateral-relations/",
-        "https://www.etnews.com/20261203000246",
-        "http://www.dailyadvance.com/news/world/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/article_28f908a3-4bdb-5759-8c20-2c2338332242.html",
-        "https://ksevradio.com/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation/",
-        "https://www.indiablooms.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china-set-to-meet-xi-jinping/details",
-        "https://www.moneycontrol.com/news/business/after-years-of-leaning-on-putin-why-kim-jong-un-is-turning-back-to-xi-jinping-14094382.html",
-        "https://www.bostonglobe.com/2026/12/01/world/kim-jong-un-xi-jinping-korea-china/",
-        "https://www.businesstimes.com.sg/international/south-koreas-shipyards-are-booming-where-are-workers",
-        "http://www.bignewsnetwork.com/news/279470775/eu-sets-limits-on-hybrid-vehicle-imports-from-china-starting-december",
-        "https://www.koreaherald.com/article/10958474",
-        "https://www.fultonsun.com/news/2026/nov/28/us-targets-china-eu-with-new-tariffs-citing/",
-        "https://www.hngn.com/articles/274012/20261203/kim-holds-talks-xi-first-state-visit-china.htm",
-        "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/south-koreas-defectors-turned-lawmakers",
-        "https://www.etoday.co.kr/news/view/2654180",
-        "https://www.eurasiareview.com/05122026-russia-intensifies-winter-missile-and-drone-barrage-to-exhaust-ukraines-air-defenses-oped/",
-        "https://www.spotlightnepal.com/2026/11/30/north-koreas-leader-kim-jong-un-visit-china/",
-        "https://english.aawsat.com/world/5348898-seoul-north-koreas-1st-nuclear-powered-submarine-final-construction-stage",
-        "https://www.zerohedge.com/geopolitical/ukraine-says-north-korea-has-halted-arms-shipments-russia-over-seoul-row",
-        "https://www.eurasiareview.com/05122026-kims-beijing-gambit-reassuring-china-rebalancing-russia-and-reopening-the-american-option-analysis/",
-        "https://www.fnnews.com/news/202612011854020375",
-        "https://news.az/news/north-korea-s-leader-vows-to-deepen-strategic-cooperation-with-china",
-        "https://www.moneycontrol.com/world/north-korea-s-kim-jong-un-to-visit-china-amid-push-to-strengthen-ties-article-14091506.html",
-        "https://www.thehindu.com/education/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
-        "https://mustaqila.com/%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D8%B3%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84/",
-        "https://www.the-messenger.com/news/world/article_3f12b878-6d06-5422-92dc-a5c453d52a4e.html",
-        "https://www.ok.co.uk/tv/netflix-viewers-obsessed-period-drama-37936510",
-        "http://www.cecildaily.com/ap/world/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/article_ac19885f-1ea8-5691-9ffb-b36a305e7997.html",
-        "https://www.fnnews.com/news/202612011828211654",
-        "https://www.southcoastregister.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
-        "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/whos-on-kim-jong-uns-train-entourage-offers-clues-for-his-1st-state-visit-to-beijing",
-        "https://www.businesstimes.com.sg/international/north-koreas-kim-jong-un-heads-china-first-state-visit",
-        "http://www.dailyadvance.com/news/world/china-s-xi-jinping-will-host-north-korea-s-kim-jong-un-in-state-visit/article_dbfa1a03-b9cf-55c7-90ee-52202283d886.html",
-        "https://www.koreaherald.com/article/10959651",
-        "https://www.shorouknews.com/news/view.aspx?cdate=03122026&id=4f52c2fe-e290-43e2-a71d-47c4bd7dd06c",
-        "https://www.mundiario.com/internacional/ucrania-asegura-que-corea-norte-suspende-ayuda-militar-rusia/20261128021905455412.html",
-        "https://reason.com/2026/12/02/j-d-vance-just-explained-why-trumps-new-tariffs-might-be-illegal/",
-        "https://www.prokerala.com/news/articles/a1842557.html",
-        "https://www.jutarnji.hr/autoklub/aktualno/nova-pravila-pod-povecalom-europa-stiti-svoje-proizvodace-od-kineza-ali-su-i-toyota-i-kia-u-opasnosti-15771099",
-        "https://www.hngn.com/articles/274000/20261130/kim-makes-first-china-state-visit-before-xi-trump-summit.htm",
-        "https://www.koreaherald.com/article/10955517",
-        "https://arabic.euronews.com/2026/11/28/has-north-korea-suspended-its-military-support-for-russia",
-        "https://www.globaltimes.cn/page/202611/1375324.shtml",
-        "https://www.wikitree.co.kr/articles/1178563",
-        "https://www.union-bulletin.com/news/world/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/article_f74919cb-e18a-5f1b-8ddc-74c4d0ac78fb.html",
-        "https://nypost.com/2026/11/30/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-historic-state-visit/",
-        "https://www.stiripesurse.ro/liderul-nord-coreean-kim-jong-un-vrea-cele-mai-speciale-legaturi-strategice-cu-beijingul_3941419",
-        "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/",
-        "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-        "https://www.glassrpske.com/lat/novosti/svijet/kim-dzong-un-presao-granicu-sa-kinom-gdje-boravi-u-drzavnoj-posjeti/664597",
-        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291308&PAGE_CD=N0002&CMPT_CD=M0111",
-        "https://www.edaily.co.kr/News/Read?newsId=01111926645650968&mediaCodeNo=257",
         "https://www.wbrz.com/news/judge-dismisses-second-lawsuit-over-400-million-hyundai-dock-financing-ahead-of-key-port-meeting",
-        "https://www.thehindu.com/education/schools/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
-        "https://jornaldebrasilia.com.br/noticias/mundo/espionagem-sul-coreana-monitora-possivel-encontro-de-kim-jong-un-com-xi-jinping-na-china/",
-        "https://www.aol.com/articles/north-korea-kim-jong-un-061429000.html",
+        "https://www.businesstimes.com.sg/international/north-koreas-kim-jong-un-heads-china-first-state-visit",
+        "https://www.mundiario.com/internacional/ucrania-asegura-que-corea-norte-suspende-ayuda-militar-rusia/20261128021905455412.html",
+        "http://www.sydneysun.com/news/279477763/north-korean-leader-in-china-seeks-stronger-ties",
+        "https://news.az/news/eu-imports-112-billion-in-russian-lng-ahead-of-ban",
+        "https://mustaqila.com/%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D8%B3%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84/",
+        "http://www.cecildaily.com/ap/world/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/article_ac19885f-1ea8-5691-9ffb-b36a305e7997.html",
+        "https://www.the-messenger.com/news/world/article_3f12b878-6d06-5422-92dc-a5c453d52a4e.html",
         "https://www.dongascience.com:443/ko/news/81137",
-        "https://www.segye.com:443/newsView/20261201501486",
-        "https://www.eco-business.com/news/half-of-asia-pacifics-top-firms-see-nature-as-a-business-issue-but-one-in-five-makes-it-a-priority-nus/",
-        "https://www.hindustantimes.com/world-news/economic-cooperation-nuclear-weapons-and-shift-from-russia-inside-kim-jong-un-s-meeting-with-xi-jinping-101796278108841.html",
-        "https://www.hankookilbo.com/news/article/A2026113009310002968",
-        "https://www.arkansasonline.com/news/2026/dec/01/n-koreas-kim-to-visit-china-at-invitation-of/",
-        "https://www.bordermail.com.au/story/9401208/kim-arrives-in-beijing-for-landmark-china-state-visit/",
+        "https://www.shorouknews.com/news/view.aspx?cdate=03122026&id=4f52c2fe-e290-43e2-a71d-47c4bd7dd06c",
+        "https://redstate.com/kyle-becker/2026/11/27/guess-who-turned-up-in-the-usaid-files-anthropic-because-of-course-it-did-n2209858",
+        "https://www.koreaherald.com/article/10959651",
+        "https://bankwars.gr/asiatika-chrimatistiria-anodiki-premiera-ston-dekemvrio-me-odigo-tous-imiagogous/",
+        "http://www.dailyadvance.com/news/world/china-s-xi-jinping-will-host-north-korea-s-kim-jong-un-in-state-visit/article_dbfa1a03-b9cf-55c7-90ee-52202283d886.html",
+        "https://biz.chosun.com/distribution/food/2026/12/03/SRXMBYIJ45CILMPZ3KVKBYM5OU/",
+        "https://www.2news.com/news/national/china-s-xi-jinping-to-host-north-korea-s-kim-jong-un-in-state-visit/article_24814d29-968d-5cd7-935e-47cb04230936.html",
+        "https://www.timescall.com/2026/11/30/xi-jinping-kim-jong-un-china/",
+        "https://www.eurasiareview.com/05122026-kims-beijing-gambit-reassuring-china-rebalancing-russia-and-reopening-the-american-option-analysis/",
+        "http://www.dailyadvance.com/news/world/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/article_28f908a3-4bdb-5759-8c20-2c2338332242.html",
         "https://www.shorouknews.com/news/view.aspx?cdate=02122026&id=529bc9ef-8103-4456-9598-02e5430ef0b6",
-        "https://www.prokerala.com/news/articles/a1844423.html",
-        "https://www.wikitree.co.kr/articles/1180346",
+        "https://www.etoday.co.kr/news/view/2654180",
+        "https://www.presstv.co.uk/Detail/2026/12/01/782060/rs-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china",
+        "https://www.thehindu.com/education/schools/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
+        "https://www.edaily.co.kr/News/Read?newsId=01111926645650968&mediaCodeNo=257",
+        "https://www.fnnews.com/news/202612011854020375",
+        "http://www.bignewsnetwork.com/news/279470775/eu-sets-limits-on-hybrid-vehicle-imports-from-china-starting-december",
+        "https://www.fnnews.com/news/202612011828211654",
+        "https://www.ok.co.uk/tv/netflix-viewers-obsessed-period-drama-37936510",
+        "https://www.thehindu.com/education/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
+        "https://www.ammonnews.net/article/1048870",
         "http://www.stardem.com/ap/world/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article_516b357a-127f-58fc-9b66-10fccb1062a2.html",
-        "https://www.mk.ru/politics/2026/12/05/glava-belogo-doma-prokommentiroval-razvitie-vzaimodeystviya-mezhdu-pekinom-i-pkhenyanom.html",
-        "http://en.people.cn/n3/2026/1201/c90000-20524648.html",
-        "https://www.mzamin.com/article/65282",
+        "https://www.fnnews.com/news/202612031100116620",
         "https://www.hngn.com/articles/274012/20261201/kim-holds-talks-xi-first-state-visit-china.htm",
+        "https://arabic.euronews.com/2026/11/28/has-north-korea-suspended-its-military-support-for-russia",
+        "https://informer.rs/planeta/vesti/1174555/kim-dzong-un-si-djinping-poseta-kini",
+        "https://www.hurriyet.com.tr/dunya/asya-ulkesinden-turkiyeye-ovgu-dolu-sozler-tarihi-isbirligini-guney-kore-basini-duyurdu-ihalarin-guc-merkezi-43402891",
+        "https://24tv.ua/ru/vzryv-sarove-ogryzko-predupredil-o-riske-novyh-katastrof-rossii_n3220770",
+        "https://www.hngn.com/articles/274000/20261130/kim-makes-first-china-state-visit-before-xi-trump-summit.htm",
+        "https://www.aol.com/articles/north-korea-kim-jong-un-061429000.html",
+        "https://www.winnipegfreepress.com/world/2026/12/02/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi",
+        "https://www.stiripesurse.ro/liderul-nord-coreean-kim-jong-un-vrea-cele-mai-speciale-legaturi-strategice-cu-beijingul_3941419",
+        "https://www.glassrpske.com/lat/novosti/svijet/kim-dzong-un-presao-granicu-sa-kinom-gdje-boravi-u-drzavnoj-posjeti/664597",
+        "https://www.southcoastregister.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+        "https://24tv.ua/ru/kitaj-mozhet-ogranichit-podderzhku-rossii-gordon-objasnil-prichiny_n3220778",
+        "https://www.yeniakit.com.tr/haber/cin-sinirinda-kim-jong-un-hareketliligi-2036110.html",
+        "https://www.wnmufm.org/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit",
+        "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
+        "https://www.deccanchronicle.com/world/asia/kim-xi-summit-key-takeaways-from-north-korea-leaders-china-visit-2010530",
+        "https://nypost.com/2026/11/30/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-historic-state-visit/",
+        "https://www.asiaone.com:443/asia/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says",
+        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291308&PAGE_CD=N0002&CMPT_CD=M0111",
+        "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
+        "https://www.hankookilbo.com/news/article/A2026113009310002968",
+        "https://www.moneycontrol.com/news/business/after-years-of-leaning-on-putin-why-kim-jong-un-is-turning-back-to-xi-jinping-14094382.html",
+        "https://www.hani.co.kr/arti/opinion/column/765191.html",
+        "https://www.bostonglobe.com/2026/12/01/world/kim-jong-un-xi-jinping-korea-china/",
+        "https://www.jutarnji.hr/autoklub/aktualno/nova-pravila-pod-povecalom-europa-stiti-svoje-proizvodace-od-kineza-ali-su-i-toyota-i-kia-u-opasnosti-15771099",
+        "https://www.koreatimes.co.kr/business/tech-science/20261204/seoul-robotics-takes-decade-of-autonomous-driving-expertise-to-incheon-airport",
+        "https://www.bordermail.com.au/story/9401208/kim-arrives-in-beijing-for-landmark-china-state-visit/",
+        "https://www.wikitree.co.kr/articles/1180346",
+        "https://reason.com/2026/12/02/j-d-vance-just-explained-why-trumps-new-tariffs-might-be-illegal/",
+        "https://weeklyblitz.net/2026/12/04/south-koreas-dangerous-drift-toward-beijing-threatens-the-us-alliance-and-indo-pacific-security/",
+        "https://www.prokerala.com/news/articles/a1844423.html",
+        "https://www.mk.ru/politics/2026/11/28/aziatskaya-strana-podnyala-istrebiteli-posle-priblizheniya-rossiyskikh-raketonoscev.html",
+        "https://macaudailytimes.com.mo/xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit.html",
+        "https://www.etnews.com/20261203000246",
+        "https://www.fultonsun.com/news/2026/nov/28/us-targets-china-eu-with-new-tariffs-citing/",
+        "https://www.dw.com/en/what-did-north-koreas-kim-get-out-of-china-state-visit-with-xi/a-80129915",
+        "https://www.hindustantimes.com/world-news/economic-cooperation-nuclear-weapons-and-shift-from-russia-inside-kim-jong-un-s-meeting-with-xi-jinping-101796278108841.html",
+        "https://www.zerohedge.com/geopolitical/ukraine-says-north-korea-has-halted-arms-shipments-russia-over-seoul-row",
+        "https://www.prnewswire.com/news-releases/global-times-why-chinas-trade-surplus-turns-out-to-benefit-the-world-302956648.html",
+        "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/whos-on-kim-jong-uns-train-entourage-offers-clues-for-his-1st-state-visit-to-beijing",
+        "https://www.arkansasonline.com/news/2026/dec/01/n-koreas-kim-to-visit-china-at-invitation-of/",
+        "https://www.eurasiareview.com/05122026-russia-intensifies-winter-missile-and-drone-barrage-to-exhaust-ukraines-air-defenses-oped/",
+        "https://www.indiablooms.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china-set-to-meet-xi-jinping/details",
+        "https://www.union-bulletin.com/news/world/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/article_f74919cb-e18a-5f1b-8ddc-74c4d0ac78fb.html",
+        "https://english.aawsat.com/world/5348898-seoul-north-koreas-1st-nuclear-powered-submarine-final-construction-stage",
+        "https://jornaldebrasilia.com.br/noticias/mundo/espionagem-sul-coreana-monitora-possivel-encontro-de-kim-jong-un-com-xi-jinping-na-china/",
+        "https://www.koreaherald.com/article/10955517",
+        "https://www.donga.com/news/Culture/article/all/20261205/135147507/1",
+        "https://jowhar.com/north-koreas-kim-to-visit-china-signaling-closer-bilateral-relations/",
+        "https://www.segye.com:443/newsView/20261201501486",
+        "https://www.wikitree.co.kr/articles/1178563",
+        "https://www.sudouest.fr/international/asie/coree-du-nord/sommet-chine-coree-du-nord-que-retenir-de-la-visite-d-etat-du-dictateur-nord-coreen-en-chine-31764630.php",
+        "https://jamestown.org/united-front-middleman-links-seoul-to-zhejiang/",
         "https://n-mar.ru/politics/38078-tramp-anonsiroval-vstrechu-s-kim-chen-ynom.html",
         "http://inews24.com/view/2034195",
-        "https://news.az/news/eu-imports-112-billion-in-russian-lng-ahead-of-ban",
-        "https://www.2news.com/news/national/china-s-xi-jinping-to-host-north-korea-s-kim-jong-un-in-state-visit/article_24814d29-968d-5cd7-935e-47cb04230936.html",
-        "https://www.hellenicshippingnews.com/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
-        "https://redstate.com/kyle-becker/2026/11/27/guess-who-turned-up-in-the-usaid-files-anthropic-because-of-course-it-did-n2209858",
-        "https://www.wnmufm.org/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit",
-        "https://bankwars.gr/asiatika-chrimatistiria-anodiki-premiera-ston-dekemvrio-me-odigo-tous-imiagogous/",
-        "https://www.ammonnews.net/article/1048870",
-        "https://www.sudouest.fr/international/asie/coree-du-nord/sommet-chine-coree-du-nord-que-retenir-de-la-visite-d-etat-du-dictateur-nord-coreen-en-chine-31764630.php",
-        "https://www.aol.com/articles/asias-factory-activity-expands-outlook-031109000.html",
-        "https://www.koreatimes.co.kr/business/tech-science/20261204/seoul-robotics-takes-decade-of-autonomous-driving-expertise-to-incheon-airport",
-        "https://jamestown.org/united-front-middleman-links-seoul-to-zhejiang/",
-        "https://www.presstv.co.uk/Detail/2026/12/01/782060/rs-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china",
         "https://www.hindustantimes.com/world-news/what-to-know-about-north-korean-leader-kim-jong-un-s-latest-visit-to-china-and-his-meeting-with-xi-jinping-101796097924219.html",
-        "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
-        "https://biz.chosun.com/distribution/food/2026/12/03/SRXMBYIJ45CILMPZ3KVKBYM5OU/",
-        "https://www.fnnews.com/news/202612031516549371",
-        "https://www.timescall.com/2026/11/30/xi-jinping-kim-jong-un-china/",
-        "https://www.yeniakit.com.tr/haber/cin-sinirinda-kim-jong-un-hareketliligi-2036110.html",
-        "https://informer.rs/planeta/vesti/1174555/kim-dzong-un-si-djinping-poseta-kini",
+        "https://www.businesstimes.com.sg/international/south-koreas-shipyards-are-booming-where-are-workers",
+        "https://www.moneycontrol.com/world/north-korea-s-kim-jong-un-to-visit-china-amid-push-to-strengthen-ties-article-14091506.html",
+        "https://www.eco-business.com/news/half-of-asia-pacifics-top-firms-see-nature-as-a-business-issue-but-one-in-five-makes-it-a-priority-nus/",
+        "https://www.spotlightnepal.com/2026/11/30/north-koreas-leader-kim-jong-un-visit-china/",
+        "https://www.mzamin.com/article/65282",
+        "https://www.hngn.com/articles/274012/20261203/kim-holds-talks-xi-first-state-visit-china.htm",
         "https://www.mpacorn.com/articles/the-man-who-helped-bring-worldclass-jazz-to-ventura-county/",
-        "https://www.prnewswire.com/news-releases/global-times-why-chinas-trade-surplus-turns-out-to-benefit-the-world-302956648.html",
-        "http://www.sydneysun.com/news/279477763/north-korean-leader-in-china-seeks-stronger-ties",
-        "https://www.winnipegfreepress.com/world/2026/12/02/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi",
-        "https://www.fnnews.com/news/202612031100116620",
-        "https://www.donga.com/news/Culture/article/all/20261205/135147507/1"
+        "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/south-koreas-defectors-turned-lawmakers",
+        "https://www.koreaherald.com/article/10958474",
+        "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/",
+        "https://www.mk.ru/politics/2026/12/05/glava-belogo-doma-prokommentiroval-razvitie-vzaimodeystviya-mezhdu-pekinom-i-pkhenyanom.html",
+        "https://www.hellenicshippingnews.com/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+        "https://ksevradio.com/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation/",
+        "https://news.az/news/north-korea-s-leader-vows-to-deepen-strategic-cooperation-with-china",
+        "https://www.aol.com/articles/asias-factory-activity-expands-outlook-031109000.html",
+        "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+        "http://en.people.cn/n3/2026/1201/c90000-20524648.html",
+        "https://www.prokerala.com/news/articles/a1842557.html",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868973",
+        "https://www.globaltimes.cn/page/202611/1375324.shtml",
+        "https://www.fnnews.com/news/202612031516549371"
       ],
       "corrections_applied": 30,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 12,
+      "api_calls": 16,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 22856,
-        "output_tokens": 2408,
+        "input_tokens": 28713,
+        "output_tokens": 2940,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 99,
+      "cache_hits": 101,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.JPN_response",
-        "diplomatic.PRK_threat",
         "diplomatic.RUS_response",
         "diplomatic.RUS_threat",
         "military.PRK_response",
@@ -5075,7 +5077,6 @@
         "overall.CHN_threat",
         "overall.JPN_response",
         "overall.JPN_threat",
-        "overall.PRK_response",
         "overall.RUS_threat",
         "supply.CHN_response",
         "supply.CHN_threat",
@@ -5084,7 +5085,7 @@
         "supply.PRK_response",
         "supply.RUS_response"
       ],
-      "carried_forward_count": 19
+      "carried_forward_count": 17
     }
   },
   "partner_names": {
@@ -5097,6 +5098,43 @@
   "note": "KBTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
+      "PRK_response": [
+        {
+          "url": "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html",
+          "goldstein": 4.0,
+          "mentions": 6,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "PYONGYANG",
+          "event_code": "036",
+          "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
+          "days_ago": 0
+        }
+      ],
+      "PRK_threat": [
+        {
+          "url": "https://biz.heraldcorp.com/article/10960156",
+          "goldstein": -4.0,
+          "mentions": 4,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "160",
+          "title": "북한 ‘태권도 유네스코 선점’에 흔들린 종주국…정치권 ‘네 탓 공방’ - 헤럴드경제",
+          "days_ago": 0
+        },
+        {
+          "url": "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html",
+          "goldstein": 1.0,
+          "mentions": 4,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "040",
+          "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
+          "days_ago": 0
+        }
+      ],
+      "JPN_threat": [],
+      "CHN_threat": [],
+      "CHN_response": [],
       "USA_response": [
         {
           "url": "https://www.edaily.co.kr/News/Read?newsId=01705606645675568&mediaCodeNo=257",
@@ -5110,21 +5148,6 @@
         }
       ],
       "JPN_response": [],
-      "CHN_response": [],
-      "RUS_threat": [],
-      "PRK_threat": [
-        {
-          "url": "https://biz.heraldcorp.com/article/10960156",
-          "goldstein": -4.0,
-          "mentions": 4,
-          "actor1": "NORTH KOREA",
-          "actor2": "SOUTH KOREA",
-          "event_code": "160",
-          "title": "북한 ‘태권도 유네스코 선점’에 흔들린 종주국…정치권 ‘네 탓 공방’ - 헤럴드경제",
-          "days_ago": 0
-        }
-      ],
-      "PRK_response": [],
       "USA_threat": [
         {
           "url": "https://www.edaily.co.kr/News/Read?newsId=01705606645675568&mediaCodeNo=257",
@@ -5137,94 +5160,41 @@
           "days_ago": 0
         }
       ],
-      "CHN_threat": [],
-      "JPN_threat": []
-    },
-    "supply": {
-      "CHN_threat": [],
-      "USA_response": [
-        {
-          "url": "http://www.newstomato.com/ReadNews.aspx?no=1322116",
-          "goldstein": 7.4,
-          "mentions": 2,
-          "actor1": "SAMSUNG",
-          "actor2": "UNITED STATES",
-          "event_code": "071",
-          "title": "[IB토마토]삼성SDS, 투자용 CB 운영자금으로…현금 4조 두고 빚부터",
-          "days_ago": 4
-        }
-      ],
-      "CHN_response": [],
-      "USA_threat": [
-        {
-          "url": "https://www.eurasiareview.com/28112026-us-backs-iaea-authority-to-negotiate-south-korean-submarine-safeguards-after-china-objects/",
-          "goldstein": 6.4,
-          "mentions": 5,
-          "actor1": "UNITED STATES",
-          "actor2": "SOUTH KOREA",
-          "event_code": "061",
-          "title": "US Backs IAEA Authority To Negotiate South Korean Submarine Safeguards After China Objects - Eurasia Review",
-          "days_ago": 7
-        },
-        {
-          "url": "https://alaska-native-news.com/us-backs-iaea-authority-to-negotiate-south-korean-submarine-safeguards-after-china-objects87315-2/87315/",
-          "goldstein": 6.4,
-          "mentions": 2,
-          "actor1": "UNITED STATES",
-          "actor2": "SOUTH KOREA",
-          "event_code": "061",
-          "title": "US backs IAEA authority to negotiate South Korean submarine safeguards after China objects – Alaska Native News",
-          "days_ago": 5
-        }
-      ],
-      "JPN_response": [],
-      "RUS_response": [],
-      "PRK_response": [],
-      "JPN_threat": []
+      "RUS_threat": []
     },
     "diplomatic": {
-      "USA_response": [
+      "PRK_response": [
         {
-          "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
-          "goldstein": 7.0,
-          "mentions": 10,
-          "actor1": "SOUTH KOREA",
-          "actor2": "WASHINGTON",
-          "event_code": "084",
-          "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
-          "days_ago": 1
-        },
-        {
-          "url": "https://www.koreaherald.com/article/10959450",
-          "goldstein": 2.8,
-          "mentions": 8,
-          "actor1": "SEOUL",
-          "actor2": "US OFFICIAL",
-          "event_code": "043",
-          "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald",
-          "days_ago": 1
-        }
-      ],
-      "USA_threat": [
-        {
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01705606645675568&mediaCodeNo=257",
-          "goldstein": 2.8,
-          "mentions": 4,
-          "actor1": "THE US",
-          "actor2": "SOUTH KOREA",
-          "event_code": "043",
-          "title": "전작권 환수하려다 전략적 자율성 잃는다면[김관용의 軍界一學]",
+          "url": "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html",
+          "goldstein": 4.0,
+          "mentions": 6,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "PYONGYANG",
+          "event_code": "036",
+          "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
           "days_ago": 0
         },
         {
-          "url": "https://www.koreaherald.com/article/10959450",
-          "goldstein": 1.9,
-          "mentions": 8,
-          "actor1": "US OFFICIAL",
-          "actor2": "SEOUL",
-          "event_code": "042",
-          "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald",
-          "days_ago": 1
+          "url": "https://www.breitbart.com/politics/2026/11/26/report-expansion-at-north-korean-nuclear-facility-could-help-make-more-weapons-grade-uranium/",
+          "goldstein": 0.0,
+          "mentions": 2,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "NORTH KOREAN",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 7
+        }
+      ],
+      "PRK_threat": [
+        {
+          "url": "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html",
+          "goldstein": 1.0,
+          "mentions": 4,
+          "actor1": "PYONGYANG",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "040",
+          "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
+          "days_ago": 0
         }
       ],
       "CHN_response": [
@@ -5273,23 +5243,95 @@
       ],
       "RUS_threat": [],
       "RUS_response": [],
-      "PRK_response": [
+      "USA_threat": [
         {
-          "url": "https://www.breitbart.com/politics/2026/11/26/report-expansion-at-north-korean-nuclear-facility-could-help-make-more-weapons-grade-uranium/",
-          "goldstein": 0.0,
-          "mentions": 2,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "NORTH KOREAN",
-          "event_code": "010",
-          "title": null,
-          "days_ago": 7
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01705606645675568&mediaCodeNo=257",
+          "goldstein": 2.8,
+          "mentions": 4,
+          "actor1": "THE US",
+          "actor2": "SOUTH KOREA",
+          "event_code": "043",
+          "title": "전작권 환수하려다 전략적 자율성 잃는다면[김관용의 軍界一學]",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10959450",
+          "goldstein": 1.9,
+          "mentions": 8,
+          "actor1": "US OFFICIAL",
+          "actor2": "SEOUL",
+          "event_code": "042",
+          "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald",
+          "days_ago": 1
         }
       ],
+      "USA_response": [
+        {
+          "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
+          "goldstein": 7.0,
+          "mentions": 10,
+          "actor1": "SOUTH KOREA",
+          "actor2": "WASHINGTON",
+          "event_code": "084",
+          "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
+          "days_ago": 1
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10959450",
+          "goldstein": 2.8,
+          "mentions": 8,
+          "actor1": "SEOUL",
+          "actor2": "US OFFICIAL",
+          "event_code": "043",
+          "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald",
+          "days_ago": 1
+        }
+      ],
+      "JPN_response": []
+    },
+    "supply": {
+      "USA_response": [
+        {
+          "url": "http://www.newstomato.com/ReadNews.aspx?no=1322116",
+          "goldstein": 7.4,
+          "mentions": 2,
+          "actor1": "SAMSUNG",
+          "actor2": "UNITED STATES",
+          "event_code": "071",
+          "title": "[IB토마토]삼성SDS, 투자용 CB 운영자금으로…현금 4조 두고 빚부터",
+          "days_ago": 4
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "https://www.eurasiareview.com/28112026-us-backs-iaea-authority-to-negotiate-south-korean-submarine-safeguards-after-china-objects/",
+          "goldstein": 6.4,
+          "mentions": 5,
+          "actor1": "UNITED STATES",
+          "actor2": "SOUTH KOREA",
+          "event_code": "061",
+          "title": "US Backs IAEA Authority To Negotiate South Korean Submarine Safeguards After China Objects - Eurasia Review",
+          "days_ago": 7
+        },
+        {
+          "url": "https://alaska-native-news.com/us-backs-iaea-authority-to-negotiate-south-korean-submarine-safeguards-after-china-objects87315-2/87315/",
+          "goldstein": 6.4,
+          "mentions": 2,
+          "actor1": "UNITED STATES",
+          "actor2": "SOUTH KOREA",
+          "event_code": "061",
+          "title": "US backs IAEA authority to negotiate South Korean submarine safeguards after China objects – Alaska Native News",
+          "days_ago": 5
+        }
+      ],
+      "CHN_response": [],
+      "CHN_threat": [],
       "JPN_response": [],
-      "PRK_threat": []
+      "RUS_response": [],
+      "PRK_response": [],
+      "JPN_threat": []
     },
     "military": {
-      "RUS_response": [],
       "USA_response": [
         {
           "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
@@ -5302,6 +5344,7 @@
           "days_ago": 1
         }
       ],
+      "RUS_response": [],
       "PRK_threat": [],
       "PRK_response": []
     }
@@ -5576,6 +5619,16 @@
       ],
       "PRK_threat": [
         {
+          "url": "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html",
+          "goldstein": 1.0,
+          "mentions": 6,
+          "actor1": "북한",
+          "actor2": "한국",
+          "event_code": "040",
+          "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
+          "days_ago": 0
+        },
+        {
           "url": "https://nypost.com/2026/11/30/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-historic-state-visit/",
           "goldstein": 1.0,
           "mentions": 4,
@@ -5598,14 +5651,14 @@
           "days_ago": 0
         },
         {
-          "url": "https://nypost.com/2026/11/30/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-historic-state-visit/",
+          "url": "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html",
           "goldstein": 1.0,
-          "mentions": 4,
+          "mentions": 6,
           "actor1": "한국",
           "actor2": "북한",
           "event_code": "040",
-          "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in historic state visit",
-          "days_ago": 5
+          "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
+          "days_ago": 0
         }
       ],
       "USA_response": [
@@ -5827,14 +5880,20 @@
     }
   },
   "commentary": {
-    "ko": "한국 → 미국 외교채널이 어제 대비 0.34포인트 상승하여 협력에서 긴장으로 방향을 돌렸다. 미국 대표부의 한국 디지털 규제에 대한 무역법 301조 조사 추진 보도가 긴장을 높였으나, 한국 특사의 미-북 대화 가능성 언급과 USFK 사령관의 한미 억제 노력 강조 보도가 이를 부분적으로 상쇄했다. 한국 → 북한 외교채널은 협력 쪽으로 0.17포인트 개선되어 -0.67을 유지했으며, 이는 Lee의 태권도 공동 등재 추구 의지와 트럼프 북한 정상 회담 추진 보도에 따른 것이다. 중국 → 한국과 한국 → 중국의 공급망채널은 모두 어제 대비 1.0포인트 협력 쪽으로 하락하여 -1.0에 도달했으며, 연합전선 중개인을 통한 서울-저장성 연계와 북한 지도자의 중국과 전략 협력 심화 약속 보도가 양방향 경제 관계 개선을 반영했다.",
-    "en": "South Korea → US diplomatic channel rose 0.34 points from yesterday, shifting from cooperation toward tension at -0.67. A US USTR report on potential Section 301 investigation into Korean digital regulations increased tension, while South Korean envoy comments on US-North Korea dialogue possibilities and USFK Chief statements on deterrence efforts partially offset this. South Korea → North Korea diplomatic channel improved 0.17 points toward cooperation, maintaining -0.67, reflecting Lee's pledge to pursue joint taekwondo listing and reports of Trump-Kim summit plans. Both China → South Korea and South Korea → China supply chain channels fell 1.0 point toward cooperation to reach -1.0, reflecting economic relationship improvements linked to United Front mediation connecting Seoul and Zhejiang, and North Korea's leader pledge to deepen strategic cooperation with China.",
+    "ko": "한국 → 미국 외교 채널이 어제 대비 0.34 상승하며 협력에서 긴장 쪽으로 움직였다. 미국 무역대표부가 한국의 디지털 규제를 명분으로 무역법 301조 조사를 나설 수 있다는 보도가 긴장을 높였으나, 한국 특사가 미-북한 대화 가능성을 언급하고 한미 핵협의그룹 회의 개최 소식이 나오면서 부분적으로 상쇄되었다. 중국 → 한국과 한국 → 중국의 공급망 채널이 모두 1.0씩 하락하며 협력 방향으로 크게 움직였다. 중국과의 연합전선 중개자 연결 보도와 북한 지도자의 중국 방문 계획 보도가 양방향에서 긴장을 낮추었다. 북한 → 한국 전체 채널은 5.28 하락하며 협력 쪽으로 급격히 움직였으나, 외교 채널 기사들이 이를 완전히 상쇄하지는 못했다. 한국-일본, 한국-러시아 관계는 오늘 새로운 증거가 없다.",
+    "en": "The Korea→US diplomatic channel rose 0.34 from yesterday, shifting toward tension. Reports of potential US trade investigations into Korean digital regulations increased tension, while announcements of US-North Korea dialogue possibility and the upcoming 7th Korea-US Nuclear Consultative Group meeting provided partial offset. Both China→Korea and Korea→China supply-chain channels fell 1.0 each, moving significantly toward cooperation. Reports of a United Front middleman linking Seoul to Zhejiang and North Korea's planned China visit lowered bilateral tension. The DPRK→Korea overall channel dropped sharply by 5.28 toward cooperation, though diplomatic articles did not fully neutralize the movement. No new evidence emerged today for Korea-Japan and Korea-Russia relations.",
     "sources": [
       {
         "url": "https://www.prokerala.com/news/articles/a1844788.html",
         "title": "South Korean envoy says possibility of US-North Korea dialogue remains",
         "actor1": "한국",
         "actor2": "미국"
+      },
+      {
+        "url": "https://jamestown.org/united-front-middleman-links-seoul-to-zhejiang/",
+        "title": "United Front Middleman Links Seoul to Zhejiang - Jamestown",
+        "actor1": "중국",
+        "actor2": "한국"
       },
       {
         "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206028",
@@ -5849,6 +5908,24 @@
         "actor2": "한국"
       },
       {
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=30112026&id=9057fa4b-8d7c-414a-a936-443802b7caf4",
+        "title": "كيم جونج أون يزور الصين بدعوة من الرئيس شي جين بينج - \r\n        بوابة الشروق",
+        "actor1": "한국",
+        "actor2": "중국"
+      },
+      {
+        "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
+        "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
+        "actor1": "미국",
+        "actor2": "한국"
+      },
+      {
+        "url": "https://news.bg/int-politics/phenyan-bil-blizko-do-sazdavaneto-na-atomna-podvodnitsa.html",
+        "title": "Пхенян бил близко до създаването на атомна подводница - News.bg",
+        "actor1": "북한",
+        "actor2": "한국"
+      },
+      {
         "url": "https://www.koreaherald.com/article/10959795",
         "title": "Lee vows to seek joint taekwondo listing after North's UNESCO win - The Korea Herald",
         "actor1": "한국",
@@ -5859,28 +5936,10 @@
         "title": "Трамп анонсировал встречу с Ким Чен Ыном » ИА \"Нарьян-мар online\"",
         "actor1": "한국",
         "actor2": "북한"
-      },
-      {
-        "url": "https://jamestown.org/united-front-middleman-links-seoul-to-zhejiang/",
-        "title": "United Front Middleman Links Seoul to Zhejiang - Jamestown",
-        "actor1": "중국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://news.az/news/north-korea-s-leader-vows-to-deepen-strategic-cooperation-with-china",
-        "title": "North Korea's leader vows to deepen strategic cooperation with China | News.az",
-        "actor1": "중국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.shorouknews.com/news/view.aspx?cdate=30112026&id=9057fa4b-8d7c-414a-a936-443802b7caf4",
-        "title": "كيم جونج أون يزور الصين بدعوة من الرئيس شي جين بينج - \r\n        بوابة الشروق",
-        "actor1": "한국",
-        "actor2": "중국"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-05T14:42:01.669387",
+    "generated_at": "2026-12-05T23:28:41.988748",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
