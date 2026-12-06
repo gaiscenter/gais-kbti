@@ -1,20 +1,20 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T14:42:47.232862",
+ "generated_at": "2026-12-06T23:39:40.789556",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 33,
- "n_coded": 33,
+ "n_articles": 48,
+ "n_coded": 48,
  "n_relevant": 3,
  "stats": {
-  "api_calls": 28,
+  "api_calls": 15,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 317574,
-  "input_uncached": 13207,
+  "cache_read": 164668,
+  "input_uncached": 5928,
   "folded": 0
  },
  "articles": {
@@ -32,19 +32,33 @@
    "mentions": 12,
    "title": "Swipe right on androids? China proposes rulebook on robot romance - WXII"
   },
+  "https://www.androidpolice.com/i-thought-id-never-pay-for-ai-but-galaxy-claw-is-changing-my-mind/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "I thought I'd never pay for AI, but Galaxy Claw is changing my mind"
+  },
+  "https://www.kmib.co.kr/article/20261206501271": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "K뷰티 ‘수출 잔치’ 속 과제⋯ 색조 부진에 中 거센 추격 - 국민일보"
+  },
+  "https://engineeringevil.com/2012/09/07/samsung-accused-of-exploiting-younger-workers-in-china/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung accused of exploiting younger workers in China – Engineering Evil"
+  },
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291308&PAGE_CD=N0002&CMPT_CD=M0136": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
    "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니 - 오마이뉴스"
-  },
-  "https://www.sentinelassam.com/cities/guwahati-city/assam-activist-dr-dibyajyoti-saikia-to-represent-india-at-global-human-rights-conference-in-seoul": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Assam Activist Dr Dibyajyoti Saikia to Represent India at Global Human Rights Conference in Seoul"
   },
   "https://dailyaaj.com.pk/news/165424": {
    "tags": {
@@ -53,26 +67,26 @@
    "mentions": 10,
    "title": "بدلتا عالمی نظام | Daily Aaj"
   },
+  "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review - GSMArena.com news"
+  },
+  "https://www.sentinelassam.com/cities/guwahati-city/assam-activist-dr-dibyajyoti-saikia-to-represent-india-at-global-human-rights-conference-in-seoul": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Assam Activist Dr Dibyajyoti Saikia to Represent India at Global Human Rights Conference in Seoul"
+  },
   "https://biz.heraldcorp.com/article/10960228": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
    "title": "이랜드 떠나는 뉴발도 70% 파격 세일할까?…과거 푸마 사례 살펴보니 - 헤럴드경제"
-  },
-  "https://www.20minutos.es/internacional/japon-se-rearma-con-misiles-largo-alcance-frente-china-rusia-corea-norte-desafiando-ocho-decadas-pacifismo_7069904_0.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Japón se rearma con misiles de largo alcance frente a China, Rusia y Corea del Norte desafiando ocho décadas de pacifismo"
-  },
-  "https://www.wnp.pl/rynki/usa-dywan-sztabka-zlota-korona-najciekawsze-podarunki-dla-prezydenta-trumpa,1127182.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "USA: Dywan, sztabka złota, korona - najciekawsze podarunki dla prezydenta Trumpa"
   },
   "https://www.segye.com:443/newsView/20261206505836": {
    "tags": {
@@ -81,13 +95,6 @@
    "mentions": 10,
    "title": "전북 6개 철도사업 국가계획 반영…14개 시군 철도망 구축 기대 | 세계일보"
   },
-  "https://www.money.pl/finanse/samolot-zloto-i-rolex-takie-prezenty-dostaje-donald-trump-7358619085764992a.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samolot, złoto i Rolex. Takie prezenty dostaje Donald Trump"
-  },
   "https://www.fnnews.com/news/202612061806139291": {
    "tags": {
     "v1": "no"
@@ -95,12 +102,40 @@
    "mentions": 10,
    "title": "이기인, '曺 탄핵 반대' 단식 7일차…장동혁 내주 초 단식장 방문할 듯(종합) - 파이낸셜뉴스"
   },
-  "https://engineeringevil.com/2012/09/07/samsung-accused-of-exploiting-younger-workers-in-china/": {
+  "https://www.20minutos.es/internacional/japon-se-rearma-con-misiles-largo-alcance-frente-china-rusia-corea-norte-desafiando-ocho-decadas-pacifismo_7069904_0.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Samsung accused of exploiting younger workers in China – Engineering Evil"
+   "title": "Japón se rearma con misiles de largo alcance frente a China, Rusia y Corea del Norte desafiando ocho décadas de pacifismo"
+  },
+  "https://www.money.pl/finanse/samolot-zloto-i-rolex-takie-prezenty-dostaje-donald-trump-7358619085764992a.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samolot, złoto i Rolex. Takie prezenty dostaje Donald Trump"
+  },
+  "https://www.wnp.pl/rynki/usa-dywan-sztabka-zlota-korona-najciekawsze-podarunki-dla-prezydenta-trumpa,1127182.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "USA: Dywan, sztabka złota, korona - najciekawsze podarunki dla prezydenta Trumpa"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01170966645676224&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "“한·러와 북·러는 제로섬 아냐”…이견 좁히고 경제협력 넓혀야"
+  },
+  "https://www.hani.co.kr/arti/international/america/1290785.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "“쿠팡, 미 무역정책 무기화해 한국 압박”…워싱턴서 유일하게 쓴소리 낸 미 단체 [인터뷰]"
   },
   "https://zdnet.co.kr/view/?no=20261206123836": {
    "tags": {
@@ -116,12 +151,19 @@
    "mentions": 8,
    "title": "US pressure on Japan to boost military spending could fuel Tokyoâs military expansion, undermine regional security: expert - Global Times"
   },
-  "https://www.eurasiareview.com/06122026-kims-visit-regional-implications-oped/": {
+  "https://www.etoday.co.kr/news/view/2657406": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Kim’s Visit, Regional Implications - OpEd - Eurasia Review"
+   "title": "'가능한 사랑' 전도연, LA 비평가협회 주연상 수상 - 이투데이"
+  },
+  "https://www.koreatimes.com/article/11634136": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "빅터차 “北, 깊은 중·러 불신에 트럼프 회동 제안 받을 수도”"
   },
   "https://sahilonline.org/karnataka-assembly-witnesses-uproar-over-ministers-absence-and-seating-arrangements": {
    "tags": {
@@ -130,12 +172,40 @@
    "mentions": 6,
    "title": "Karnataka Assembly witnesses uproar over ministers' absence and seating arrangements"
   },
+  "https://www.eurasiareview.com/06122026-kims-visit-regional-implications-oped/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Kim’s Visit, Regional Implications - OpEd - Eurasia Review"
+  },
+  "https://insideevs.com/news/817923/tesla-fsd-rivals-ford-bluecruise/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Ford Is Coming For Tesla FSD. So Is Everyone Else"
+  },
+  "https://www.omanobserver.om/article/1200756/opinion/making-the-most-of-south-koreas-semiconductor-boom": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Making the most of South Korea’s semiconductor boom - Oman Observer"
+  },
   "https://timesofindia.indiatimes.com/world/rest-of-world/dirtiest-races-south-korea-nominee-faces-backlash-over-racist-remarks-about-indians-chinese-in-singapore/articleshow/136492587.cms": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
    "title": "‘Dirtiest races’: South Korea nominee faces backlash over racist remarks about Indians, Chinese in Singapore"
+  },
+  "https://news.webindia123.com/news/Articles/India/20261206/4529124.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Over 5000 police offers deployed for security at Invest Telangana Global Summit 2026, confirms Future City comissioner"
   },
   "https://udaipurkiran.com/mobile-snatching-gang-busted-in-udaipur-leader-arrested/": {
    "tags": {
@@ -144,12 +214,24 @@
    "mentions": 5,
    "title": "Mobile Snatching Gang Busted in Udaipur, Leader Arrested"
   },
-  "https://news.webindia123.com/news/Articles/India/20261206/4529124.html": {
+  "https://timesofindia.indiatimes.com/world/rest-of-world/most-significant-year-kim-jong-un-declares-china-ties-entered-new-phase-after-xi-meeting/articleshow/136496590.cms": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "'Most significant yearâ: Kim Jong Un declares China ties entered new phase after Xi meeting - The Times of India"
+  },
+  "https://www.busan.com/view/busan/view.php?code=2026120618441501356": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 5,
-   "title": "Over 5000 police offers deployed for security at Invest Telangana Global Summit 2026, confirms Future City comissioner"
+   "mentions": 4,
+   "title": "석유공사, 한국감사인대회 ‘우수 기관상·감사인상’ 동시 수상 - 부산일보"
   },
   "https://www.koreaherald.com/article/10960400": {
    "tags": {
@@ -170,31 +252,12 @@
    "mentions": 4,
    "title": "Samsung nears record $15b deal for US cooling firm Modexus: report - The Korea Herald"
   },
-  "https://www.busan.com/view/busan/view.php?code=2026120618441501356": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "석유공사, 한국감사인대회 ‘우수 기관상·감사인상’ 동시 수상 - 부산일보"
-  },
-  "https://timesofindia.indiatimes.com/world/rest-of-world/most-significant-year-kim-jong-un-declares-china-ties-entered-new-phase-after-xi-meeting/articleshow/136496590.cms": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "030",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "'Most significant yearâ: Kim Jong Un declares China ties entered new phase after Xi meeting - The Times of India"
-  },
-  "https://zn.ua/ukr/WORLD/kndr-nazvala-neshchodavnij-vizit-kim-chen-ina-do-kitaju-istorichnoju-podijeju.html": {
+  "https://eturbonews.com/japan-jica-sustainable-tourism-development-palau/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 3,
-   "title": "Візит Кім Чен Ина до Китаю - Північна Корея заявила про найважливіший рік у відносинах із Пекіном – ZN.ua"
+   "title": "Japan, JICA Discuss Sustainable Tourism Development in Palau"
   },
   "https://www.bankingnews.gr/diethni/articles/915227/nuclear-triangle-historic-china-north-korea-thaw-threatens-us-japan-pacific-balance": {
    "tags": {
@@ -203,12 +266,12 @@
    "mentions": 3,
    "title": "Nuclear triangle: Historic China-North Korea thaw threatens US-Japan Pacific balance"
   },
-  "https://aninews.in/news/national/general-news/over-5000-police-offers-deployed-for-security-at-invest-telangana-global-summit-2026-confirms-future-city-comissioner20261206175916/": {
+  "https://zn.ua/ukr/WORLD/kndr-nazvala-neshchodavnij-vizit-kim-chen-ina-do-kitaju-istorichnoju-podijeju.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 2,
-   "title": "Over 5000 police offers deployed for security at Invest Telangana Global Summit 2026, confirms Future City comissioner"
+   "mentions": 3,
+   "title": "Візит Кім Чен Ина до Китаю - Північна Корея заявила про найважливіший рік у відносинах із Пекіном – ZN.ua"
   },
   "http://www.bignewsnetwork.com/news/279486798/dprk-china-friendship-with-socialism-as-core-to-be-everlasting-rodong-sinmun-editorial": {
    "tags": {
@@ -221,6 +284,13 @@
    },
    "mentions": 2,
    "title": "DPRK-China friendship with socialism as core to be everlasting: Rodong Sinmun editorial"
+  },
+  "https://aninews.in/news/national/general-news/over-5000-police-offers-deployed-for-security-at-invest-telangana-global-summit-2026-confirms-future-city-comissioner20261206175916/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Over 5000 police offers deployed for security at Invest Telangana Global Summit 2026, confirms Future City comissioner"
   },
   "https://bworldonline.com/arts-and-leisure/2026/12/06/798912/celebrity-loungewear-with-a-taste-of-la/": {
    "tags": {
@@ -235,6 +305,41 @@
    },
    "mentions": 1,
    "title": "美국방, 한국과 비교하며 일본 압박…\"방위에 더 많이 지출해야\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261207008651504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "北, 태권도 유네스코 등재 보도…\"평양택견이 뿌리\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261204118500062": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[신간] 파도가 실어 온 북녘 일상…'동해안에서 북한쓰레기를 줍다' | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261207008600504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "北, 태권도 유네스코 등재 보도…\"평양택견이 뿌리\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261207007400504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한날씨] 전 지역 흐리고 비 또는 눈 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261207001000071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "빅터차 \"北, 깊은 중·러 불신에 트럼프 회동 제안 받을 수도\" | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261206041700504": {
    "tags": {
