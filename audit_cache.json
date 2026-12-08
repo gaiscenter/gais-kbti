@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "prompt_version": 3,
-  "saved_at": "2026-12-08T03:50:21.947929",
+  "saved_at": "2026-12-08T17:09:49.711356",
   "entries": {
     "https://www.koreaherald.com/article/10962388|030|pos": {
       "ok": false,
@@ -1163,6 +1163,566 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 중국-북한 간 정상회담과 양국 관계 강화를 다루고 있으며, 한국과 북한 사이의 직접적인 행위(위협, 제재, 군사행동, 충돌 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 북한에 대한 환영적 태도, 양국 협력 강화, 경제교류 확대 등 우호적이고 협력적인 내용이므로, 부정적 코드(GoldsteinScale: -8.0)와 불일치합니다. 조건"
+      }
+    },
+    "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149|150|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Is the North Korea-Russia alliance on the rocks?",
+      "text_len": 2500,
+      "paragraph_1": "Reports from Ukraine of a rift between North Korean leader Kim Jong Un and Russian President Vladimir Putin emerged in late November, after Ukrainian intelligence released a statement claiming that Pyongyang had suspended military support for Russia.",
+      "paragraph_2": "The unverified intelligence report from Kyiv claimed Kim took the decision to suspend deliveries of additional munitions and soldiers after Russian Deputy Foreign Minister Andrei Rudenko suggested that Moscow restore relations with South Korea.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한-러시아 관계와 북한의 군사 지원에 관한 것이며, 한국과 러시아 사이의 직접적인 국가급 행위(위협, 제재, 군사 행동 등)를 다루고 있지 않습니다. 조건2: 해당 사항 없음 — 조건1이 충족되지 않았으므로 평가 불필요. 조건3: 해당 사항 없음 — 조건1이 충족되지 않았으므로 평가 불필요. 최종: 아니오"
+      }
+    },
+    "https://aif.ru/politics/world/mid-rossii-sdelal-zayavlenie-po-sluchayu-35-letiya-so-dnya-obrazovaniya-sng|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "МИД России сделал заявление по случаю 35-летия со дня образования СНГ | Аргументы и Факты",
+      "text_len": 2380,
+      "paragraph_1": "Содружество Независимых Государств за 35 лет своего существования стало уникальной площадкой для равноправного диалога нескольких стран. На это указал МИД РФ.",
+      "paragraph_2": "Ведомство опубликовало заявление к юбилейной дате со дня образования СНГ — 8 декабря 1991 года было подписано Соглашение о создании Содружества.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 러시아 외교부의 CIS(독립국가연합) 35주년 기념 성명을 다루고 있으며, 한국과 러시아 간의 직접적인 양자 행위나 갈등을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 CIS의 역사적 의미와 국가 간 평등한 대화의 플랫폼으로서의 역할을 긍정적으로 평가하는 내용으로, 갈등적/부정적이지 않습니다. 조건3: 아니오 — 해당 사항 없음 (조건1, 2 미충족)."
+      }
+    },
+    "https://www.infobae.com/america/mundo/2026/12/07/corea-del-norte-pide-a-sus-ciudadanos-que-donen-dinero-para-construir-nuevos-buques-de-guerra/|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Corea del Norte pide a sus ciudadanos que donen dinero para construir nuevos buques de guerra - Infobae",
+      "text_len": 2500,
+      "paragraph_1": "Corea del Norte acelera su expansión naval y ahora pide a su población que la pague . La televisión estatal mostró este mes a residentes que donaban dinero para construir buques de guerra a través de una aplicación para teléfonos , una forma de recaudación que el régimen de Kim Jong-un empieza a exhibir con el mismo énfasis con que presenta sus avances armamentistas. Según reportó la agencia surcoreana Yonhap , la plataforma permite aportar a varios proyectos nacionales e incluye un fondo específico para esos barcos.",
+      "paragraph_2": "El líder norcoreano convirtió a su flota en una prioridad. En junio, Kim afirmó que el país avanza en el equipamiento de su Marina con armas nucleares y anunció la construcción de nuevos buques de guerra, incluidos cruceros estratégicos de 10.000 toneladas. De acuerdo con The Guardian , p idió además construir dos buques por año durante cinco años. Meses antes había supervisado la puesta en marcha del destructor Choe Hyon, de 5.000 toneladas .",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 군함 건설 자금 모금에 관한 것이며, 한국-러시아 간의 직접적 행위나 상호작용이 아니라 북한의 일방적 행동을 다루고 있고, 러시아의 \"기술 지원 가능성\"은 한국과 미국이 \"감시\"하는 것으로만 언급되어 한국-러시아 간 직접 사건이 아닙니다. 조건2: 예 — 북한의 군사력 강화 및 핵무장 의지를 보도하는 내용으로, 부정적/갈등적 논조와 일치합니다. 조건3: 해당"
+      }
+    },
+    "https://ria.ru/20261208/otnosheniya-2136969143.html|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Москва и Сеул сами разберутся в отношениях, заявили в посольстве России - РИА Новости, 08.12.2026",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 실제 주요 내용은 러시아 대사관이 영국 대사의 발언에 대해 반박하는 것으로, 한국-러시아 간 직접적인 국가급 행위(협력, 위협, 군사행동 등)를 다루고 있지 않고 제3국(영국)이 개입된 외교적 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 러시아가 영국 대사의 한국-러시아 관계 개선 불가능 주장에 대해 \"자주적으로 결정하겠다\"며 불만을 표현하는 것으로, 긍정적"
+      }
+    },
+    "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003290889&CMPT_CD=M0146|180|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "경찰이 CCTV만 확인했어도... 노숙자의 억울한 옥살이 - 오마이뉴스",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2007년 한국 내 경찰 수사 과정에서의 오판 사건을 다루고 있으며, 한국과 미국 간의 국가급 행위나 상호작용이 전혀 나타나지 않습니다. 조건2: 예|아니오 — 적용 불가 (조건1 불충족) 조건3: 예|아니오 — 적용 불가 (조건1 불충족) 최종: 아니오"
+      }
+    },
+    "https://whbl.com/2026/12/08/kpop-group-newjeans-to-make-a-comeback-after-two-years-with-just-two-members/|084|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kpop group NewJeans to make a comeback after two years with just two members | 1330 & 101.5 WHBL",
+      "text_len": 1296,
+      "paragraph_1": "SEOUL, Dec 8 (Reuters) – Kpop group NewJeans will release its first new album in more than two years, but with ​just two of its original members, ‌after two others decided to pursue solo careers, the group’s label ADOR said on Tuesday.",
+      "paragraph_2": "Haerin and Hyein are set to return with a new album ‌in ​the first half of next ⁠year and have been ⁠working on their comeback, hoping to show their growth as artists, ADOR said in a statement.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국 K-pop 그룹의 음악 활동 변화에 관한 엔터테인먼트 뉴스이며, 한국 정부와 미국 정부(또는 미국) 간의 국가급 행위자 사건을 다루고 있지 않습니다. 조건2: 해당없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://zdnet.co.kr/view/?no=20261208163045|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "\"AI 통제, 내일은 늦다\"…노벨평화상 수상자의 경고 - ZDNet korea",
+      "text_len": 2099,
+      "paragraph_1": "유누스, 인간 의사결정권 상실 우려…벤지오, AI 개발 전 안전성 입증 제안",
+      "paragraph_2": "컴퓨팅 입력 :2026/12/08 16:35    수정: 2026/12/08 16:53",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 서울의 국회에서 열린 국제 학술 세미나/청문회를 다루고 있으며, 한국 정부와 미국 정부 간의 직접적인 양자 행위나 상대를 겨냥한 군사/안보 행동이 아니라 AI 규제에 관한 국제적 논의이므로 한국-미국 두 국가 간 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 AI의 위험성, 통제 상실의 가능성, 규제 필요성을 경고하는 비판적이고 우려하는 톤이므로, 긍정적"
+      }
+    },
+    "https://www.newspim.com/news/view/20261208000909|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "AI 에이전트 확산에 기업용 SSD 매출 48%↑…삼성·SK 선두 유지",
+      "text_len": 1618,
+      "paragraph_1": "기사입력 : 2026년12월08일 15:32",
+      "paragraph_2": "최종수정 : 2026년12월08일 15:32",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 삼성전자와 SK하이닉스 등 한국 기업들의 기업용 SSD 시장 성장을 다루는 산업·경제 뉴스이며, 한국 정부와 미국 정부 간의 국가급 상호작용(외교, 안보, 군사 행위 등)을 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 내용은 AI 에이전트 확산으로 인한 기업용 SSD 수요 증가와 삼성·SK의 시장 선두 유지를 긍정적으로 보도하고 있으며, 이는 협력적/긍정"
+      }
+    },
+    "https://www.thestar.com.my/tech/tech-news/2026/12/08/south-korea-says-us-asked-for-76-billion-second-payment-for-texas-ai-power-plant|071|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant | The Star",
+      "text_len": 743,
+      "paragraph_1": "SEOUL, Dec 8 (Reuters) - The ⁠United States asked South Korea ‌for $7.6 billion in a second round of funding to help build a ​massive gas-fired power ⁠plant to power ⁠AI data centres in Texas, ⁠South Korea's ‌Finance Ministry said in a statement ⁠on Tuesday.",
+      "paragraph_2": "Washington sent the funding request ​on ‌October 15, with a ⁠payment deadline ​set for December 22, according to a statement prepared ⁠for a news briefing ​in Sejong, two hours south of Seoul.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 미국이 한국에 자금 제공을 요청하는 한국-미국 양국 간의 직접적인 사건으로, 양국 정부 간의 전략적 투자 협력 체계를 통해 진행되는 국가급 상호작용입니다. 조건2: 예 — 기사 내용은 미국의 자금 요청과 한국 정부의 검토 절차를 담담하게 보도하고 있으며, 양국의 전략적 투자 협력이라는 우호적·협력적 맥락과 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.kpopstarz.com/articles/323503/20261207/chris-hemsworth-kbs-weather-forecast-south-korea.htm|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chris Hemsworth Turns Weather Forecaster on KBS 'News 9': 'Did I Bring the Rain Clouds?'",
+      "text_len": 2500,
+      "paragraph_1": "Chris Hemsworth, Marvel's god of thunder, swapped his hammer for a weather map on Monday (Dec. 7), recording a guest forecast for KBS 1TV's flagship evening newscast \"News 9\" during his promotional visit to South Korea for \"Avengers: Doomsday.\"",
+      "paragraph_2": "KBS said Hemsworth pre-recorded the segment that afternoon at its news studio in Yeouido, Seoul, for the 9 p.m. broadcast that night, according to StarNews and Jaekyung Ilbo.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 할리우드 배우의 한국 방문 및 KBS 날씨 예보 출연에 관한 것으로, 한국 정부와 미국 정부(또는 국가급 행위자) 간의 사건이 아니라 엔터테인먼트/문화 교류 활동입니다. 조건2: 예 — 기사의 실제 논조는 긍정적이고 우호적이며(배우의 친선 방문, 현지 방송 출연, 팬 미팅), GDELT의 협력적/긍정적 분류(+2.8)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.newspim.com/news/view/20261208000276|193|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "서울시, 뉴욕 타임스퀘어서 &apos;외국인 촬영 서울의 밤&apos; 영상 송출",
+      "text_len": 1389,
+      "paragraph_1": "기사입력 : 2026년12월08일 11:15",
+      "paragraph_2": "최종수정 : 2026년12월08일 11:15",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 서울시가 뉴욕 타임스퀘어에서 홍보 영상을 송출하는 관광/도시 마케팅 사건으로, 한국과 미국 국가(정부) 간의 안보·외교·군사적 상호작용이 아니라 지방정부 차원의 일방적 광고 활동입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이고 우호적입니다(서울의 매력을 세계에 알리는 도시 마케팅, 성공적 반응 강조). GoldsteinScale -10.0(부정적)은 명"
+      }
+    },
+    "https://cyprusnews.eu/strategist/i-ai-dipsa-gia-energeia-oi-ipa-zitoun-76-dis-gia-na-trofodotisoun-ta-data-centers/|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Η AI διψά για ενέργεια: Οι ΗΠΑ ζητούν $7,6 δισ. για να τροφοδοτήσουν τα data centers - CyprusNews.eu",
+      "text_len": 449,
+      "paragraph_1": "Η αμερικανική κυβέρνηση ζητά από τη Νότια Κορέα νέα χρηματοδότηση ύψους $7,6 δισ. για την κατασκευή τεράστιου σταθμού ηλεκτροπαραγωγής στο Τέξας. Η εξέλιξη δείχνει ότι ο παγκόσμιος ανταγωνισμός στην τεχνητή νοημοσύνη δεν περιορίζεται πλέον σε επεξεργαστές και λογισμικό, αλλά επεκτείνεται στην ενέργεια και στις κρίσιμες υποδομές.",
+      "paragraph_2": "Από τους επεξεργαστές στην ηλεκτρική ενέργεια",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국이 남한에 자금 조달을 요청하는 내용이지만, 이는 국가 간 정부 행위자의 직접적인 안보·외교 사건이 아니라 기업 차원의 에너지/인프라 투자 협력 제안으로 보이며, 기사 본문이 불완전하여 한국 정부의 공식 입장이나 양국 정부 간 교섭 여부를 명확히 확인할 수 없습니다. 조건2: 예 — 기사의 실제 논조는 미국이 에너지 인프라 투자를 협력적으로 요청하는 긍정적·협력"
+      }
+    },
+    "https://www.hellenicshippingnews.com/south-koreas-shipyards-are-booming-but-where-are-the-workers/|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Hellenic Shipping News Worldwide – Under Construction",
+      "text_len": 527,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 \"Under Construction\" 페이지일 뿐 실제 뉴스 콘텐츠가 없어서 미국과 한국 간의 양자 관계 사건을 다루고 있는지 확인할 수 없습니다. 조건2: 아니오 — 기사 내용이 존재하지 않아 논조를 판단할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.kmib.co.kr/article/20261208501988|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "전략적 유연성 높이려는 미군⋯ 순환배치 확대 전망 - 국민일보",
+      "text_len": 2500,
+      "paragraph_1": "주한미군이 한국에 상시 주둔하는 병력뿐 아니라 미국 본토에서 순환배치되는 전력까지 한반도 방위에 활용하는 운용 방식을 확대해 나갈 방침이다. 미 행정부의 해외 주둔 미군 감축 기조에 대응해 전력 운용의 효율성과 전략적 유연성을 동시에 확보하려는 의도로 풀이된다. 그러나 순환배치 전력의 비중이 커지면 방위태세의 안정성에 영향을 줄 수 있다는 지적이 나온다.",
+      "paragraph_2": "8일 미 국방부 국방인력자료센터(DMDC)에 따르면 지난해 9월 말 기준 한국에 배속된 미군 현역 병력은 2만2332명이다. 주한미군 전체 규모로 알려진 2만8500명과는 약 6000명 차이가 있다. 주한미군은 상시배치 병력 외에 6000명 규모의 순환배치 전력을 한반도에서 운용 중인 것으로 알려졌다.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국이 한반도 방위를 위해 순환배치 전력을 확대하는 군사 전략을 다루고 있으며, 이는 한국-미국 양국 간의 안보협력과 한반도 방위태세에 직접 영향을 주는 국가급 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이지 않습니다. 기사는 미군 감축 가능성, 순환배치의 불안정성 우려(\"방위태세의 안정성에 영향\"), 상시주둔 병력 대체 불가능성에 대한 우려 등 부정적·"
+      }
+    },
+    "https://www.ibtimes.co.uk/trump-threatens-us-troop-moves-over-shutdown-1837317|131|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "NATO Allies Expected Cuts of 5,000 US Troops in Europe Before Trump Threatened Wider Pullout Over Shutdown | IBTimes UK",
+      "text_len": 2500,
+      "paragraph_1": "NATO allies had expected about 5,000 fewer US troops in Europe. On Monday, President Donald Trump threatened to pull forces from Europe , Asia and Africa if Congress missed Friday's deadline to avert a partial government shutdown .",
+      "paragraph_2": "The estimate came from a person familiar with the matter who spoke to Bloomberg weeks before Trump's warning. At the time, allies were awaiting a Pentagon review of US forces in Europe. The review was due in early December and has been delayed, with no new date announced.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 주로 미국의 유럽 주둔군 감축 및 셧다운 위협을 다루며, 한국은 Trump의 발언에서 \"영향을 받을 수 있는 국가\" 중 하나로만 언급될 뿐 미국-한국 간의 직접적인 행위(군사 위협, 영토 침범, 공개 위협 등)를 구체적으로 다루지 않습니다. 조건2: 예 — 기사의 논조는 Trump의 위협적 발언과 불확실한 정책 결정에 대한 보도로서 부정적이며, GoldsteinSc"
+      }
+    },
+    "https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/|057|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "India's Great Trade Pivot: Why Modi Is Turning West",
+      "text_len": 2500,
+      "paragraph_1": "Get audio access with any FP subscription.",
+      "paragraph_2": "ALREADY AN FP SUBSCRIBER? LOGIN",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 인도의 대외 무역정책 전환에 관한 것으로, 한국과 일본 간의 직접적인 사건이나 상호작용을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://rcrwireless.com/20261208/vendors/huawei-ip-forum|057|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Huawei showcases AI-era innovation and openness at its IP forum",
+      "text_len": 2500,
+      "paragraph_1": "At its 2026 Innovation and Intellectual Property Forum in Beijing, Huawei highlighted its sustained R&D investment, engineering breakthroughs and patent licensing activities, emphasizing the role of open collaboration in advancing the technology industry.",
+      "paragraph_2": "Huawei brought together global experts in innovation and intellectual property (IP), industry partners and technology professionals in Beijing on November 24 for its seventh Innovation and Intellectual Property Forum. Held under the theme “Invent to Excel, Open to Empower”, the event explored how innovation, IP protection and open collaboration can support technological progress amid the AI revolution.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국 화웨이의 혁신 포럼에 관한 내용으로, 일본과 한국 간의 양자 사건이 아니라 중국 기업의 글로벌 R&D 및 IP 활동을 다루고 있습니다. 조건2: 예 — 기사의 논조는 협력과 개방, 기술 발전에 관한 우호적인 내용으로 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hani.co.kr/arti/area/honam/1291049.html|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "백범 김구 친필 ‘광명’ 최초 공개…은인 이동범 후손에 전한 광복의 빛",
+      "text_len": 840,
+      "paragraph_1": "광복을 축하하는 백범 김구(1876~1949)의 ‘光明’(광명) 휘호가 처음으로 공개됐다.",
+      "paragraph_2": "고 이동범(1869~1940) 선생의 후손들은 8일 오전 전남광주통합특별시 함평군 이동범 가옥에서 김구의 친필 휘호를 공개하고 전남광주시, 함평군, 한국학호남진흥원 관계자들과 ‘이동범 가옥군’ 문화재 지정을 위한 방안을 논의했다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 1947년 김구가 이동범 후손에게 선물한 휘호 공개에 관한 역사·문화 기사일 뿐, 한국과 일본 정부/국가급 행위자 간의 현재 또는 과거 국가 간 사건(군사행동, 외교 갈등, 안보 위협 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적·우호적입니다(문화유산 공개, 역사 기록 보존, 문화재 지정 추진). 조건3: 아니오 — 기사에서 한국-일본"
+      }
+    },
+    "https://www.1in.am/3787822.html|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Թրամփը հայտարարել է, որ շաթդաունի դեպքում Ուկրաինան, Ճապոնիան և Հարավային Կորեան աջակցություն չեն ստանա | 1in.am",
+      "text_len": 1176,
+      "paragraph_1": "Ուկրաինան, Հարավային Կորեան և Ճապոնիան չեն ստանա ամերիկյան ֆինանսավորում, եթե դեմոկրատներն ու հանրապետականները համաձայնության չգան դաշնային բյուջեի շուրջ, և ԱՄՆ կառավարության աշխատանքի հերթական մասնակի դադարեցումը (շաթդաուն) տեղի ունենա։ Այս մասին հայտարարել է ԱՄՆ նախագահ Դոնալդ Թրամփը Ջոն Քենեդիի անվան կատարողական արվեստների կենտրոնում կայացած արարողության ժամանակ։ Համապատասխան տեսանյութը տարածել է Magno News-ը։",
+      "paragraph_2": "«Եթե կառավարությունը դադարեցնի իր աշխատանքը, Ուկրաինային կամ որևէ այլ երկրի օգնություն տրամադրելու համար գումար չի լինի։ Իրականում դա կազդի Ճապոնիայի, Հարավային Կորեայի և բոլոր այն երկրների վրա, որտեղ մենք ներկայություն ունենք», – հայտարարել է նա լրագրողների հետ զրույցում՝ անդրադառնալով հնարավոր շաթդաունի հետևանքներին։",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 셧다운이 우크라이나, 일본, 한국에 미칠 영향을 다룬 것으로, 일본과 한국 간의 직접적인 사건이 아니라 미국과 이들 국가의 관계에 관한 제3국(미국) 행위를 언급한 것입니다. 조건2: 예 — 기사의 실제 논조는 부정적입니다(미국의 자금 지원 중단 위협으로 인한 피해). 조건3: 해당 없음 — 조건1이 충족되지 않음. 최종: 아니오"
+      }
+    },
+    "https://www.koreaherald.com/article/10962886|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "More overseas patent disputes raise litigation finance demand - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 기업들이 해외(특히 미국)에서 겪는 특허분쟁에 대해 영국 소송금융회사 Burford Capital이 자금을 제공하는 민간 비즈니스 서비스에 관한 것이며, 한국과 일본 정부/국가 간의 사건이 아니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
+      }
+    },
+    "http://www.ihalla.com/article.php?aid=1796694756793707073|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "ëíµë ¹ì£¼ì¬ êµ­ê°ê´ê´ì ëµíì ì°¸ì ëª» í ì ì£¼ - íë¼ì¼ë³´",
+      "text_len": 1872,
+      "paragraph_1": "ëíµë ¹ì£¼ì¬ êµ­ê°ê´ê´ì ëµíì ì°¸ì ëª» í ì ì£¼",
+      "paragraph_2": "ì´ì¬ëª ëíµë ¹ì´ 7ì¼ ìì¢ë ì¸ì²êµ­ì ê³µí­ìì ì´ë¦° ì 12ì°¨ êµ­ê°ê´ê´ì ëµíììì ë°ì¸ì íê³  ìë¤. ì°í©ë´ì¤",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 인코딩 오류로 인해 거의 판독 불가능하며, 제목만으로는 일본-한국 양국 간의 직접적인 국가급 사건을 명확히 확인할 수 없습니다. 조건2: 아니오 — 기사 내용을 판독할 수 없어 실제 논조가 긍정적인지 부정적인지 검증할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.hani.co.kr/arti/culture/music/1291059.html|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "조승우, 감기로 뮤지컬 ‘스위니토드’ 일부 공연 불참…11일 공연 취소",
+      "text_len": 885,
+      "paragraph_1": "배우 조승우가 감기로 뮤지컬 ‘스위니토드’ 일부 공연에 불참한다. 7년 만에 이 작품으로 돌아온 지 불과 며칠 만이다.",
+      "paragraph_2": "제작사 오디컴퍼니는 7일 공식 에스엔에스(SNS)를 통해 “조승우의 건강상 이유로 일부 공연의 출연진을 변경하고 공연을 취소한다”고 밝혔다. 이에 9일 저녁 7시30분 공연에는 조승우 대신 강필석이 무대에 오르며, 11일 오후 2시30분 공연은 아예 취소됐다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국 배우의 뮤지컬 공연 취소 소식으로, 한국과 일본 정부/국가 간의 국제관계 사건이 아니라 순수한 연예 산업 뉴스입니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.insight.co.kr/news/585223|193|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "CJ제일제당, 제조업 AI 협력체 ‘M.AX 얼라이언스’ 합류... AI 팩토리 구축 속도",
+      "text_len": 1299,
+      "paragraph_1": "지난 2일 충북 진천 CJ블로썸캠퍼스에서 열린 'F&B 자율제조 AI 팩토리 기술개발사업 킥오프 행사'에 참석한 관계자들이 기념 촬영을 하고 있다. / 사진 제공 = CJ제일제당",
+      "paragraph_2": "CJ제일제당이 식품 제조 현장의 인공지능(AI) 고도화를 통해 'AI 팩토리' 전환에 속도를 낸다.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 기업(CJ제일제당)의 국내 AI 제조 협력체 참여에 관한 것으로, 한국과 일본 두 국가(정부/국가급 행위자) 간의 사건이 아니라 한국 국내의 기업 뉴스일 뿐이며, 일본의 정부·국가급 행위자나 일본에 대한 한국의 직접적 행위가 전혀 없습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
+      }
+    },
+    "https://www.hani.co.kr/arti/opinion/column/1291113.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "‘언론 사명’과 ‘총독부 요구’ 사이…동아일보의 갈 길은 무엇이오",
+      "text_len": 2500,
+      "paragraph_1": "“(동아일보) 창간호가 나오자 각 기자들은 담당 부서를 배당받아 취재를 다녔다. 나는 서대문경찰서와 재판소를 담당했고, 이서구(1899~1981)씨는 종로경찰서, 김정진씨는 경성부를 출입한 것으로 기억한다. 출입처를 가진 기자 생활은 매일신보나 만주일보 경성지국 기자 시절과는 완전히 달랐다. 이전의 기자 생활이 견습기자 시절이라 하면 동아일보 기자 생활은 견습딱지가 떨어진 본격적인 것이었다.”(유광렬, 한국일보 1974년 3월20일 ‘나의 이력서’)",
+      "paragraph_2": "매일신보와 만주일보 경성지국을 거쳐 1920년 2월20일 동아일보에 입사한 ‘기자’ 유광렬(1899~1981)은 해방 이후 잠시 정계에 투신한 뒤 1970년대 말까지 한국일보 논설위원 등을 지내는 등 반세기 넘게 현역으로 신문사 밥을 먹었다. 그 때문인지 1920년대부터 1970년대까지 적잖은 신문·잡지 기고 등을 통해 일제 시기 기자 생활에 대한 여러 회고담을 남겼다. 동아일보 입사 초기를 회상하며 그가 빼놓지 않고 언급하는 것은 자신의 ‘학력 콤플렉스’였다. 입사 동기인 김형원·변봉현·이서구·김정진 등은 모두 대학이나 고등보통학교를 나온 고학력 엘리트들이었지만, 자신은 “소학교도 나오지 못한 면서기 출신”이었기 때문이다. “다소 열등감이 마음 한구석”에 있었던 유광렬은 이를 극복하기 위해 ‘나와바리’(담당 구역) 내의 파출소까지 일일이 ‘밤 마와리’(늦은 밤 출입처를 한번 더 둘러보기)를 도는 치밀한 취재에 나서게 된다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일제강점기 동아일보의 기자 활동과 언론사 역사를 다루는 역사적 회고이며, 현재의 한국과 일본 국가 간 사건을 다루지 않습니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 불가능합니다. 최종: 아니오"
+      }
+    },
+    "http://kr.xinhuanet.com/20261208/9e8b4bbe3bc542c5a63a5d01eb540d40/c.html|193|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "'2026~2027 한중관계 회고와 전망' 심포지엄 서울서 개최-Xinhua",
+      "text_len": 950,
+      "paragraph_1": "[신화망 서울 12월 8일] '2026~2027 한중관계 회고와 전망 심포지엄'이 4일 서울에서 열렸다.",
+      "paragraph_2": "구징치(顧景奇) 주광주 중국총영사는 심포지엄 축사에서 현재 국제 정세는 변화와 혼란이 더욱 복잡하게 뒤얽혀 있으며 도전도 끊임없이 나타나고 있다며 중한 관계의 건강하고 안정적인 발전을 수호하는 것은 양국과 양국 인민의 근본적인 이익에 부합한다고 밝혔다. 이어 내년은 중한 수교 35주년이라며 중국 측은 한국 각계와 함께 양국 정상이 이룬 중요한 합의를 이행하고 중한 관계를 새로운 단계로 끌어올리기 위해 노력할 것이라고 말했다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 학술 심포지엄 개최를 다루고 있으며, 한국 정부와 중국 정부 사이의 직접적인 국가급 행위(위협, 무력시위, 영공침범, 공개 위협 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 한중 관계의 \"건강하고 안정적인 발전\"을 추구하고 \"실질적인 협력\"을 모색하는 우호적·협력적 내용이지만, GDELT 코드(193, GoldsteinScale: -10.0"
+      }
+    },
+    "https://www.fnnews.com/news/202612081431426773|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "LG엔솔, 셧다운 매출 차질 최대 3000억…美 ESS 조기 복구로 실적 방어 - 파이낸셜뉴스",
+      "text_len": 1481,
+      "paragraph_1": "[파이낸셜뉴스]사이버 공격으로 글로벌 생산시설을 일제히 멈춰 세웠던 LG에너지솔루션의 잠재적 매출 차질 규모가 최대 3000억원대에 달할 것이란 분석이 나왔다. 다만 이익 기여도가 높은 북미 에너지저장장치(ESS) 생산거점을 32시간 만에 복구하면서 실질적인 피해 규모는 이보다 크게 줄어들 전망이다. 배터리 공급 차질에 따른 글로벌 완성차·ESS 산업으로의 연쇄 피해도 최소화할 수 있을 것으로 보인다.",
+      "paragraph_2": "8일 배터리업계에 따르면 LG에너지솔루션은, 이날 오전 8시 기준 글로벌 생산시설 15곳 가운데 13곳의 시스템 복구를 마치고 생산을 재개했다. 현대자동차와의 인도네시아 합작공장인 HLI그린파워와 중국 난징 2공장까지 복구를 마치면 이르면 9일 오전 전체 생산시설이 정상화될 전망이다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 LG에너지솔루션의 사이버 공격 피해와 복구에 관한 것으로, 한국 정부와 중국 정부 간의 직접적인 국가급 행위나 안보 관련 상호작용을 다루지 않으며, 중국 난징 공장은 LG의 생산시설 복구 현황을 나열하는 과정에서 부수적으로만 언급됩니다. 조건2: 아니오 — 기사의 실제 내용은 사이버 공격으로 인한 생산 중단과 경제적 피해, 긴급 복구 조치에 관한 것으로 갈등/위협 "
+      }
+    },
+    "http://www.northkoreatimes.com/news/279481907/wang-huning-accompanies-dprk-top-leader-on-visit-to-tianjin|042|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Wang Huning accompanies DPRK top leader on visit to Tianjin",
+      "text_len": 2500,
+      "paragraph_1": "CGTN 03 Dec 2026, 10:44 GMT+10",
+      "paragraph_2": "Kim Jong Un, general secretary of the Workers' Party of Korea and president of the State Affairs of the Democratic People's Republic of Korea (DPRK), visits Tianjin Port in north China's Tianjin, December 3, 2026. /Xinhua",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 김정은의 중국 방문과 양국 최고 지도자(시진핑과 김정은) 간의 전략적 교환을 다루고 있으며, 이는 중국과 북한(조선민주주의인민공화국) 두 국가 간의 국가급 사건입니다. 조건2: 예 — 기사의 논조는 정상방문, 경험 학습, 전략적 조율, 실무협력 강화 등 명백히 협력적이고 우호적인 내용으로, +1.9의 긍정적 점수와 일치합니다. 최종: 예"
+      }
+    },
+    "https://glavcom.ua/world/world-politics/desjatki-tisjach-vijskovikh-na-pidmohu-putinu-zelenskij-rozkriv-plani-sojuznika-kremlja-1160794.html|060|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Десятки тисяч військових на підмогу Путіну: Зеленський розкрив плани союзника Кремля - Главком",
+      "text_len": 2338,
+      "paragraph_1": "Росія планує залучити ще 50 тис. північнокорейських військових. Перед цим близько 10 тис. бійців КНДР уже пройшли підготовку на території РФ і повернулися до Північної Кореї. Про це заявив президент України Володимир Зеленський, пише « Главком ».",
+      "paragraph_2": "За його словами, Москва не лише отримує підтримку від Пхеньяна, а й допомагає йому готувати військових. Зеленський наголосив, що плани залучити ще десятки тисяч бійців свідчать про розширення Росією війни за межі України.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 러시아-북한 군사협력과 러시아의 우크라이나 전쟁 확대이며, 한국과 북한 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공침범, 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사 논조는 명백히 부정적(러시아-북한의 군사협력 심화, 전쟁 확대, 사상자 발생 등)인데 GoldsteinScale +6.0(협력적/긍정적)이 부여되어 불일치합니다"
+      }
+    },
+    "https://www.koreaherald.com:443/article/10720417|045|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Will Korea finally lower age of criminal responsibility? - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 정부 내 정책 논의(소년범죄 형사책임 나이 하향)에 관한 것으로 국가 간 사건이 아니라 국내 사안입니다. 조건2: 예 — 기사의 논조는 공론화 과정과 정책 검토로 협력적·건설적이어서 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-voices-support-for-un-sanctions-on-north-korea/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Seoul’s foreign minister nominee voices support for UN sanctions on North Korea | NK News",
+      "text_len": 1480,
+      "paragraph_1": "Get behind the headlines",
+      "paragraph_2": "The nominee to be South Korea’s top diplomat has called for upholding international sanctions on North Korea, while stressing that such restrictions should serve as a tool to encourage Pyongyang’s denuclearization.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 한국 외교부 장관 후보자가 북한 제재 이행과 비핵화 도구 사용에 대해 명시적으로 발언하고 있으므로, 한국과 북한 간의 국가급 행위(제재 정책)를 직접 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 북한에 대한 UN 제재 \"이행 강화\" 및 추가 \"일방 제재\" 사용을 주장하는 것으로, 제재/압박(갈등적)이지만 GDELT는 이를 +3.4(협력적/긍정적)로 분류했으므로 논"
+      }
+    },
+    "https://www.arkansasonline.com/news/2026/dec/01/n-koreas-kim-to-visit-china-at-invitation-of/|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "N. Korea’s Kim to visit China at invitation of President Xi | The Arkansas Democrat-Gazette - Arkansas' Best News Source",
+      "text_len": 2500,
+      "paragraph_1": "SEOUL, South Korea -- North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "paragraph_2": "North Korean and Chinese state media outlets didn't report a date for Kim's visit or on what the two leaders would discuss. But experts say Kim will likely aim to strengthen economic cooperation with China, the country's biggest trading partner, while Xi likely sees closer ties with North Korea as a way to increase his leverage in dealings with the United States.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한-중국 간의 정상회담 계획을 다루고 있으며, 한국(South Korea)은 단지 기사 출처지역으로만 언급될 뿐 한국과 북한 사이의 직접적인 국가급 행위나 상호작용이 없습니다. 조건2: 예 — 기사의 실제 논조는 북한-중국 간의 협력 강화, 경제협력 확대, 우호관계 발전을 다루고 있어 긍정적 코드(+0.4)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://macaudailytimes.com.mo/xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit.html|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Xi Jinping to host North Korea’s  Kim Jong Un in state visit – MACAU DAILY TIMES 澳門每日時報",
+      "text_len": 2500,
+      "paragraph_1": "Kim Jong Un inspects what his government says is a facility for producing weapons-grade nuclear material at an undisclosed location in North Korea [AP Photo]",
+      "paragraph_2": "N orth Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국-북한 간 정상회담 준비에 관한 사건이며, 한국(남한)은 기사에서 전혀 언급되지 않고 한국-북한 간의 직접적인 국가 간 행위도 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://www.presstv.co.uk/Detail/2026/12/01/782060/rs-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Jong-un arrives in Beijing for first ‘state visit’ to China",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong-un has made a historic visit to China at the invitation of Chinese President Xi Jinping. Dec 1, 2026 · 09:38 GMT play_arrow Listen stop schedule 2 min read North Korean leader Kim Jong-un (center right) and his wife, Ri Sol Ju (center), prepare to depart Pyongyang for Beijing, China, on November 30, 2026. (Photo by Korean Central News Agency via AP) North Korean leader Kim Jong-un has arrived in Beijing for his first “state visit” to China, as expected talks with President Xi Jinping seem to focus on strengthening bilateral ties and expanding cooperation. Kim Jong-un arrived in Beijing on Tuesday after departing Pyongyang by his private train on Monday evening, accompanied by Foreign Minister Choe Son Hui and other senior officials. The visit was made at the formal invitation of President Xi, both Pyeongyang and Beijing announced on Monday. The two-day visit, described by Chinese media as a “state visit”, is the first by a North Korean leader since Kim’s grandfather and the country’s founder, Kim Il Sung, visited China in 1982. It is also Kim’s seventh visit to China since taking office in 2011 and his second meeting with President Xi this year, who is expected to host an official welcoming ceremony, hold talks with Kim and host a banquet in his honor. The visit is also expected to build on previous agreements to strengthen high-level strategic communication and policy coordination, while reaffirming the longstanding friendship and cooperation between the two neighboring countries. Chinese Foreign Ministry spokesman Guo Jiakun said bilateral relations have entered a new historical era, with cooperation across various fields maintaining positive momentum. “This ⁠has contributed positively to promoting the development of their respective socialist undertakings and maintaining regional and world peace, stability, development and prosperity,” he said at a regular briefing on Monday. Furthermore, the two leaders are expected to discuss bilateral ties and regional and international developments. Despite Pyongyang’s closer military cooperation with Moscow in recent years, China remains its principal economic partner, accounting for 98.2 percent of North Korea’s recorded foreign trade in 2025. Analysts say Kim is seeking expanded economic cooperation with Beijing, while China also stands to strengthen its regional influence and strategic position through closer ties with Pyongyang. Kim inspects nuclear sites, vows to expand arsenal after snubbing Trump talks North Korean leader Kim Jong Un flexes muscle on nuclear stockpile, as US President Donald Trump proposes return to denuclearization talks. The upcoming Kim-Xi summit comes amid stalled diplomatic efforts between North Korea and the United States following the collapse of Kim’s talks with US President Donald Trump in 2019 over disagreements on Pyongyang’s nuclear program. Trump has repeatedly expressed interest in meeting Kim again, but the North Korean leader has made no public response and has instead reaffirmed his commitment to strengthening the country’s nuclear capabilities. Kim has warned that any attempt to deny North Korea’s status as a nuclear-armed state would constitute an open declaration of war. In a February speech, Kim said peaceful coexistence with the United States was possible if Washington accepted North Korea's nuclear status. Otherwise, he warned, the two countries faced “eternal confrontation.” The US has reportedly considered alternatives to its longstanding demand for complete denuclearization, including a declaration to end the Korean War and negotiating limits on nuclear and missile tests without explicitly requiring Pyongyang to dismantle its arsenal. South Korea’s Foreign Ministry, meanwhile, said it hopes the renewed exchanges between Pyongyang and Beijing will contribute to peace on the Korean Peninsula. US China North Korea Donald Trump Xi Jinping Kim Jong Un",
+      "paragraph_2": "North Korean leader Kim Jong-un (center right) and his wife, Ri Sol Ju (center), prepare to depart Pyongyang for Beijing, China, on November 30, 2026. (Photo by Korean Central News Agency via AP)",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국-북한 간 정상회담을 다루고 있으며, 한국(대한민국)은 행위자로 등장하지 않고 제목의 \"SOUTH KOREA\"는 지리적 참조일 뿐 실제 사건의 당사자가 아닙니다. 조건2: 예 — 기사의 논조는 정상회담, 협력 강화, 우호 관계 증진 등 명백히 협력적·긍정적이며 GoldsteinScale +0.4와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.prokerala.com/news/articles/a1844423.html|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korean President vows sweeping social reforms, eradication of injustices on martial law anniversary",
+      "text_len": 2242,
+      "paragraph_1": "Seoul, Dec 3 : South Korean President Lee Jae Myung on Thursday reaffirmed his commitment to pushing for sweeping social reforms and rooting out deep-seated injustices as South Korea marked the second anniversary of the martial law declaration under the previous administration.",
+      "paragraph_2": "On the night of December 3, 2024, then South Korean President Yoon Seok Yeol abruptly declared martial law, citing what he described as threats from pro-North Korea and anti-state forces. The National Assembly swiftly voted to lift martial law and later impeached Yoon, leading to his removal from office the following year, Yonhap News Agency reported.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 남한 내부의 정치 사건(계엄령 해제 2주년 기념)을 다루고 있으며, 북한과 남한 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공·영해 침범, 공개 위협 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 이전 정부의 불법적 계엄령 선포를 비판하고 민주주의 복원을 강조하는 내용으로, \"갈등적/부정적\" 성격과 일치합니다. 조건3: 해당 없음 — "
+      }
+    },
+    "https://www.koreaherald.com/article/10959450|042|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "S. Korea, US to hold nuclear deterrence talks amid push for OPCON transfer - The Korea Herald",
+      "text_len": 533,
+      "paragraph_1": "Staff reporter at The Korea Herald’s National Desk, based in Seoul. Covers South Korea’s national security and foreign policy, with a focus on the Defense, Foreign and Unification Ministries, as well as the National Assembly. Before entering journalism, served as an Air Force officer. Experience includes providing translation and interpretation, as well as strategic input for planning efforts, at the ROK-US Combined Forces Command. During three years of military service, took part in six major South Korea-US combined exercises.",
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 한국과 미국 간 핵억제력 관련 대화 추진이라는 양국(국가급 행위자) 사이의 직접적인 안보 협력 사건을 다루고 있습니다. 조건2: 예 — 핵억제력 관련 대화 추진, OPCON 이전 추진 등은 양국 간 안보 협력의 내용으로 실제 논조가 협력적/긍정적이며 GoldsteinScale +1.9와 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.etoday.co.kr/news/view/2658378|012|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "美 정부 텍사스발전 전력 구매처 접촉…정부 “사업성 문제없다”[거세지는 美 투자 청구서] - 이투데이",
+      "text_len": 1802,
+      "paragraph_1": "美 상무부, 대형 데이터센터 운영사에 구매 의사 타진 산업통상부 “수익률 전망 큰 변동 없어”…산정 근거는 공개 안해 계약 단가·최소 물량·현지 인허가 지연 변수, 투자금 회수·IRR 가늠자",
+      "paragraph_2": "▲대미투자 송금 상황 (그래픽=손미경 기자 sssmk@)",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 한국 정부가 미국에 투자한 텍사스 발전소 사업과 관련하여 한국과 미국 정부 간의 직접적인 상호작용(전력 구매처 협의, 사업성 검증, 인허가 과정 등)을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 한국-미국 간의 경제협력 사업(투자, 거래)이며, 불확실성과 위험요소(판매가격 미결정, 수익률 검증, 인허가 지연 가능성)에 대한 한국 정부의 우려를 보도하는 것이지, "
+      }
+    },
+    "https://lurer.com/article/765886/am|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Lurer.com | ԱՄՆ-ն Հարավային Կորեայից ևս 7,6 միլիարդ դոլար է խնդրել Տեխասի էլեկտրակայանի համար",
+      "text_len": 498,
+      "paragraph_1": "Հարավային Կորեայի ֆինանսների նախարարությունը հայտնել է, որ ԱՄՆ-ն խնդրել է ֆինանսավորման երկրորդ փուլով հատկացնել 7,6 միլիարդ դոլար։",
+      "paragraph_2": "Գումարը նախատեսվում է Տեխասում գազով աշխատող խոշոր էլեկտրակայանի կառուցման համար, որը պետք է էներգիա մատակարարի արհեստական բանականության տվյալների կենտրոններին։ Ամերիկյան դիմումն ուղարկվել է հոկտեմբերի 15-ին՝ վճարման վերջնաժամկետ սահմանելով դեկտեմբերի 22-ը։ Գումարի փոխանցման վերաբերյալ վերջնական որոշումը հարավկորեական կողմը նախատեսում է կայացնել դեկտեմբերի վերջին։",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국이 한국에 자금 지원을 요청한 사건이지만, 이는 텍사스의 AI 데이터센터용 발전소 건설이라는 제3국(미국 내) 프로젝트에 관한 것으로 한국-미국 간 직접적인 양자 안보사건이 아닙니다. 조건2: 예 — 한국에 자금 지원을 요청하는 경제협력 내용으로 기사의 실제 논조가 협력적/긍정적 방향과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://dailyaaj.com.pk/news/165543|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "روس نے ریکارڈ توڑ طاقت اور غیر معمولی کارکردگی کا حامل جدید جنگی طیارہ انجن تیار کر لیا | Daily Aaj",
+      "text_len": 2500,
+      "paragraph_1": "ماسکو / ژوہائی (عالمی دفاع، ہوابازی و جنگی ٹیکنالوجی ڈیسک): روس نے دفاعی و فضائی ٹیکنالوجی کے میدان میں ایک اور اہم سنگِ میل عبور کرتے ہوئے ریکارڈ توڑ طاقت کا حامل جدید ترین جنگی طیارہ انجن ’177N‘ تیار کر لیا ہے۔ منگل 8 دسمبر 2026ء کو سامنے آنے والی تفصیلات کے مطابق روسی سرکاری دفاعی و صنعتی کمپنی روستیک (Rostec) کے ذیلی ادارے یونائیٹڈ انجن کارپوریشن (UEC) کے ترجمان نے ژوہائی ایئر شو (Zhuhai Airshow) کے موقع پر روسی خبر رساں ادارے سپوتنک (Sputnik) سے خصوصی گفتگو کرتے ہوئے اس منفرد انجن کی نمایاں تکنیکی صلاحیتوں اور مختلف جدید لڑاکا طیاروں بشمول روسی Su-75 اور چینی J-10 و J-20 میں اس کی تنصیب کے امکانات سے آگاہ کیا۔ تھرسٹ، ایندھن کی بچت اور طویل عمر میں دنیا کا بہترین انجن: روسی سرکاری کمپنی روستیک (Rostec) کے ادارے یونائیٹڈ انجن کارپوریشن (UEC) کے ترجمان نے ژوہائی ایئر شو میں سپوتنک سے گفتگو کرتے ہوئے کہا کہ منفرد 177N انجن اپنی تکنیکی خصوصیات کے لحاظ سے دنیا کا بہترین انجن ہے، جو خاص طور پر تھرسٹ (دھکیلنے کی قوت) ، ایندھن کی کم کھپت اور طویل آپریشنل عمر کے معاملے میں دیگر تمام انجنوں سے سب سے آگے ہے۔ روسی جنگی طیارے Su-75 کے لیے خصوصی تیاری: یونائیٹڈ انجن کارپوریشن کے ترجمان کے مطابق اس جدید اور طاقتور 177N انجن کو بنیادی طور پر روس کے جدید جنگی طیارے سخوئی Su-75 (چیک میٹ) کے لیے تیار کیا گیا ہے تاکہ اس کی فضائی صلاحیتوں کو غیر معمولی بلندیوں تک پہنچایا جا سکے۔ چینی لڑاکا طیاروں J-10 اور J-20 سمیت زیادہ تر جدید طیاروں میں تنصیب کی صلاحیت: ترجمان نے مزید واضح کیا کہ اگرچہ یہ انجن روسی طیارے Su-75 کے لیے بنایا گیا ہے، تاہم اپنی ہمہ گیر ڈیزائن اور تکنیکی مطابقت کی بدولت اسے دنیا کے زیادہ تر جدید لڑاکا طیاروں میں بھی نصب کیا جا سکتا ہے، جن میں چین کے تیار کردہ معروف جنگی طیارے J-10 اور J-20 بھی شامل ہیں۔ پہلو / زمرہ تفصیلات و تکنیکی نکات ( روستیک / یو ای سی ترجمان — 8 دسمبر 2026ء ) تیار کنندہ ملک اور ادارہ روس — روسی سرکاری کمپنی روستیک (Rostec) کا ذیلی ادارہ یونائیٹڈ انجن کارپوریشن (UEC) انجن کا ماڈل / نام منفرد 177N انجن (ریکارڈ توڑ طاقت کا حامل جنگی طیارہ انجن) اعلان کا موقع اور ذریعہ ژوہائی ایئر شو (Zhuhai Airshow) کے دوران روسی خبر رساں ادارے سپوتنک (Sputnik) سے گفتگو نمایاں تکنیکی خصوصیات تھرسٹ (دھکیلنے کی قوت) ، ایندھن کی کم کھپت اور طویل عمر کے معاملے میں دنیا کا بہترین اور سب سے آگے انجن بنیادی طیارہ (ہدف) روس کا جدید جنگی طیارہ Su-75 دیگر مطابقت رکھنے والے طیارے چین کے بنائے ہوئے جدید لڑاکا طیارے J-10 اور J-20 سمیت زیادہ تر جدید لڑاکا طیاروں میں نصب کیا جا سکتا ہے",
+      "paragraph_2": "ماسکو / ژوہائی (عالمی دفاع، ہوابازی و جنگی ٹیکنالوجی ڈیسک): روس نے دفاعی و فضائی ٹیکنالوجی کے میدان میں ایک اور اہم سنگِ میل عبور کرتے ہوئے ریکارڈ توڑ طاقت کا حامل جدید ترین جنگی طیارہ انجن ’177N‘ تیار کر لیا ہے۔ منگل 8 دسمبر 2026ء کو سامنے آنے والی تفصیلات کے مطابق روسی سرکاری دفاعی و صنعتی کمپنی روستیک (Rostec) کے ذیلی ادارے یونائیٹڈ انجن کارپوریشن (UEC) کے ترجمان نے ژوہائی ایئر شو (Zhuhai Airshow) کے موقع پر روسی خبر رساں ادارے سپوتنک (Sputnik) سے خصوصی گفتگو کرتے ہوئے اس منفرد انجن کی نمایاں تکنیکی صلاحیتوں اور مختلف جدید لڑاکا طیاروں بشمول روسی Su-75 اور چینی J-10 و J-20 میں اس کی تنصیب کے امکانات سے آگاہ کیا۔",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 러시아의 177N 엔진 개발을 다루고 있으며, 한국이나 한국-러시아 관계는 전혀 언급되지 않고 있습니다. 조건2: 해당 없음 — 조건1에서 이미 부적격이므로 평가 불필요합니다. 조건3: 해당 없음 — 조건1에서 이미 부적격이므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "http://www.sydneysun.com/news/279477763/north-korean-leader-in-china-seeks-stronger-ties|163|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korean leader in China, seeks stronger ties",
+      "text_len": 2500,
+      "paragraph_1": "Mohan Sinha 02 Dec 2026, 15:23 GMT+10",
+      "paragraph_2": "BEIJING, China: North Korean leader Kim Jong Un has arrived in Beijing for his first state visit to China, as both countries look to strengthen their relationship and expand cooperation amid changing international alliances.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한-중국 간 정상회담과 양국 관계 강화를 다루고 있으며, 한국과 북한 간의 직접적인 행위나 상호작용(군사 위협, 무력시위, 영공·영해 침범, 공개 위협 등)을 전혀 다루지 않습니다. 조건2: 해당 없음 — 조건1 불충족으로 평가 불필요. 조건3: 해당 없음 — 조건1 불충족으로 평가 불필요. 최종: 아니오"
+      }
+    },
+    "https://www.nyoooz.com/bhubaneswar/bjd-challenges-timing-of-majhis-planned-japan-and-south-2026-12-08|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "BJD challenges timing of Majhi’s planned Japan and South Korea trip | NYOOOZ",
+      "text_len": 1137,
+      "paragraph_1": "The BJD questioned Chief Minister Mohan Charan Majhi’s planned Japan and South Korea visit and demanded a white paper on Odisha’s investments. Officials say the delegation will seek investors.",
+      "paragraph_2": "Chief Minister Mohan Charan Majhi is scheduled to lead a delegation to Japan and South Korea from December 14 to 21 to seek investment, officials said. The delegation is expected to include Industries Minister Sampad Chandra Swain and Chief Secretary Anu Garg, and explore sectors including metals, textiles, shipbuilding and green hydrogen. The BJD questioned the trip’s timing and called for a white paper detailing investments and industrial projects in Odisha.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 인도 오디샤주 지사의 투자 유치 방문이며, 한국과 일본이 주체적으로 행위하거나 한국-일본 간의 직접적 상호작용이 없고, 제3국(인도)의 경제활동이 곁가지로 언급된 것입니다. 조건2: 예 — 기사 내용은 투자 유치를 위한 경제 외교 방문으로 협력적·긍정적 성격이며, GoldsteinScale +4.0과 일치합니다. 최종: 아니오"
       }
     }
   }
