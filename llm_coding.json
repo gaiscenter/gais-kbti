@@ -1,24 +1,24 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T19:30:45.717608",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T09:10:00.223330",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 131,
- "n_coded": 131,
- "n_relevant": 48,
+ "n_articles": 70,
+ "n_coded": 69,
+ "n_relevant": 34,
  "stats": {
-  "api_calls": 108,
+  "api_calls": 70,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 1258534,
-  "input_uncached": 18598,
+  "cache_read": 811578,
+  "input_uncached": 12126,
   "folded": 0
  },
  "articles": {
-  "https://www.index.hr/vijesti/clanak/sjeverna-koreja-ponovno-ispalila-balisticke-projektile-reagirao-i-japan/2866443.aspx?index_tid=1250505&index_ref=naslovnica_vijesti_najnovije_d": {
+  "http://www.goskagit.com/news/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -27,64 +27,48 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 20,
-   "title": "Sjeverna Koreja ponovno ispalila balističke projektile. Reagirao i Japan - Index.hr"
+   "mentions": 32,
+   "title": "North Korea launches an unidentified projectile toward the sea, Seoul says | News | goskagit.com"
   },
-  "https://biz.chosun.com/science-chosun/bio/2026/12/09/NIFXSIK3PJBY7HHMXIMUR23FTY/": {
+  "https://www.ilyo.co.kr/?ac=article_view&entry_id=514009": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 16,
-   "title": "‘인보사‘ 못 놓는 코오롱티슈진, 3상 재도전…환자부터 다시 고른다 - 조선비즈"
+   "mentions": 12,
+   "title": "경기도, 노인·아이·일터 국비 9878억 원 증액 요청…반영액은 ‘0원’ | 일요신문"
   },
-  "https://www.androidpolice.com/samsungs-social-media-is-going-after-the-iphone-duo-again/": {
+  "https://www.hani.co.kr/arti/international/international_general/1291355.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "Samsung's social media is mocking the iPhone Duo's durability problems again"
+   "mentions": 12,
+   "title": "히로시마 치과 총격 살인…용의자, 한국 국적 80대 남성"
   },
-  "https://biz.heraldcorp.com/article/10964652": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "진교훈 강서구청장, 중학생들과 40분간 소통…“구정의 미래는 청소년” - 헤럴드경제"
-  },
-  "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "China weighs NAND tech export curbs that could hit Samsung, SK Hynix"
-  },
-  "https://lb.ua/world/2026/12/09/787059_kndr_zapustila_balistichni.html": {
+  "https://www.koreaherald.com/article/10965724": {
    "tags": {
     "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "050",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "КНДР запустила балістичні ракети: одна пролетіла понад 800 км"
+   "title": "S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence - The Korea Herald"
   },
-  "http://www.knnews.co.kr/news/articleView.php?idxno=1557048": {
+  "https://www.aktuality.sk/clanok/jbfQNr6/spolocny-plan-washingtonu-a-soulu-chcu-kldr-zbavit-jadrovych-zbrani-pchjongjang-sa-nenecha-spochybit/": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
    },
    "mentions": 10,
-   "title": "부산진해경자청, 인도네시아서 투자유치 나서 :: 경남신문"
+   "title": "Washington a Soul zintenzívňujú obrannú spoluprácu v tieni jadrových testov KĽDR | Aktuality.sk"
   },
-  "https://www.edaily.co.kr/News/Read?newsId=03716246645676880&mediaCodeNo=257": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "\"한국 스타트업, 미국 투자 문 두드려라\"…KIC, 실리콘밸리 VC 연결"
-  },
-  "https://jang.com.pk/news/1640627": {
+  "https://www.rtp.pt/noticias/mundo/seul-e-toquio-acusaram-pyongyang-de-ter-disparado-projetil-para-o-mar-do-japao_n1784454": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -94,9 +78,9 @@
     "conf": "high"
    },
    "mentions": 10,
-   "title": "شمالی کوریا کے متعدد بیلسٹک میزائل تجربے، جاپان اور جنوبی کوریا میں تشویش کی لہر"
+   "title": "Seul e Tóquio acusaram Pyongyang de ter disparado projétil para o Mar do Japão"
   },
-  "https://www.clickorlando.com/news/world/2026/12/09/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/": {
+  "https://www.wral.com/news/ap/08f76-north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says/": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -106,9 +90,9 @@
     "conf": "high"
    },
    "mentions": 10,
-   "title": "North Korea resumes missile tests, days after leader Kim's visit to China"
+   "title": "North Korea performs ballistic missile tests for 2nd consecutive day :: WRAL.com"
   },
-  "https://www.theyeshivaworld.com/news/general/2634413/missile-launches-north-korea-fires-multiple-ballistic-missiles-toward-sea.html": {
+  "http://www.wdtimes.com/news/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says/article_d2f3d209-0231-516d-9e60-279f00daddb3.html": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -118,117 +102,108 @@
     "conf": "high"
    },
    "mentions": 10,
-   "title": "MISSILE LAUNCHES: North Korea Fires Multiple Ballistic Missiles Toward Sea – The Yeshiva World"
+   "title": "North Korea launches an unidentified projectile toward the sea, Seoul says | News | wdtimes.com"
   },
-  "https://www.wpbf.com/article/north-korea-resumes-missile-tests-after-china-visit/74649944": {
+  "https://www.newswiretoday.com/news/187377/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "NewswireToday Leading Press Releases & Newswire Distribution Service"
+  },
+  "https://www.kmib.co.kr/article/20261210500301": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "해진공, 북극항로 개척 공로 인정… 장보고대상 수상 - 국민일보"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293134&PAGE_CD=N0002&CMPT_CD=M0112": {
    "tags": {
     "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "North Korea resumes missile tests, days after leader Kim's visit to China - WPBF"
+   "title": "한미 \"북 비핵화 변함없는 공동목표\" 다시 명시 - 오마이뉴스"
   },
-  "https://www.edaily.co.kr/News/Read?newsId=03378406645676880&mediaCodeNo=257": {
+  "https://www.ddaily.co.kr:443/page/view/2026121010012512407": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "\"한국 무인기 기술 뛰어나지만…'AI 조종사'는 시간 싸움\""
+   "title": "백악관·실리콘밸리는 반겼지만…미국인 10명 중 7명 \"젠슨 황 복귀 압박 부적절\" - 디지털데일리"
   },
-  "https://www.donga.com/news/Inter/article/all/20261208/135165685/1": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "주한 러 대사관, 英대사에 “한러 관계 간섭 말라…英, 역내 국가 아냐”｜동아일보"
-  },
-  "https://theconversation.com/donald-trump-threatens-to-withdraw-us-troops-from-allied-countries-does-he-mean-it-298749": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Donald Trump threatens to withdraw US troops from allied countries – does he mean it?"
-  },
-  "http://www.knnews.co.kr/news/articleView.php?idxno=1557067": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "박완수 “경부울 행정통합 언제든 가능”…경남 GRDP 300조 구상 :: 경남신문"
-  },
-  "https://zdnet.co.kr/view/?no=20261209154946": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "[ZD SW 투데이] NHN클라우드, '컴업 2026' 참여 - ZDNet korea"
-  },
-  "https://www.manilatimes.net/2026/12/09/world/asia-oceania/south-korea-approves-abortion-pill-seven-years-after-landmark-ruling-against-ban/2486914": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "South Korea approves abortion pill seven years after landmark ruling against ban | The Manila Times"
-  },
-  "https://www.nippon.com/en/articles/-/58648": {
+  "https://biz.heraldcorp.com/article/10965103": {
    "tags": {
     "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 10,
+   "title": "한미 “北 비핵화 변함없다”…美의회는 전작권 ‘견제’ - 헤럴드경제"
+  },
+  "https://www.koreatimes.com/article/11634699": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "전작권 전환후 ‘병렬형 절충안’?…한미 軍당국 본격 논의 수순"
+  },
+  "https://www.insight.co.kr/news/585525": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "일본 치과서 총격으로 2명 사망...용의자는 85세 한국인 남성"
+  },
+  "https://zdnet.co.kr/view/?no=20261210093802": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "와디즈, 유그린 AI 나스 ‘NASync iDX 시리즈’ 국내 단독 출시 - ZDNet korea"
+  },
+  "https://www.koreaherald.com/article/10965138": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
     "v4": "military",
-    "v5": "150",
+    "v5": "040",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "(Update) N. Korea Fires Several Short-Range Ballistic Missiles | Nippon.com"
+   "title": "US defense bill seeks tighter oversight of OPCON transfer to S. Korea, USFK troop levels - The Korea Herald"
   },
-  "https://econotimes.com/South-Korea-Plans-Yonsei-AI-RAN-Hub-With-NVIDIA-Equipment-1784787": {
+  "http://www.newstomato.com/ReadNews.aspx?no=1323684": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "South Korea Plans Yonsei AI-RAN Hub With NVIDIA Equipment | EconoTimes"
+   "title": "한·미, '북한 비핵화는 변함없는 공동 목표' 재확인"
   },
-  "https://vz.ru/news/2026/12/9/1486377.html": {
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-us-troop-withdrawal-nato-europe-b3099923.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Южная Корея продолжила контакты с Россией после выпада британского посла ::  Новости дня  / ВЗГЛЯД"
+   "title": "Trump has threatened to pull US troops from European countries. Could it actually happen? | The Independent"
   },
-  "https://www.kmib.co.kr/article/20261209500112": {
+  "https://www.edaily.co.kr/News/Read?newsId=02722406645677208&mediaCodeNo=257": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "독립운동가 한형석 유물 2300여점 부산 품으로 - 국민일보"
+   "title": "\"의사 해치워야\"...日치과서 총격 한국 남성, 왜?"
   },
-  "http://english.hani.co.kr/arti/english_edition/e_business/1291232.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 9,
-   "title": "Trying out Gentle Monster’s new smart glasses, which read signs, suggest recipes and explain art"
-  },
-  "https://www.voakorea.com/a/cia-u-s-intelligence-assessments-of-korea-/8232932.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "[CIA 비밀해제 문건 ③] OSS 한국인 훈련부터 한국 정치 상황까지…CIA가 주목한 한반도"
-  },
-  "https://ianslive.in/us-bill-seeks-closer-intelligence-ties-with-india--20261209084503": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "US bill seeks closer intelligence ties with India"
-  },
-  "https://www.koreaherald.com/article/10964393": {
+  "https://www.rethemnosnews.gr/kosmos/728985_ipa-kai-notia-korea-enishyoyn-ti-synergasia-toys-me-stoho-tin-apopyrinikopoiisi-tis": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -238,524 +213,118 @@
     "conf": "high"
    },
    "mentions": 8,
-   "title": "Korea, US weigh wartime command split: Gains for both, risks for alliance - The Korea Herald"
+   "title": "ΗΠΑ και Νότια Κορέα ενισχύουν τη συνεργασία τους με στόχο την αποπυρηνικοποίηση της Βόρειας Κορέας | Rethemnos News"
   },
-  "https://war.obozrevatel.com/section-war/news-ye-ymovirnist-zamorozhuvannya-viyny-ale-dlya-myru-potribne-usunennya-putina-intervyu-z-kurnosovoyu-09-12-2026.html": {
+  "https://www.mediafax.ro/stirile-zilei/coreea-de-sud-si-sua-reafirma-obiectivul-comun-de-denuclearizare-a-coreei-de-nord-anuntul-vine-dupa-ce-phenianul-a-lansat-mai-multe-rachete-balistice-spre-marea-japoniei-23857292": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Coreea de Sud și SUA reafirmă „obiectivul comun” de denuclearizare a Coreei de Nord. Anunțul vine după ce Phenianul a lansat mai multe rachete balistice spre Marea Japoniei"
+  },
+  "https://www.freemalaysiatoday.com/category/world/2026/12/10/us-south-korea-still-have-shared-goal-of-north-s-denuclearisation": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Для мира нужно устранение Путина: российская оппозиционерка | OBOZ.UA"
+   "title": "US, South Korea still have ‘shared goal’ of North’s denuclearisation | FMT"
   },
-  "https://dailypioneer.com/world/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "North Korea Fires Ballistic Missiles After Kim's China Visit, Regional Tensions Rise"
-  },
-  "https://article.wn.com/view/2026/12/09/North_Korea_fires_multiple_ballistic_missiles_towards_sea_So_r/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Worldnews.com"
-  },
-  "https://www.vesti.ru/ns/kongressvumen-luna-vnesla-rezolyuciyu-protiv-uchastiya-ssha-v-voennykh-konfliktakh": {
+  "https://www.newindianexpress.com/world/2026/Dec/10/us-south-korea-still-have-shared-goal-of-norths-denuclearisation": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Конгрессвумен Луна внесла резолюцию против участия США в военных конфликтах - Новости на Вести.ru"
+   "title": "US, South Korea still have 'shared goal' of North's denuclearisation"
   },
-  "https://www.e-radio.gr/post/339409/i-voreia-korea-ektoxeyse-vallistikoys-pyrayloys": {
+  "https://www.topky.sk/cl/11/9576623/USA-a-Juzna-Korea-nadalej-chcu-Severnu-Koreu-bez-jadrovych-zbrani--Pchjongjang-pokracuje-v-testoch": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "USA a Južná Kórea naďalej chcú Severnú Kóreu bez jadrových zbraní: Pchjongjang pokračuje v testoch"
+  },
+  "https://www.koreaherald.com/article/10965065": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Η Βόρεια Κορέα εκτόξευσε βαλλιστικούς πυραύλους  | E-Radio.gr Ειδήσεις"
-  },
-  "https://www.aftenposten.no/verden/i/aGPn47/nord-korea-har-skutt-opp-flere-ballistiske-missiler": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Nord-Korea har skutt opp flere ballistiske missiler"
-  },
-  "https://www.watson.ch/international/nordkorea/432471577-nordkorea-feuert-mutmasslich-ballistische-raketen-ab": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Nordkorea feuert mutmasslich ballistische Raketen ab"
-  },
-  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261209/n-korea-fires-short-range-ballistic-missiles-after-seoul-washingtons-nuclear-deterrence-talks": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "N. Korea fires short-range ballistic missiles after Seoul-Washington's nuclear deterrence talks - The Korea Times"
-  },
-  "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-fires-ballistic-missile-towards-sea-off-east-coast-report/articleshow/136585454.cms": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "North Korea fires several ballistic missiles, lands outside Japan's EEZ; South Korea calls emergency meeting"
-  },
-  "https://www.hani.co.kr/arti/english_edition/e_national/1291198.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
     "v3": "response",
-    "v4": "economic",
-    "v5": "100",
+    "v4": "diplomatic",
+    "v5": "030",
     "conf": "high"
    },
    "mentions": 8,
-   "title": "Korea mulls US request for $7.6 billion more for Texas gas power project before year-end"
+   "title": "S. Korea, US reaffirm shared goal of denuclearizing N. Korea amid Pyongyang's nuclear push - The Korea Herald"
   },
-  "https://www.koreaherald.com/article/10963819": {
+  "https://biz.heraldcorp.com/article/10965214": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "뒤집고 들고 끌고…한국타이어, 타이어로 즐기는 이색 스포츠 후원 - 헤럴드경제"
+  },
+  "https://www.koreatimes.co.kr/southkorea/politics/20261210/foreign-minister-nominee-vows-to-push-for-faster-submarine-talks-with-us": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
     "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "S. Korea, US discuss cross-border human trafficking crimes - The Korea Herald"
-  },
-  "https://www.kurv.com/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
     "conf": "high"
    },
    "mentions": 7,
-   "title": "North Korea Resumes Missile Tests, Days After Leader Kim’s Visit To China – 710am KURV"
+   "title": "Foreign minister nominee vows to push for faster submarine talks with US - The Korea Times"
   },
-  "https://www.nakedcapitalism.com/2026/12/coffee-break-haig-hovaness-memorial-jill-stein-2024-anti-war-campaign-speech.html": {
+  "http://inews24.com/view/2036100": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Coffee Break: Haig Hovaness Memorial - Jill Stein 2024 Anti-War Campaign Speech | naked capitalism"
+   "title": "다이아몬드 기술 앞세운 獨 트럼프…삼성·SK에 '러브콜'[현장]"
   },
-  "https://www.wikitree.co.kr/articles/1181642": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "중국 시골에서 촬영했다는 '김장 장면' 두고 논란 폭발한 이유 | 위키트리"
-  },
-  "https://www.hankookilbo.com/news/article/A2026120914240001275": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "강금실 \"북미 대화 의지 분명… 정세 변화 가능성 열려 있어\"-정치ㅣ한국일보"
-  },
-  "https://www.aljazeera.net/news/2026/12/9/%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A%D8%A9-3": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "كوريا الشمالية تطلق صواريخ باليستية وتثير استنفارا يابانيا | أخبار | الجزيرة نت"
-  },
-  "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China"
-  },
-  "https://www.monitor.co.me/the-case-of-nvidia-a-spy-that-can-change-a-lot/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "THE CASE OF NVIDIA: A spy that can change a lot – Monitor"
-  },
-  "https://sofokleousin.gr/epikairotita/diethni/voreia-korea-ektokseysi-pyraylon-800-xlm-en-meso-pithanis-synanti": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Βόρεια Κορέα: Εκτόξευση πυραύλων 800 χλμ. εν μέσω πιθανής συνάντησης Τραμπ – Κιμ | Sofokleousin.gr"
-  },
-  "https://www.shorouknews.com/news/view.aspx?cdate=09122026&id=742411dc-1e53-4743-8502-c035b1afd5e7": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "الجيش الكوري الجنوبي: كوريا الشمالية أطلقت عدة صواريخ باليستية باتجاه البحر - \r\n        بوابة الشروق"
-  },
-  "https://www.ibtimes.co.uk/north-korea-fires-ballistic-missiles-east-sea-1837679": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "North Korea Fires Multiple Ballistic Missiles Towards Sea of Japan After 39-Day Gap | IBTimes UK"
-  },
-  "https://www.danas.rs/svet/severna-koreja-lansirala-projektil/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Severna Koreja lansirala projektil - Svet - Dnevni list Danas"
-  },
-  "https://www.presstv.co.uk/Detail/2026/12/09/782726/us-vessels-forced-to-remain-on-the-move-in-region-iranian-commander": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "US warships constantly relocating for fear of destruction, Iranian commander says"
-  },
-  "https://www.thenews.com.pk/latest/1426934-eu-deal-counts-uk-evs-japan-and-korea-parts-as-made-in-europe": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "EU deal counts UK EVs, Japan and Korea parts as 'Made in Europe'"
-  },
-  "http://inews24.com/view/2035672": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "엔비디아, 韓 6G 생태계 협력 확대…연세대에 연구 거점 구축"
-  },
-  "https://www.asiaone.com:443/singapore/singapore-ambassador-accepts-han-jun-ho-apology": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "'Clearly wrong of me': South Korea minister nominee apologises to Singapore's ambassador over past derogatory remarks, Singapore News - AsiaOne"
-  },
-  "https://www.senenews.com/actualites/politique/la-coree-du-nord-tire-plusieurs-missiles-balistiques-en-mer-du-japon_608996.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "La Corée du Nord tire plusieurs missiles balistiques vers la mer du Japon"
-  },
-  "https://www.koreaherald.com/article/10964067": {
-   "tags": {
-    "v1": "yes",
-    "v2": "RUS",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "UK, Russia clash in Seoul over North Korea military ties - The Korea Herald"
-  },
-  "https://24tv.ua/military/shi-zamist-yadernoyi-zbroyi-nova-oboronna-doktrina-pivdennoyi_n3222774": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "ШІ замість ядерної зброї нова оборонна доктрина Південної Кореї"
-  },
-  "https://www.finanznachrichten.de/nachrichten-2026-12/70339643-nokia-oyj-nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks-399.htm": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Nokia Oyj: Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks"
-  },
-  "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Russia and North Korea: Putin no longer important to Kim?"
-  },
-  "https://www.koreatimes.co.kr/foreignaffairs/20261209/us-sen-andy-kim-criticizes-trumps-trade-policy-toward-korea-calls-for-stronger-partnership": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "US Sen. Andy Kim criticizes Trump's trade policy toward Korea, calls for stronger partnership - The Korea Times"
-  },
-  "https://www.texarkanagazette.com/news/2026/dec/08/zelenskyy-urges-us-to-put-more-pressure-on-russia/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine | Texarkana Gazette"
-  },
-  "https://www.koreaherald.com/article/10963439": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Samsung to buy US HVAC firm Modexus Solutions for $14.46b - The Korea Herald"
-  },
-  "https://www.anewsa.com/detail.php?number=3226760": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "서울E·광주, 승강PO 1차전서 1-1 무승부"
-  },
-  "https://asianews.network/more-countries-raise-concern-after-chinas-water-cannon-attacks-against-philippine-vessel/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "More countries raise concern after China’s water cannon attacks against Philippine vessel – Asia News Network"
-  },
-  "https://www.finanznachrichten.de/nachrichten-2026-12/70343630-iksuda-therapeutics-iksuda-presents-positive-clinical-data-at-sabcs-for-iks014-in-patients-with-her2-breast-cancer-who-have-previously-received-enhe-004.htm": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Iksuda Therapeutics: Iksuda Presents Positive Clinical Data at SABCS for IKS014 in Patients with HER2+ Breast Cancer Who Have Previously Received Enhertu"
-  },
-  "https://www.botasot.info/azia-bota/2558311/koreja-e-veriut-leshon-raketa-balistike-drejt-detit-rriten-tensionet-ne-rajon/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Koreja e Veriut lëshon raketa balistike drejt detit, rriten tensionet në rajon - Bota Sot"
-  },
-  "https://www.azernews.az/region/268934.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "North Korean ballistic missile flies about 800 km toward Sea of Japan"
-  },
-  "https://www.oslobodjenje.ba/vijesti/svijet/uzbuna-u-aziji-sjeverna-koreja-ispalila-projektil-prema-istocnom-moru/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Uzbuna u Aziji, Sjeverna Koreja ispalila projektil prema Istočnom moru | Oslobođenje"
-  },
-  "https://www.newsday.com/news/nation/russia-ukraine-zelenskyy-finland-allies-putin-j34410": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine - Newsday"
-  },
-  "https://www.freepressjournal.in/world/take-all-possible-measures-for-precaution-japan-issues-safety-instructions-after-north-koreas-suspected-ballistic-missile-launch": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "'Take All Possible Measures For Precaution' Japan Issues Safety Instructions After North Korea's Suspected Ballistic Missile Launch"
-  },
-  "https://aa.com.tr/en/world/south-koreas-foreign-minister-nominee-backs-independent-sanctions-on-north-korea-for-denuclearization/4152576": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "South Korea's foreign minister nominee backs independent sanctions on North Korea for denuclearization"
-  },
-  "https://www.federalna.ba/sjeverna-koreja-lansirala-neidentificirani-projektil-prema-moru-pee2y": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Sjeverna Koreja lansirala neidentificirani projektil prema moru"
-  },
-  "https://www.donga.com/news/Politics/article/all/20261209/135172300/1": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "강금실 “한미 연합훈련 축소·중단 가능…북핵은 체제 생존 수단”｜동아일보"
-  },
-  "https://www.svoboda.org/a/izgoy-na-krasnoy-dorozhke-pereigryvaet-li-kim-chen-yn-mirovyh-liderov/33915882.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Изгой на красной дорожке. Переигрывает ли Ким Чен Ын мировых лидеров"
-  },
-  "https://www.edaily.co.kr/News/Read?newsId=04326326645676880&mediaCodeNo=257": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "北, 평양서 단거리 탄도미사일 여러 발 발사…한미일 정보 공유(상보)"
-  },
-  "https://www.koreaherald.com/article/10963456": {
+  "https://www.dw.com/es/se%C3%BAl-y-washington-reafirman-su-objetivo-de-desnuclearizar-a-pyongyang/a-80186087": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
-    "v4": "economic",
-    "v5": "110",
+    "v4": "diplomatic",
+    "v5": "040",
     "conf": "high"
    },
-   "mentions": 4,
-   "title": "US Sen. Kim criticizes Trump's trade policy toward S. Korea, calls for stronger partnership - The Korea Herald"
+   "mentions": 6,
+   "title": "Seúl y Washington reafirman la desnuclearización de Pionyang"
   },
-  "https://www.koreatimes.co.kr/business/companies/20261209/openai-appoints-former-lg-electronics-vp-as-korea-head": {
+  "https://www.koreatimes.co.kr/business/companies/20261210/chinas-zeekr-confronts-luxury-brand-challenge-in-its-korea-venture": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 4,
-   "title": "OpenAI appoints former LG Electronics VP as Korea head - The Korea Times"
+   "mentions": 6,
+   "title": "[INTERVIEW] China's Zeekr confronts luxury-brand challenge in its Korea venture - The Korea Times"
   },
-  "https://www.koreaherald.com/article/10964640": {
+  "https://www.hani.co.kr/arti/english_edition/e_national/1291347.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 4,
-   "title": "Chairman Cho moves to reclaim Hanjin KAL's top shareholder spot - The Korea Herald"
+   "mentions": 6,
+   "title": "Outgoing unification minister to North Korea: ‘There won’t be another Trump’"
   },
-  "https://www.latimes.com/entertainment-arts/story/2026-12-09/needoh-advent-calendar-scam-ai-site": {
+  "https://asianews.network/south-korea-us-weigh-wartime-command-split-gains-for-both-risks-for-alliance/": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
    },
-   "mentions": 4,
-   "title": "I bought a fake NeeDoh advent calendar from an AI-generated site - Los Angeles Times"
+   "mentions": 6,
+   "title": "South Korea, US weigh wartime command split: Gains for both, risks for alliance – Asia News Network"
   },
-  "https://www.munhwa.com:443/article/11637336": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "“한국 괴롭히는 미국, 이게 동맹이냐”…앤디 김의 작심 비판 | 문화일보"
-  },
-  "http://www.somdnews.com/enterprise/news/local/lexington-park-man-receives-life-sentence-for-murder/article_a3e3d0ac-74b1-4a32-bb47-dc76b0e6b3a0.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Lexington Park man receives life sentence for murder | Local News | somdnews.com"
-  },
-  "https://www.dailymail.com/news/article-16353837/Mugshot-Frenchman-traveled-US-murder-Nebraska-woman-one-date-Lauren-Becker-Terry-Kanmacher.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Creepy mugshot of Frenchman feds say traveled to US to murder Nebraska woman he'd gone on one date with | Daily Mail Online"
-  },
-  "https://www.koreaherald.com:443/article/10960428": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Samsung nears record $15b deal for US cooling firm Modexus: report - The Korea Herald"
-  },
-  "https://english.aawsat.com/world/5350786-north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says": {
+  "https://www.koreaherald.com/article/10965140": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -764,17 +333,36 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 3,
-   "title": "North Korea Fires Multiple Ballistic Missiles Towards Sea, South Korea Says"
+   "mentions": 6,
+   "title": "N. Korea silent on latest missile launches - The Korea Herald"
   },
-  "https://www.koreatimes.co.kr/business/companies/20261209/customs-authority-incheon-airport-declare-all-out-war-against-drug-smuggling": {
+  "https://whbl.com/2026/12/09/south-korea-us-reaffirm-north-korea-denuclearisation-goal-at-talks/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks | 1330 & 101.5 WHBL"
+  },
+  "https://www.thefastmode.com/technology-solutions/51753-nokia-sk-telecom-nvidia-advance-ai-ran-and-6g-development-through-network-digital-twin-collaboration": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 3,
-   "title": "Customs authority, Incheon airport declare all-out war against drug smuggling - The Korea Times"
+   "mentions": 5,
+   "title": "Nokia, SK Telecom & NVIDIA Advance AI-RAN and 6G Development Through Network Digital Twin Collaboration"
   },
-  "https://www.wgauradio.com/news/world/south-korea-says/AG6TSEUK347AHDGZQTVRKZT2HE/": {
+  "https://biz.heraldcorp.com/article/10965909": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "강성문 도쿠시마현 지사 국제전략특별고문 “동포사회 넘어 지역에 필요한 존재 돼야” - 헤럴드경제"
+  },
+  "https://www.winnipegfreepress.com/world/2026/12/10/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea-2": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -783,29 +371,36 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 3,
-   "title": "Seoul says North Korea launched multiple ballistic missiles toward the sea - WGAU"
+   "mentions": 4,
+   "title": "North Korea performs ballistic missile tests for 2nd consecutive day – Winnipeg Free Press"
   },
-  "https://thefrontierpost.com/north-korea-fires-multiple-ballistic-missiles-seoul/": {
+  "https://slguardian.org/us-and-south-korea-reaffirm-north-korea-denuclearisation-goal-amid-missile-tests/": {
    "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
+    "v1": "no"
    },
-   "mentions": 3,
-   "title": "North Korea fires multiple ballistic missiles: Seoul – The Frontier Post"
+   "mentions": 4,
+   "title": "US and South Korea Reaffirm North Korea Denuclearisation Goal Amid Missile Tests – Sri Lanka Guardian"
   },
-  "https://asianews.network/the-korean-exodus-there-is-no-paradise-to-be-found/": {
+  "https://www.koreaherald.com/article/10965378": {
    "tags": {
     "v1": "no"
    },
    "mentions": 3,
-   "title": "‘The Korean Exodus’: There is no paradise to be found – Asia News Network"
+   "title": "[Exclusive] US bar association joins global warnings over push to impeach chief justice - The Korea Herald"
   },
-  "https://www.brandonsun.com/local/2026/12/09/south-korea-says-north-korea-launched-an-unidentified-projectile-toward-the-sea": {
+  "https://www.aljazeera.net/news/2026/12/10/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%B3%D9%88%D9%84-%D8%AA%D8%A4%D9%83%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D9%85%D8%B3%D9%83-%D8%A8%D9%86%D8%B2%D8%B9": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "واشنطن وسول تؤكدان التمسك بنزع السلاح النووي لكوريا الشمالية | أخبار | الجزيرة نت"
+  },
+  "http://www.reflector.com/news/national/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says/article_999df6ef-b24e-54a4-a67d-18f031c2d69b.html": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -815,287 +410,56 @@
     "conf": "high"
    },
    "mentions": 2,
-   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China – Brandon Sun"
+   "title": "North Korea performs ballistic missile tests for 2nd consecutive day | National | reflector.com"
   },
-  "https://www.tportal.hr/vijesti/clanak/sjeverna-koreja-ispalila-niz-projektila-juznokorejska-vojska-objavila-prve-detalje-20261209": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Sjeverna Koreja ispalila niz projektila: Južnokorejska vojska objavila prve detalje | tportal"
-  },
-  "https://nuclear-news.net/2026/12/09/6-b1-first-tpnw-review-conference-the-seoul-international-peoples-tribunal-preliminary-judgment-obligations-and-recommendations/": {
+  "https://www.inewsgr.com/182/ipa-kai-notia-korea-epanavevaionoun-ton-koino-stocho-tis-apopyrinikopoiisis-tis-voreias-koreas.htm": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "[First TPNW Review Conference] The Seoul International People’s Tribunal — Preliminary Judgment, Obligations, and Recommendations « nuclear-news"
+   "title": "ΗΠΑ και Νότια Κορέα επαναβεβαιώνουν τον «κοινό στόχο» της «αποπυρηνικοποίησης» της Βόρειας Κορέας - ipa kai notia korea epanavevaionoun ton «koino stocho» tis «apopyrinikopoiisis» tis voreias koreas"
   },
-  "https://www.cp24.com/news/world/2026/12/08/wanna-buy-your-country-a-warship-north-korea-has-an-app-for-that/": {
+  "https://www.straitstimes.com/asia/south-korea-us-reaffirm-north-korea-denuclearisation-goal-at-talks": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "North Korea turns to mobile app to fund warship building"
+   "title": "US, South Korea reaffirm North Korea denuclearisation | The Straits Times"
   },
-  "https://www.vesti.ru/ns/ssha-ne-smogut-sokratit-svoi-vojska-v-evrope-nizhe-76-tysyachi-chelovek": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "США не смогут сократить свои войска в Европе ниже 76 тысячи человек - Новости на Вести.ru"
-  },
-  "https://www.asiaone.com/world/zelenskiy-urges-us-put-more-pressure-russia-after-trump-threatens-cut-aid-ukraine": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Zelenskiy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine, World News - AsiaOne"
-  },
-  "https://www.chicagotribune.com/2026/12/08/zelenskyy-us-aid-ukraine/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Ukrainian President Zelenskyy urges US to put more pressure on Russia"
-  },
-  "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "World Mechanics Launches with $30M pre-seed led by a16z to Reverse Engineer AI's Black Box in the Physical World"
-  },
-  "https://www.edaily.co.kr/News/Read?newsId=03522726645676880&mediaCodeNo=257": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "강금실 “북미, 대화 의지·수요 분명…정세 변화 가능성 열려 있어”"
-  },
-  "https://infotechlead.com/networking/enterprise-ssd-market-share-ai-storage-vendor-strategies-2026-100135": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Enterprise SSD Market Revenue Surges 48.2% to $55.69 Billion: Samsung, SK Hynix, Micron and Rivals Accelerate AI Storage Strategies - InfotechLead"
-  },
-  "https://www.freemalaysiatoday.com/category/nation/2026/12/09/sarawak-dap-chief-seeks-bipartisan-panel-after-rm8-5bil-hydrogen-project-axed": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Sarawak DAP chief proposes bipartisan panel after RM8.5bil hydrogen project axed | FMT"
-  },
-  "https://www.wwaytv3.com/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/": {
+  "https://www.koreaherald.com/article/10965439": {
    "tags": {
     "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "North Korea resumes missile tests, days after leader Kim's visit to China - WWAYTV3"
-  },
-  "https://www.arkansasonline.com/news/2026/dec/09/zelenskyy-urges-us-to-pressure-russia/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Zelenskyy urges US to pressure Russia | The Arkansas Democrat-Gazette - Arkansas' Best News Source"
-  },
-  "https://www.ironmountaindailynews.com/news/2026/12/zelenskyy-urges-us-to-put-more-pressure-on-russia/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Zelenskyy urges US to put more pressure on Russia - The Daily News"
-  },
-  "https://www.euronews.com/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "North Korea fires at least one unidentified projectile into Sea of Japan, Seoul says | Euronews"
-  },
-  "https://www.yna.co.kr/view/AKR20261210004100071": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "美국방수권법안, 韓군함건조 허용카드 '대통령 면제권' 남겨둬 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209152151009": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209093051073": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "日 치과서 총격으로 2명 사망…용의자는 한국국적 85세 남성(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209152100009": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "미 의회, 주한미군 감축·전작권 전환 감독권 강화한다 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209071200073": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "日요미우리 \"韓, 대만 유사시 대비됐나…日과 항행 안전 연대를\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209155300504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[북한단신] 황해북도 봉산군에 태양광발전소 건설 추진 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209120351504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "정동영 \"제2의 트럼프는 없어…北, 창 닫히기 전에 활용해야\"(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209142200083": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "中대사 \"신의주-단둥 지리적 이점 발휘…지방협력 선도 희망\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209125200504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "미중일 등 8개국민 10명중 6명 \"남북한, 별개 주권국가로 인식\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209120300504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "정동영 \"제2의 트럼프는 없어…北, 창 닫히기 전에 활용해야\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209083200009": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "中, 北핵실험 전문가 미국인 지진학자 기소…트럼프 요구 거부 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209075400504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "北, 김정은 통치이념 앞세운 개정 헌법에 \"인민 위한 법\" 선전 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209044900504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "임웅순 \"北 인권 증진에 지속 동참…대북 독자제재도 필요\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209171900504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "외교부, 美 주정부별 명예직 한국담당관들 초청…가교역할 당부 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209152252504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "트럼프는 김정은에 '만나자'했지만…北, 39일만 탄도미사일 도발(종합2보) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209168400001": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "안보실 \"北탄도미사일, 안보리 결의 위반\"…긴급 안보회의 개최 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209070152001": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209169100504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "[속보] \"北 발사 탄도미사일, 800㎞ 이상 비행…정밀분석중\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209152251504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "트럼프는 \"김정은 만나겠다\"는데…北, 39일만의 탄도미사일 도발(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209166300001": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
+    "v2": "USA",
     "v3": "response",
     "v4": "military",
-    "v5": "090",
+    "v5": "040",
     "conf": "high"
    },
    "mentions": 1,
-   "title": "[속보] 국가안보실, 北 탄도미사일 발사 관련 긴급점검회의 개최 | 연합뉴스"
+   "title": "Top military officers of S. Korea, US reaffirm 'robust' combined defense posture - The Korea Herald"
   },
-  "https://www.yna.co.kr/view/AKR20261209162200504": {
+  "https://www.yna.co.kr/view/AKR20261210110300073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "SK하이닉스, 日도쿄대서 첫 테크세미나…韓日 첨단기술교류 확대 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210087500704": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[영상] 日 히로시마 치과서 총격…원장·한국국적 85세 용의자 사망 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210174500797": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210162551073": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -1105,16 +469,9 @@
     "conf": "high"
    },
    "mentions": 1,
-   "title": "[속보] 軍 \"北, 평양 일대서 단거리 탄도미사일 수발 동해상 발사\" | 연합뉴스"
+   "title": "日방위성 \"北, 탄도미사일 가능성 물체 발사…이미 낙하한 듯\"(종합) | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209152500704": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[영상] 신무기 다 풀었다!…中 주하이 에어쇼서 군사력 과시 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261209152200504": {
+  "https://www.yna.co.kr/view/AKR20261210162500073": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -1124,56 +481,195 @@
     "conf": "high"
    },
    "mentions": 1,
-   "title": "軍 \"北, 동해상으로 미상발사체 발사\"…탄도미사일이면 39일만 | 연합뉴스"
+   "title": "日방위성 \"北, 탄도미사일 가능성 물체 발사\" | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209110551003": {
+  "https://www.yna.co.kr/view/AKR20261210108651504": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "KAI, 미국 레이더 업체와 '미르온' 대드론 임무 검증(종합) | 연합뉴스"
+   "title": "임웅순 \"북한이 처한 국제환경 바꿔야 의미있는 대화 가능\"(종합) | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209110500003": {
+  "https://www.yna.co.kr/view/AKR20261210069700504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "한미일, 북한 탄도미사일 발사 정보공유·대응방안 논의 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210182600001": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[속보] 안보실, 北 탄도미사일 발사 관련 긴급점검회의 개최 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210159700504": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "KAI, 미국 레이더 업체와 '미르온' 대드론 임무 검증 | 연합뉴스"
+   "title": "꽉 막혔던 한미 안보 협의, G20 계기로 돌파구 가능성 주목 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209093700704": {
+  "https://www.yna.co.kr/view/AKR20261210182700504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[속보] 軍 \"北 발사 탄도미사일, 900㎞ 이상 비행…정밀분석중\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210161851504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "北, 동해상으로 또 SRBM 발사…G20 앞두고 이틀 연속 도발(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210170700504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[속보] 軍 \"北, 평양 일대서 동해상으로 단거리탄도미사일 수발 발사\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210161800504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "北, 동해상으로 발사체…탄도미사일이면 이틀 연속 도발 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210159600504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[속보] 합참 \"北, 동해상으로 미상 발사체 발사\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210144651001": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "[쇼츠] 대만공군, 美 첨단 무인기 MQ-9B 시가디언 2대 인수 | 연합뉴스"
+   "title": "李대통령, 美 G20참석차 13∼19일 순방길…트럼프 주최 만찬참석(종합) | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209093500001": {
+  "https://www.yna.co.kr/view/AKR20261210154100001": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "靑 \"한미 정보공유 제한 문제, 지속적으로 발전…긴밀 협의 중\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210145500001": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "국힘, 사관학교 폐교반대 집회…張 \"軍이 北주체사상 배울 것\" | 연합뉴스"
+   "title": "김민석 \"북핵 역량 등 상황 변해…시대에 맞는 방법론 고민\" | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209086400704": {
+  "https://www.yna.co.kr/view/AKR20261210144600001": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "[영상] 중국군 꼼짝마!…대만공군, 美 첨단 무인기 대만해협에 띄운다 | 연합뉴스"
+   "title": "李대통령, 美 G20참석차 13∼19일 순방길…트럼프 주최 만찬참석 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209066600504": {
+  "https://www.yna.co.kr/view/AKR20261210140800001": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "한미 인신매매협의회 개최…범죄 초국경화 대응 논의 | 연합뉴스"
+   "title": "[속보] 李대통령, G20서 성장·규제완화 메시지…트럼프 주최 만찬 참석 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261209039300504": {
+  "https://www.yna.co.kr/view/AKR20261210139900001": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "한국인 기술자 中 구금 문제 담당하던 국정원 간부 사망 | 연합뉴스"
+   "title": "[속보] 李대통령, 13∼19 美·페루 등 순방…G20 정상회의 참석 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261209154251504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "전작권 전환후 '병렬형 절충안'?…한미 軍당국 본격 논의 수순(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210058100504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "임웅순 \"한미간 긴밀 공조하에 북한과 대화재개 여건 조성\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210033451504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "한미, 핵협의그룹 회의…\"북한 비핵화가 변함없는 공동 목표\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261210047500504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "한미 합참의장 통화…안보정세·연합방위태세 의견교환 | 연합뉴스"
   }
  }
 }
