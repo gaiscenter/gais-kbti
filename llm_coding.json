@@ -1,20 +1,20 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T04:49:55.494319",
+ "generated_at": "2026-12-11T22:26:42.008502",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 32,
- "n_coded": 32,
- "n_relevant": 18,
+ "n_articles": 96,
+ "n_coded": 96,
+ "n_relevant": 43,
  "stats": {
-  "api_calls": 32,
+  "api_calls": 64,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 364622,
-  "input_uncached": 5706,
+  "cache_read": 741006,
+  "input_uncached": 11101,
   "folded": 0
  },
  "articles": {
@@ -29,6 +29,13 @@
    },
    "mentions": 50,
    "title": "North Korea steps up ballistic missile tests"
+  },
+  "https://english.news.cn/20261211/387ff3b1570b4ca5996c1de827e7d632/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 20,
+   "title": "S. Korea-born twin giant pandas wrap up public viewing before returning to China"
   },
   "https://cedarnews.net/cesky/1266932/severni-korea-odsuzuje-schuzku-usa-jizni-koreje/": {
    "tags": {
@@ -49,6 +56,20 @@
    "mentions": 12,
    "title": "Séoul et Washington s’accordent pour une reprise rapide des consultations sécuritaires"
   },
+  "https://247wallst.com/investing/2026/12/11/tim-cook-and-seven-insiders-sold-167-5-million-in-apple-stock-amid-growing-industry-fears-cupertino-finally-lost-its-mojo-in-the-ai-race/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race - 24/7 Wall St."
+  },
+  "https://www.rawstory.com/netflix-trump-new-legal-report/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Netflix star asks US court to unmask YouTubers who compared him to Trump"
+  },
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293193&PAGE_CD=ET001&BLCK_NO=1&CMPT_CD=T0016": {
    "tags": {
     "v1": "no"
@@ -56,41 +77,38 @@
    "mentions": 10,
    "title": "전작권 돌려준다는 미국, 이재명 정부가 꼭 따내야 하는 것"
   },
-  "https://vz.ru/news/2026/12/11/1487407.html": {
+  "https://www.fnnews.com/news/202612111446357054": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "\"집에 가면 육아도 안 한다\" 일본인 아내 자랑한 남성…이경규의 일침 - 파이낸셜뉴스"
+  },
+  "https://www.ibtimes.co.uk/hyundai-nexo-hydrogen-range-record-refuelling-challenge-1838144": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Hyundai's Hydrogen SUV Crushes Toyota's World Record With Staggering 912-Mile Run With No Refill | IBTimes UK"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03729366645677536&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "한일결혼정보회사 데이리에, 12월 서울 신사동 한국 오피스 오픈"
+  },
+  "https://www.asiaone.com/world/north-korea-fires-ballistic-missiles-sea-second-straight-day": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
     "v3": "threat",
     "v4": "military",
-    "v5": "010",
+    "v5": "150",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "КНДР объявила об условиях применения ядерной доктрины ::  Новости дня  / ВЗГЛЯД"
-  },
-  "https://www.segye.com:443/newsView/20261211502038": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "방미 위성락 “한·미 핵잠·농축·재처리 협의 신속 재개키로…한·미 관계 긍정적 궤도” [美슐랭] | 세계일보"
-  },
-  "https://www.koreaherald.com/article/10966428": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy - The Korea Herald"
+   "title": "North Korea fires ballistic missiles into sea for second straight day, World News - AsiaOne"
   },
   "https://www.interfax.ru/world/1134878": {
    "tags": {
@@ -104,6 +122,133 @@
    "mentions": 10,
    "title": "МИД КНДР обвинил США и Южную Корею в стремлении к ядерной конфронтации"
   },
+  "https://mobile.naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "North Korea fires ballistic missiles into sea for second straight day — Naharnet"
+  },
+  "https://www.koreaherald.com/article/10966428": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy - The Korea Herald"
+  },
+  "https://www.tanjug.rs/svet/politika/305416/severna-koreja-osudila-sastanak-juzne-koreje-i-sad-o-nuklearnom-odvracanju/vest": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Severna Koreja osudila sastanak JuÅ¾ne Koreje i SAD o nuklearnom odvraÄanju"
+  },
+  "https://www.segye.com:443/newsView/20261211502038": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "방미 위성락 “한·미 핵잠·농축·재처리 협의 신속 재개키로…한·미 관계 긍정적 궤도” [美슐랭] | 세계일보"
+  },
+  "https://biz.heraldcorp.com/article/10966935": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "유니클로, 한국 매출 年 2조원 첫 돌파 - 헤럴드경제"
+  },
+  "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "El régimen norcoreano amenazó a EEUU y Corea del Sur con “pagar un alto precio” si intentan socavar su programa nuclear - Infobae"
+  },
+  "https://news.mail.ru/politics/73434931/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "МИД КНДР осудил США и Южную Корею: ядерные учения, угроза конфликта, ответ Пхеньяна - Новости Mail"
+  },
+  "https://vz.ru/news/2026/12/11/1487407.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "КНДР объявила об условиях применения ядерной доктрины ::  Новости дня  / ВЗГЛЯД"
+  },
+  "https://fakti.bg/world/1109964-sasht-i-ujna-korea-podnovavat-pregovorite-za-adreni-podvodnici": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "САЩ и Южна Корея подновяват ядрените преговори"
+  },
+  "https://dnes.dir.bg/svyat/sasht-i-yuzhna-koreya-vazobnovyavat-pregovorite-za-yadrenoto-gorivo-i-podvodnitsite": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "САЩ и Южна Корея възобновяват преговорите за ядреното гориво и подводниците | dnes.dir.bg"
+  },
+  "https://www.segye.com:443/newsView/20261211508698": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "한·미 핵잠·농축·재처리 협의 내년 초 재개 전망 | 세계일보"
+  },
   "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88185": {
    "tags": {
     "v1": "yes",
@@ -115,6 +260,32 @@
    },
    "mentions": 10,
    "title": "РК и США возобновят переговоры по АПЛ и ядерному топливу l KBS WORLD Russian"
+  },
+  "https://www.wunc.org/politics/2026-12-11/ncdmv-mobile-ids-rollout": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "North Carolina's DMV will roll out mobile IDs in 2027 | WUNC News"
+  },
+  "https://article.wn.com/view/2026/12/11/North_Korea_warns_US_South_against_challenging_its_nuclear_s/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "North Korea warns US_ South against challenging its nuclear status"
+  },
+  "https://www.boursorama.com/actualite-economique/actualites/russie-chine-coree-du-nord-face-aux-menaces-le-japon-veut-porter-ses-depenses-militaires-a-3-du-pib-d-ici-a-mars-2032-5cb6da729171ef49f1e571f61ff4c265": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Russie, Chine, Corée du Nord... face aux menaces, le Japon veut porter ses dépenses militaires à 3 % du PIB d'ici à mars 2032 - 11/12/2026 à 19:06 - Boursorama"
   },
   "https://www.hindustantimes.com/world-news/us-news/pyongyang-warns-us-south-will-pay-dearly-for-calls-to-drop-nuclear-program-101796942081132.html": {
    "tags": {
@@ -128,6 +299,18 @@
    "mentions": 8,
    "title": "Pyongyang warns US, South 'will pay dearly' for calls to drop nuclear program | Hindustan Times"
   },
+  "https://www.dw.com/es/corea-del-norte-considera-enemiga-la-desnuclearizaci%C3%B3n/a-80196144": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Pyongyang tacha de \"enemiga\" la desnuclearización"
+  },
   "https://rg.ru/2026/12/11/kndr-obiavila-ssha-i-iuzhnuiu-koreiu-celiami-dlia-svoih-iadernyh-sil.html": {
    "tags": {
     "v1": "yes",
@@ -140,17 +323,57 @@
    "mentions": 8,
    "title": "КНДР объявила США и Южную Корею целями для своих ядерных сил - Российская газета"
   },
-  "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks": {
+  "https://www.newspim.com/news/view/20261211000784": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "[AI로 읽는 경제] 유럽산 부품 써야 보조금 준다는 EU…한국 자동차·배터리 운명은"
+  },
+  "https://www.glas-javnosti.rs/vesti/svet/-kim-jo-dzong-severna-koreja-ostaje-nuklearna-drzavac2a0": {
    "tags": {
     "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
+    "v2": "PRK",
+    "v3": "threat",
     "v4": "military",
-    "v5": "040",
+    "v5": "010",
     "conf": "high"
    },
+   "mentions": 8,
+   "title": "Kim Jo Džong: Severna Koreja ostaje nuklearna država"
+  },
+  "https://www.lrt.lt/naujienos/pasaulyje/6/3141050/pchenjanas-grasina-jav-ir-pietu-korejai-del-raginimu-atsisakyti-branduolines-programos": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Pchenjanas grasina JAV ir PietÅ³ KorÄjai dÄl raginimÅ³ atsisakyti branduolinÄs programos - LRT"
+  },
+  "https://www.mvariety.com/news/arts_culture/kpop-group-newjeans-to-make-a-comeback-after-two-years-with-just-two-members/article_64cdc416-f394-48d1-9803-7d6c48d06505.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Kpop group NewJeans to make a comeback after two years with just two members | Arts & Culture | mvariety.com"
+  },
+  "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100487": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Pyongyang protesta contra Seúl y Washington por reafirmar desnuclearización"
+  },
+  "https://sana.sy/en/economic/2367398/": {
+   "tags": {
+    "v1": "no"
+   },
    "mentions": 7,
-   "title": "US, South Korea agree to resume nuclear submarine and fuel talks | News | Al Jazeera"
+   "title": "South Korea exports hit record high on chip boom"
   },
   "https://worldtribune.com/north-korea-state-visit-to-china-a-new-geopolitical-dynamic-in-east-asia/": {
    "tags": {
@@ -164,12 +387,43 @@
    "mentions": 7,
    "title": "North Korea state visit to China: A ‘new geopolitical dynamic’ in East Asia? – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch"
   },
-  "https://www.kmib.co.kr/article/20261211500144": {
+  "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 7,
+   "title": "US, South Korea agree to resume nuclear submarine and fuel talks | News | Al Jazeera"
+  },
+  "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "U.S. and South Korea revive stalled nuclear submarine talks after six-month freeze   â NaturalNews.com"
+  },
+  "https://jp.ibtimes.com/his-partners-korean-air-tap-expanded-incheon-network-105489": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "노경필 법원행정처장 “사법 독립 토대 훼손”⋯“비통한 심정” - 국민일보"
+   "title": "HIS partners with Korean Air to tap expanded Incheon network | IBTimes JP"
+  },
+  "https://biz.heraldcorp.com/article/10967020": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "중앙아시아 신도시 개발에 쏠리는 눈…무협, 韓 기업 참여 지원 - 헤럴드경제"
   },
   "https://www.hani.co.kr/arti/english_edition/e_northkorea/1291557.html": {
    "tags": {
@@ -183,12 +437,29 @@
    "mentions": 6,
    "title": "North Korea’s status as nuclear power is ‘eternal,’ says Kim Yo-jong"
   },
-  "https://www.segye.com:443/newsView/20261211503258": {
+  "https://listindiario.com/las-mundiales/asia/20261210/corea-norte-afirma-conservara-armas-nucleares-circunstancia_933287.html": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
    },
    "mentions": 6,
-   "title": "재드래곤 장남 이지호 중위, ‘아크부대’ 해외파병 자원 | 세계일보"
+   "title": "Corea del Norte afirma que conservará sus armas nucleares \"en cualquier circunstancia\""
+  },
+  "https://www.rp.pl/dyplomacja/art45621971-korea-polnocna-grozi-uzyciem-broni-atomowej": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Korea Północna grozi uruchomieniem doktryny użycia broni atomowej - rp.pl"
   },
   "https://asianews.network/south-korea-us-reaffirm-denuclearisation-of-north-korea-bolster-nuclear-deterrence/": {
    "tags": {
@@ -202,12 +473,125 @@
    "mentions": 6,
    "title": "South Korea, US reaffirm denuclearisation of North Korea, bolster nuclear deterrence – Asia News Network"
   },
+  "https://www.azernews.az/region/269018.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Pyongyang declares US and South Korea targets of its nuclear forces"
+  },
+  "https://www.brasil247.com/mundo/coreia-popular-rejeita-desnuclearizacao-e-reafirma-soberania-diante-de-ameacas-dos-eua-e-da-coreia-do-sul/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 6,
+   "title": "Coreia Popular rejeita desnuclearização e reafirma soberania diante de ameaças dos EUA e da Coreia do Sul – Brasil 247"
+  },
+  "https://www.kmib.co.kr/article/20261211500144": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "노경필 법원행정처장 “사법 독립 토대 훼손”⋯“비통한 심정” - 국민일보"
+  },
+  "https://www.kmib.co.kr/article/20261211500608": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "주한미대사관, 크리스마스 빌리지 운영 - 국민일보"
+  },
   "https://www.koreatimes.co.kr/southkorea/20261211/weekender-how-did-national-museum-of-koreas-muds-turn-seated-bodhisattva-into-sales-hit": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
    "title": "[WEEKENDER] How did National Museum of Korea's MU:DS turn seated Bodhisattva into sales hit? - The Korea Times"
+  },
+  "https://www.newspim.com/news/view/20261211000700": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "李대통령 \"대한민국, 충분히 자력방위 가능…외국군 안 도와줄까 걱정 말라\""
+  },
+  "https://www.segye.com:443/newsView/20261211503258": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "재드래곤 장남 이지호 중위, ‘아크부대’ 해외파병 자원 | 세계일보"
+  },
+  "https://www.rushlane.com/10-reasons-the-hyundai-bayon-stands-out-among-mid-size-suvs-12563308.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "10 Reasons The Hyundai Bayon Stands Out Among Mid-Size SUVs"
+  },
+  "https://www.rfglobalnet.com/doc/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-0001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Nokia And SK Telecom Collaborate On RAN Digital Twin Using NVIDIA Technology To Advance AI-native Networks"
+  },
+  "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45621951-cztery-dozywocia-za-probe-zabojstwa-erdogana-wyciekly-dane-11-mln-portugalczykow": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Przegląd wydarzeń z nocy: Śledztwo ws. wielkiego wycieku danych w Portugalii. Cztery dożywocia za próbę zabójstwa Erdogana - rp.pl"
+  },
+  "https://www.rfa.org:443/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Direct Moscow-Pyongyang flights remain limited as Russian tourists prefer Europe – Radio Free Asia"
+  },
+  "https://www.techtimes.com/articles/332487/20261211/google-gemini-glasses-go-sale-five-features-require-pixel-galaxy-phones.htm": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Google Gemini Glasses Go on Sale: Five Features Require Pixel or Galaxy Phones"
+  },
+  "https://www.autospies.com/news/index.aspx?submissionid=133067": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Trump's Trade Chief Accuses South Korea Of 'Laundering' Chinese Parts Into Cars Sold In America - Targeted Tariffs On The Table - AutoSpies Auto News"
+  },
+  "https://www.telugupeople.com/news/news.asp?newsId=109887": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Aruna Miller to Lead US Trade Mission to India"
+  },
+  "https://londonlovesbusiness.com/britain-branded-a-bad-place-to-grow-old-as-pensioners-face-deepening-poverty/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Britain branded a bad place to grow old as pensioners face deepening poverty - London Business News | Londonlovesbusiness.com"
   },
   "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031": {
    "tags": {
@@ -221,6 +605,37 @@
    "mentions": 4,
    "title": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme - CNA"
   },
+  "https://seoul.co.kr:443/news/plan/congressperson/2026/12/11/20261211500245": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "“마지막 소신 투표일지도”…조희대 탄핵 ‘반대표’ 던진 곽상언 [주간 여의도 Who?] | 서울신문"
+  },
+  "https://www.rtvslo.si/svet/severna-koreja-ne-odstopa-od-svojega-jedrskega-programa/802970": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Severna Koreja ne odstopa od svojega jedrskega programa - RTV SLO"
+  },
+  "https://www.asiaone.com/asia/south-korea-us-reaffirm-north-korea-denuclearisation-goal-talks": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks, Asia News - AsiaOne"
+  },
   "https://www.koreaherald.com/article/10966419": {
    "tags": {
     "v1": "yes",
@@ -232,6 +647,18 @@
    },
    "mentions": 3,
    "title": "N. Korea silent on missile launches for 2nd day - The Korea Herald"
+  },
+  "https://www.stripes.com/theaters/asia_pacific/2026-12-11/trump-north-korea-nuclear-diplomacy-23726906.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "Trump’s North Korea diplomacy could have nuclear implications for US allies, expert says | Stars and Stripes"
   },
   "https://www.koreaherald.com/article/10966433": {
    "tags": {
@@ -245,19 +672,24 @@
    "mentions": 3,
    "title": "S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official - The Korea Herald"
   },
-  "https://www.brisbanetimes.com.au/culture/books/an-intricate-soap-opera-of-familial-duty-and-social-climbing-20261211-p616ti.html": {
+  "https://lurer.com/article/766460/am": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
    },
    "mentions": 2,
-   "title": "American Hagwon by Min Jinn Lee: An intricate soap opera of familial duty and social climbing"
+   "title": "Lurer.com | Հյուսիսային Կորեան ԱՄՆ-ին և Հարավային Կորեային անվանել է իր հիմնական հակառակորդներ"
   },
-  "https://www.anewsa.com/detail.php?number=3227377": {
+  "https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/?tpcc=recirc_trending062921": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "광주 군공항 전투기 서산 추가 배치 반발…17일 대규모 총궐기"
+   "title": "Trump Is Turning the Screws on Japan (Again) – Foreign Policy"
   },
   "https://dailypakistan.pk/%DA%86%DB%8C%D9%81-%D8%AC%D8%B3%D9%B9%D8%B3-%D8%B3%D9%BE%D8%B1%DB%8C%D9%85-%DA%A9%D9%88%D8%B1%D9%B9-%DA%A9%DB%8C-%D8%B9%D8%A7%D9%84%D9%85%DB%8C-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%DB%8C-%D8%B3%D9%81%D8%A7/": {
    "tags": {
@@ -273,6 +705,119 @@
    "mentions": 2,
    "title": "Netflix Officially Adds a Star Wars Favorite to Meryl Streep’s New Series"
   },
+  "https://www.obozrevatel.com/section-novosti-mir/news-u-kndr-nazvaly-dvi-krayiny-yaki-vvazhayut-tsilyamy-dlya-svoyikh-yadernykh-syl-11-12-2026.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "КНДР объявила США и Южную Корею целями для своих ядерных сил | OBOZ.UA"
+  },
+  "https://biz.heraldcorp.com/article/10967209": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "BBQ, K-치킨 세계화 공로 인정…프랜차이즈산업발전 대통령 표창 수상 - 헤럴드경제"
+  },
+  "https://www.insight.co.kr/news/585792": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "강금실 국정원장 후보자 “중국만 다닌 게 아니다”... 친중 논란 정면 반박"
+  },
+  "https://www.koreaherald.com/article/10967154": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Backlash over chief justice impeachment spreads from courts to campuses - The Korea Herald"
+  },
+  "https://www.anewsa.com/detail.php?number=3227377": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "광주 군공항 전투기 서산 추가 배치 반발…17일 대규모 총궐기"
+  },
+  "https://www.brisbanetimes.com.au/culture/books/an-intricate-soap-opera-of-familial-duty-and-social-climbing-20261211-p616ti.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "American Hagwon by Min Jinn Lee: An intricate soap opera of familial duty and social climbing"
+  },
+  "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Japan sets record ¥66.3 tril defense plan as U.S. presses allies for more"
+  },
+  "https://www.prokerala.com/news/articles/a1847804.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "US Trade Representative defends Trump's targeted tariff policy"
+  },
+  "https://www.yna.co.kr/view/AKR20261212006400072": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "골드버그 전 주한美대사 \"한국, 여러면에서 美와 대등한 파트너\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261212005400071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "美전문가들 \"韓·대만 안보위협은 밀접연계…韓 개입 불가피\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211175900009": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211139100704": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[영상] 中 견제 위해 美장거리타격부대 임무 전환…특임단도 한국행? | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211125800009": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "아시아 증시 '검은 금요일'…韓·日·대만 동반 급락 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211149800504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한단신] 자강도에 수력·태양광 발전소 조성 | 연합뉴스"
+  },
   "https://www.yna.co.kr/view/AKR20261211011551504": {
    "tags": {
     "v1": "yes",
@@ -284,6 +829,34 @@
    },
    "mentions": 1,
    "title": "北외무성도 한미NCG회의에 반발…\"비핵화는 위헌, 우리의 적\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211163200030": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "강유정 \"한중FTA 후속 협상 타결로 中 현지 해외관광 사업 열려\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211146900704": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[영상] 美 에피루스, 고출력 마이크로파 무기로 드론 격추 시연 성공 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211112400504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "한국·호주·일본, 인도·태평양 대화…\"유사입장국 협력\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261211104900001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "'曺탄핵 여파' 한미의원연맹 방미 무산…與 \"국힘 불참에 취소\" | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261211085700504": {
    "tags": {

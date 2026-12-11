@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "prompt_version": 3,
-  "saved_at": "2026-12-11T04:48:39.057701",
+  "saved_at": "2026-12-11T22:23:50.598289",
   "entries": {
     "https://world.kbs.co.kr/service/news_view.htm?lang=f&Seq_Code=97434|030|pos": {
       "ok": true,
@@ -1583,6 +1583,734 @@
         "c2": true,
         "c3": false,
         "reason": "조건1: 아니오 — 기사의 중심은 영국과 러시아 간의 외교적 충돌이며, 한국-러시아 관계는 그 충돌의 배경/주제로만 언급될 뿐 한국이 러시아를 상대로 한 직접적인 행위나 대응이 없습니다. 조건2: 예 — 기사의 논조는 외교적 갈등, 비난, 반박으로 일관하며 GoldsteinScale의 부정적 평가(-4.4)와 일치합니다. 조건3: 아니오 — 부정적 논조의 주체는 영국 대사의 경고와 러시아 대"
+      }
+    },
+    "https://asianews.network/south-korea-us-reaffirm-denuclearisation-of-north-korea-bolster-nuclear-deterrence/|194|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea, US reaffirm denuclearisation of North Korea, bolster nuclear deterrence – Asia News Network",
+      "text_len": 2500,
+      "paragraph_1": "SEOUL – South Korea and the United States have reaffirmed their commitment to denuclearizing North Korea and strengthening their joint nuclear deterrence posture, amid growing concerns that Pyongyang’s denuclearization is losing prominence on the international diplomatic agenda.",
+      "paragraph_2": "According to South Korea’s Ministry of National Defense on Thursday, the allies held the seventh meeting of the Nuclear Consultative Group at the Pentagon in Arlington, Virginia, from Monday through Tuesday.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 한국과 북한 간의 직접적인 안보 사건을 다루고 있으며, 북한의 미사일 발사(800km 이상 비행)는 한국을 겨냥한 군사 위협 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 한국-미국 간의 우호적 협력(핵 억지력 강화, 비핵화 공약 재확인)과 북한의 위협에 대한 대응이며, 이는 긍정적 협력 내용인데 갈등적 코드(-10.0)가 붙어 있어 불일치합니다. 조건3: 해당 "
+      }
+    },
+    "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100487|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Pyongyang protesta contra Seúl y Washington por reafirmar desnuclearización",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 북한과 한국 간의 직접적인 국가급 행위(위협, 무력시위, 영공·영해 침범 등)가 실제로 있었는지 확인할 수 없습니다. 조건2: 아니오 — 기사 본문이 제공되지 않아 실제 논조를 검증할 수 없습니다. 조건3: 아니오 — 기사 본문이 제공되지 않아 부정적 논조의 출처(두 나라 간 행위 vs 제3자 반응)를 판단할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.asiaone.com/asia/south-korea-us-reaffirm-north-korea-denuclearisation-goal-talks|194|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks, Asia News - AsiaOne",
+      "text_len": 1358,
+      "paragraph_1": "SEOUL — South Korean and US officials have reaffirmed their commitment to the denuclearisation of North Korea during a two-day meeting held at the Pentagon, South Korea's Defence Ministry said on Thursday (Dec 10).",
+      "paragraph_2": "Representatives of the allies held the seventh round of talks of the Nuclear Consultative Group on Monday and Tuesday, attended by officials in charge of national security, diplomacy, intelligence and military, the ministry said in a statement.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 남한과 북한 간 직접적인 안보 충돌을 다루고 있으며, 북한의 미사일 발사는 남한을 겨냥한 일방적 군사 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 남한-미국의 협력적 대화와 북한의 도발 행위를 보도하는 것이지만, GDELT 코드 194(-10.0)는 \"남한→북한\"의 갈등적 행위를 의미하므로 방향이 불일치합니다. 조건3: 예 — 부정적 논조(미사일 발사, UN 결"
+      }
+    },
+    "https://article.wn.com/view/2026/12/11/North_Korea_warns_US_South_against_challenging_its_nuclear_s/|130|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "North Korea warns US_ South against challenging its nuclear status",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 미국과 남한을 겨냥해 핵 지위에 도전하지 말라는 공개 경고를 한 것으로, 남한의 안보에 직접 영향을 주는 위협 성격의 일방적 행위입니다. 조건2: 예 — 북한의 경고와 위협이라는 내용이 GoldsteinScale -4.4(갈등적/부정적)의 코딩과 일치합니다. 조건3: 예 — 부정적 논조는 북한의 직접적인 위협 행위에서 비롯되었으며, 북한은 이 사건의 당사자로서 제3자가"
+      }
+    },
+    "https://www.lrt.lt/naujienos/pasaulyje/6/3141050/pchenjanas-grasina-jav-ir-pietu-korejai-del-raginimu-atsisakyti-branduolines-programos|130|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Pchenjanas grasina JAV ir PietÅ³ KorÄjai dÄl raginimÅ³ atsisakyti branduolinÄs programos - LRT",
+      "text_len": 2500,
+      "paragraph_1": "Å iaurÄs KorÄjos branduolinÄ programa yra ânegrÄ¯Å¾tamaâ, penktadienÄ¯ praneÅ¡Ä Å¡alies valstybinÄ naujienÅ³ agentÅ«ra, UÅ¾sienio reikalÅ³ ministerijai perspÄjus, kad JAV ir PietÅ³ KorÄja âbrangiai sumokÄsâ uÅ¾ pastangas jÄ suÅ¾lugdyti.",
+      "paragraph_2": "Å is pareiÅ¡kimas, kuriame Ä¯spÄjama apie scenarijÅ³, kai âbranduolinio ginklo panaudojimas tampa realybeâ, nuskambÄjo po to, kai Å iaurÄs KorÄja dvi dienas iÅ¡ eilÄs leido balistines raketas, o VaÅ¡ingtonas ir Seulas dar kartÄ patvirtino savo Ä¯sipareigojimÄ siekti Pchenjano denuklearizacijos.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 탄도미사일을 발사하고 한국(및 미국)에 직접 위협을 가하는 행위로서, 한국-북한 두 국가 간의 사건을 명확히 다루고 있습니다. 조건2: 예 — 북한의 미사일 발사, 핵 위협, 한국과 미국에 대한 경고 등 실제 갈등적·부정적 내용이 기사 전체에 담겨 있으며, GoldsteinScale -4.4(갈등/위협)과 일치합니다. 조건3: 예 — 부정적 논조의 주체는 북한 외무성("
+      }
+    },
+    "https://mobile.naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea fires ballistic missiles into sea for second straight day — Naharnet",
+      "text_len": 2500,
+      "paragraph_1": "North Korea fired ballistic missiles toward the sea for a second straight day on Thursday, South Korea's military said, hours after U.S. and South Korean defense officials said they were still working to get the North to abandon its nuclear weapons.",
+      "paragraph_2": "South Korea's Joint Chiefs of Staff said several missiles flew from North Korea's capital region more than 900 kilometers (560 miles) toward the country's eastern waters. South Korea said it was ready to respond to any provocations from the North.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥하여 탄도미사일을 발사한 사건으로, 남한의 안보에 직접 영향을 주는 군사적 행위이며 두 국가 간의 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 미사일 발사, 핵무기 개발 계속, 전쟁 위협 등 명백한 갈등과 위협을 다루고 있으나, GoldsteinScale +2.8은 협력적/긍정적 상호작용을 의미하므로 논조와 완전히 불일치합니다. 최종:"
+      }
+    },
+    "https://www.asiaone.com/world/north-korea-fires-ballistic-missiles-sea-second-straight-day|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea fires ballistic missiles into sea for second straight day, World News - AsiaOne",
+      "text_len": 2500,
+      "paragraph_1": "SEOUL — North Korea fired several ballistic missiles toward the sea for a second straight day on Thursday (Dec 10), South Korea's military said, hours after the US and South Korea said they were still working to get the North to abandon its nuclear weapons.",
+      "paragraph_2": "South Korea's military said the missiles flew more than 900 kilometres toward North Korea's eastern waters.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥한 탄도미사일을 동해상으로 발사한 사건으로, 남한의 안보에 직접 영향을 주는 일방적 군사 행위이며 한반도 양국 간의 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 미사일 발사, 핵 무장 의지 표현, 미국-한국의 핵 억지력 강화 등 갈등과 군사적 긴장을 다루고 있으나, GDELT가 협력적/긍정적(+2.8)으로 분류했으므로 논조와 코드가 불"
+      }
+    },
+    "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45621951-cztery-dozywocia-za-probe-zabojstwa-erdogana-wyciekly-dane-11-mln-portugalczykow|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Przegląd wydarzeń z nocy: Śledztwo ws. wielkiego wycieku danych w Portugalii. Cztery dożywocia za próbę zabójstwa Erdogana - rp.pl",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 폴란드 언론의 야간 뉴스 종합으로, 미국-이스라엘 관계, 엔비디아 CEO 의혹, 포르투갈 데이터 유출, 에르도안 암살 시도 등을 다루고 있으며 한국과 북한 간의 사건은 전혀 포함되어 있지 않습니다. 조건2: 해당 없음 — 기사가 한-북 관계 사건을 다루지 않으므로 평가 불가능합니다. 조건3: 해당 없음 — 기사가 한-북 관계 사건을 다루지 않으므로 평가 불가능합니다"
+      }
+    },
+    "https://english.news.cn/20261211/387ff3b1570b4ca5996c1de827e7d632/c.html|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "S. Korea-born twin giant pandas wrap up public viewing before returning to China",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 중국이 한국에 보낸 판다의 공개 관람 종료 및 반환에 관한 것으로, 양국 정부 간의 직접적인 정치·군사·안보 행위가 아닌 문화교류 사안입니다. 조건2: 예 — 판다의 공개 관람 및 중국으로의 반환은 양국 간 우호적이고 협력적인 문화교류를 반영하며, GoldsteinScale +2.8의 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.autospies.com/news/index.aspx?submissionid=133067|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's Trade Chief Accuses South Korea Of 'Laundering' Chinese Parts Into Cars Sold In America - Targeted Tariffs On The Table - AutoSpies Auto News",
+      "text_len": 2432,
+      "paragraph_1": "Agent009 submitted on 12/11/2026 Auto Spies Photos Timestamp : 1:22:36 PM",
+      "paragraph_2": "Views : 1,986 | Category: Spy Shots | Source: www.autospies.com",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 행위자는 미국(트럼프 행정부의 무역대표 Jamieson Greer)이며, 한국과 중국 간의 직접적인 국가 행위(위협, 제재, 군사 행동 등)가 아니라 미국이 한국을 겨냥한 무역 비난입니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적으로, 한국을 \"중국 부품 세탁\"으로 비난하고 관세 인상 위협을 담고 있어 음수 코드와 일치합니다. 조건3: 아니오 — 부정"
+      }
+    },
+    "https://dailypakistan.pk/%DA%86%DB%8C%D9%81-%D8%AC%D8%B3%D9%B9%D8%B3-%D8%B3%D9%BE%D8%B1%DB%8C%D9%85-%DA%A9%D9%88%D8%B1%D9%B9-%DA%A9%DB%8C-%D8%B9%D8%A7%D9%84%D9%85%DB%8C-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA%DB%8C-%D8%B3%D9%81%D8%A7/|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "چیف جسٹس سپریم کورٹ کی عالمی عدالتی سفارتکاری – Daily Pakistan",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 파키스탄 대법원장의 국제 사법 외교 활동을 다루고 있으며, 중국-남한 간의 직접적 행위나 상호작용이 아니라 파키스탄이 남한을 포함한 여러 국가와 맺는 사법 협력 관계를 제3국 사례로만 언급하고 있습니다. 조건2: 예 — 기사의 실제 논조는 사법 협력 협약 체결, 고위급 방문, 상호 학습 등 명확한 협력적·긍정적 내용이며, 이는 긍정적 GoldsteinScale(+1"
+      }
+    },
+    "https://www.segye.com:443/newsView/20261211508698|046|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "한·미 핵잠·농축·재처리 협의 내년 초 재개 전망 | 세계일보",
+      "text_len": 751,
+      "paragraph_1": "한·미 정상회담 공동설명자료(조인트 팩트시트) 발표 이후 1년 넘게 뚜렷한 진전을 보지 못한 양국 안보 협의가 내년 초 재개될 전망이다. 한국의 핵추진잠수함(핵잠) 건조와 우라늄 농축·사용후핵연료 재처리 권한 확보를 위한 2차 회의 일정을 놓고 양국이 물밑 조율에 나선 것으로 전해졌다.",
+      "paragraph_2": "11일 외교가에 따르면 최근 미국의 대북 정보공유 제한 조치가 완화되는 분위기 속에 한·미는 내년 초 미국에서 2차 회의를 개최하는 방안을 논의 중인 것으로 알려졌다. 지난 6월 서울에서 열린 1차 회의에는 앨리슨 후커 미 국무부 정무차관이 미국 대표단을 이끌고 참석했다.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 한국과 미국 두 국가 간의 핵잠, 우라늄 농축, 사용후핵연료 재처리에 관한 직접적인 양자 협의를 다루고 있으며, 한국의 핵추진잠수함 건조와 핵연료 처리 권한 확보는 미국과의 안보 협상에서 직접 영향을 미치는 사항입니다. 조건2: 예 — 기사의 논조는 양국 간 협의 재개, 물밑 조율, 신속한 재개 합의 등 협력과 대화 복구를 긍정적으로 다루고 있으며, GoldsteinS"
+      }
+    },
+    "https://www.wunc.org/politics/2026-12-11/ncdmv-mobile-ids-rollout|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Carolina's DMV will roll out mobile IDs in 2027 | WUNC News",
+      "text_len": 2380,
+      "paragraph_1": "North Carolina will finally issue mobile drivers licenses and identification cards in spring of 2027, according to the Division of Motor Vehicles.",
+      "paragraph_2": "NCDMV originally said the mobile IDs would roll out by the end of 2026, but the agency says it wants to give law enforcement agencies more time to learn about the technology.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 미국 노스캐롤라이나주의 모바일 신분증 도입에 관한 국내 정책 사건이며, 한국과 한국-미국 간의 국가급 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://www.mvariety.com/news/arts_culture/kpop-group-newjeans-to-make-a-comeback-after-two-years-with-just-two-members/article_64cdc416-f394-48d1-9803-7d6c48d06505.html|084|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kpop group NewJeans to make a comeback after two years with just two members | Arts & Culture | mvariety.com",
+      "text_len": 1933,
+      "paragraph_1": "Haerin of girl group NewJeans poses during a photocall before Dior Menswear ready-to-wear Fall-Winter 2024/2025 collection show during Men's Fashion Week in Paris, France, Jan. 19, 2024.",
+      "paragraph_2": "SEOUL (Reuters) — Kpop group NewJeans will release its first new album in more than two years, ​but with just two of its original members, ‌after two others decided to pursue solo careers, the group's label ADOR said on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 K-pop 그룹 NewJeans의 멤버 변동과 음악 활동에 관한 연예 뉴스이며, 한국과 미국(또는 한국과 다른 국가) 정부·국가급 행위자 간의 사건을 다루지 않습니다. 조건2: 예 — 기사의 논조는 그룹의 복귀와 분쟁 해결에 대한 긍정적 내용으로, 협력적/긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "El régimen norcoreano amenazó a EEUU y Corea del Sur con “pagar un alto precio” si intentan socavar su programa nuclear - Infobae",
+      "text_len": 2500,
+      "paragraph_1": "La dictadura de Corea del Norte declaró que su programa nuclear es “ absolutamente inviolable e irreversible ” y advirtió que Estados Unidos y Corea del Sur “pagarían un alto precio” si intentan socavarlo , según un comunicado del Ministerio de Asuntos Exteriores luego de que Washington y Seúl acordaran reanudar sus conversaciones sobre combustible nuclear y submarinos.",
+      "paragraph_2": "La declaración norcoreana difundida este viernes por la Agencia Central de Noticias de Corea ( KCNA ) llegó después de dos días consecutivos de lanzamientos de misiles balísticos norcoreanos y de pronunciamientos de Washington y Seúl que ratificaron su compromiso con la desnuclearización de Pyongyang.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한의 미사일 발사, 미국-한국의 핵연료·잠수함 협력 재개 논의에 대한 북한의 공개 위협은 한국과 미국을 직접 겨냥한 국가급 행위로, 양국 안보에 직접 영향을 주는 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 위협, 미사일 발사, 핵무기 사용 가능성 언급 등 명백한 갈등·충돌·위협 내용이지만, GDELT가 부여한 GoldsteinScale +4.0(협력적/긍정적"
+      }
+    },
+    "https://www.rawstory.com/netflix-trump-new-legal-report/|023|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Netflix star asks US court to unmask YouTubers who compared him to Trump",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Netflix 배우(개인)가 미국 법원에 YouTuber들을 상대로 소송을 제기하는 사적 법적 분쟁으로, 한국 정부와 미국 캘리포니아 간의 국가급 행위자 간 사건이 아닙니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.rp.pl/dyplomacja/art45621971-korea-polnocna-grozi-uzyciem-broni-atomowej|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Korea Północna grozi uruchomieniem doktryny użycia broni atomowej - rp.pl",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한이 미국-한국 간의 핵 억제력 협의(NCG)에 대응하여 핵무기 사용 교리 발동을 위협하는 것으로, 미국-한국 간의 협력 행위에 대한 북한의 일방적 반발이며, 한국과 한국-미국 간의 직접적 상호작용 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 핵무기 위협, 호전적 성명, 거부 입장 등으로 명백히 갈등적이고 부정적이지만, GDELT가"
+      }
+    },
+    "https://247wallst.com/investing/2026/12/11/tim-cook-and-seven-insiders-sold-167-5-million-in-apple-stock-amid-growing-industry-fears-cupertino-finally-lost-its-mojo-in-the-ai-race/|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race - 24/7 Wall St.",
+      "text_len": 2500,
+      "paragraph_1": "This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.",
+      "paragraph_2": "On Oct. 2, a month after stepping into the executive chair role under new CEO John Ternus, Tim Cook sold $63.8 million in Apple stock while Ternus sold $8.5 million the same morning. Between October and Dec. 8, Cook and seven other Apple insiders unloaded $167.5 million on the open market with zero buys all year, amid growing industry fears that Cupertino finally lost its mojo in the AI race.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Apple의 AI 경쟁력 부족과 임원진의 주식 매도에 관한 미국 기업뉴스일 뿐, 한국과 한국-미국 두 국가 간의 정부급 행위나 안보 관련 사건을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://dnes.dir.bg/svyat/sasht-i-yuzhna-koreya-vazobnovyavat-pregovorite-za-yadrenoto-gorivo-i-podvodnitsite|030|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "САЩ и Южна Корея възобновяват преговорите за ядреното гориво и подводниците | dnes.dir.bg",
+      "text_len": 2500,
+      "paragraph_1": "Двете страни са се споразумели и да координират действията си в отговор на евентуални събития на Корейския полуостров",
+      "paragraph_2": "Двете страни са се споразумели и да координират действията си в отговор на евентуални събития на Корейския полуостров",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 미국과 한국 간 핵잠수함, 우라늄 농축, 사용후핵연료 처리 등 양국 정부 간 직접적인 안보·군사 협력 사안을 다루고 있으며, 한반도 유사시 조율된 대응도 명시되어 있습니다. 조건2: 예 — 기사 내용은 양국이 협상을 재개하고 핵잠수함 건조를 승인하며 연료 공급을 협력하기로 합의한 것으로, 실제로 협력적·긍정적 성격의 사건이며 GoldsteinScale +4.0과 일치합니다. "
+      }
+    },
+    "https://www.fnnews.com/news/202612111446357054|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "\"집에 가면 육아도 안 한다\" 일본인 아내 자랑한 남성…이경규의 일침 - 파이낸셜뉴스",
+      "text_len": 1198,
+      "paragraph_1": "[파이낸셜뉴스] 방송인 이경규의 유튜브 채널에 출연한 한일 국제결혼 부부의 발언을 둘러싼 논란이 한 달 넘게 이어지고 있다. 한국과 일본 여성의 성향을 비교하고 자신은 육아에 참여하지 않는다는 한국인 남편의 발언에 비판이 쏟아지자 일본인 아내까지 해명에 나섰다.",
+      "paragraph_2": "최근 이경규가 운영하는 유튜브 채널 '갓경규'에는 '한국에서 인기 없던 남자들이 일본 여자들이랑 결혼 잘하는 충격적인 이유'라는 제목의 영상이 올라왔다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 개인 한일 국제결혼 부부의 육아 및 부부관계에 관한 유튜브 방송 논란을 다루고 있으며, 한국 정부와 일본 정부 간의 국가급 상호작용이나 한쪽이 다른 쪽을 겨냥한 안보 관련 행위가 전혀 없습니다. 조건2: 아니오 — 기사의 실제 논조는 한국인 남성의 육아 회피, 성별/국가별 편견적 발언, 성별 갈등 등 부정적 내용이지만, GDELT가 부여한 코드는 협력적/긍정적(+5"
+      }
+    },
+    "https://www.ibtimes.co.uk/hyundai-nexo-hydrogen-range-record-refuelling-challenge-1838144|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Hyundai's Hydrogen SUV Crushes Toyota's World Record With Staggering 912-Mile Run With No Refill | IBTimes UK",
+      "text_len": 2500,
+      "paragraph_1": "Hyundai has put Toyota 's previous hydrogen driving-range record in the rear-view mirror after its latest NEXO SUV travelled an astonishing 912 miles (1,468.95 kilometres) on a single fill. The achievement is a major milestone for hydrogen-powered motoring, but the technology still faces a formidable challenge: finding somewhere to refuel.",
+      "paragraph_2": "The record-breaking journey took place in Japan between 4 and 6 November 2026, with three production-spec Hyundai NEXO SUVs travelling on public roads from Shizuoka to Kagoshima across 14 prefectures.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 두 기업(현대와 도요타)의 수소차 기술 경쟁을 다루고 있으며, 한국과 일본 정부/국가급 행위자 간의 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 현대의 기술 성과를 긍정적으로 보도하는 협력적/우호적 성격입니다. 최종: 아니오"
+      }
+    },
+    "https://londonlovesbusiness.com/britain-branded-a-bad-place-to-grow-old-as-pensioners-face-deepening-poverty/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Britain branded a bad place to grow old as pensioners face deepening poverty - London Business News | Londonlovesbusiness.com",
+      "text_len": 2500,
+      "paragraph_1": "More than half of Britons fear their quality of life in retirement, while fewer than one in three believe the UK is a good place to grow old, exposing mounting anxiety over the country’s ability to cope with its rapidly ageing population.",
+      "paragraph_2": "New polling from the Centre for Ageing Better reveals that 56 per cent of people are worried about their retirement, while just 28 per cent consider Britain a good country in which to grow old. The findings raise serious questions about the future facing millions as the Government prepares to publish its 10 Year Plan.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 영국의 노후 빈곤 문제에 관한 것으로, 일본과 한국 간의 양자 관계나 국가급 행위를 전혀 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 영국 사회의 부정적 현실(노후 불안, 빈곤)을 다루고 있으므로 조건1 불만족으로 평가 불가합니다. 최종: 아니오"
+      }
+    },
+    "https://biz.heraldcorp.com/article/10966935|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "유니클로, 한국 매출 年 2조원 첫 돌파 - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 일본 기업 유니클로의 한국 내 상업 실적에 관한 것으로, 한국과 일본 정부/국가급 행위자 간의 사건이 아니라 민간 기업의 경제활동을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이며(매출 증가, 수익성 개선, 사회 기여 확대), \"갈등적/부정적\"이라는 GoldsteinScale(-2.0)과 일치하지 않습니다. 조건3: 아니오 — 기사에는 제3자의 "
+      }
+    },
+    "https://biz.heraldcorp.com/article/10967209|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "BBQ, K-치킨 세계화 공로 인정…프랜차이즈산업발전 대통령 표창 수상 - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국 BBQ 프랜차이즈 기업이 한국 정부로부터 표창을 받은 국내 사건이며, 일본은 BBQ의 해외 진출 국가 중 하나로만 단순 언급될 뿐 한국-일본 두 국가 간의 정부 차원 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 한국 기업의 국제 경쟁력 강화와 성장을 긍정적으로 평가하는 협력적·우호적 내용이며, 긍정적 코드(+7.0)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://biz.heraldcorp.com/article/10967020|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "중앙아시아 신도시 개발에 쏠리는 눈…무협, 韓 기업 참여 지원 - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국과 카자흐스탄 간의 경제협력을 다루고 있으며, 한국-일본 양국 간의 직접적인 사건이나 상호작용을 전혀 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1을 만족하지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/?tpcc=recirc_trending062921|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Is Turning the Screws on Japan (Again) – Foreign Policy",
+      "text_len": 2500,
+      "paragraph_1": "Get audio access with any FP subscription.",
+      "paragraph_2": "ALREADY AN FP SUBSCRIBER? LOGIN",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-일본 간의 갈등(방위비 증액 압력, 관세 위협)을 다루고 있으며, 한국과 한국-일본 관계는 전혀 언급되지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았습니다. 조건3: 해당 없음 — 조건1이 충족되지 않았습니다. 최종: 아니오"
+      }
+    },
+    "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japan sets record ¥66.3 tril defense plan as U.S. presses allies for more",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본의 방위력 강화 계획을 다루고 있으며, 제목과 본문에서 한국과의 직접적인 양자 관계나 한국을 겨냥한 행위가 명시되지 않았고, 미국의 동맹국 방위력 증강 압력이라는 제3국(미국) 중심의 맥락으로 보입니다. 조건2: 예 — GoldsteinScale +3.4는 협력적/긍정적 상호작용을 의미하며, 이는 방위력 증강을 통한 지역 안정화와 미국-일본 동맹 강화라는 우호적"
+      }
+    },
+    "https://jp.ibtimes.com/his-partners-korean-air-tap-expanded-incheon-network-105489|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "HIS partners with Korean Air to tap expanded Incheon network | IBTimes JP",
+      "text_len": 1993,
+      "paragraph_1": "Japanese travel agency HIS and Korean Air signed a memorandum of understanding to promote flights from Japan to South Korea and onward connections through Seoul's Incheon International Airport, the companies said on December 11, 2026.",
+      "paragraph_2": "The agreement comes ahead of Korean Air's integration with Asiana Airlines on December 17, which will bring the two South Korean full-service carriers under the Korean Air name. Korean Air's Japanese network is set to expand from 15 to 19 airports, with new service at Sendai and Miyazaki, a Hiroshima launch on December 23 and the resumption of service at Oita. From its Incheon hub, the airline is set to serve 103 international cities with 1,420 flights a week.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본 여행사(HIS)와 한국 항공사(Korean Air) 간의 민간 기업 협력을 다루고 있으며, 한국과 일본 정부/국가급 행위자 간의 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 항공사와 여행사의 협력, 항공 노선 확대, 관광 패키지 개발 등 명백하게 협력적이고 긍정적이며, GoldsteinScale +0.4와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.newspim.com/news/view/20261211000784|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "[AI로 읽는 경제] 유럽산 부품 써야 보조금 준다는 EU…한국 자동차·배터리 운명은",
+      "text_len": 2500,
+      "paragraph_1": "기사입력 : 2026년12월11일 16:00",
+      "paragraph_2": "최종수정 : 2026년12월11일 16:00",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 EU의 산업정책(보조금 조건)이 한국과 일본 기업에 미치는 영향을 다루고 있으며, 한국-일본 양국 정부 간의 직접적인 국가급 행위나 상호작용(협력, 갈등, 위협 등)을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 불필요 최종: 아니오"
+      }
+    },
+    "https://sana.sy/en/economic/2367398/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea exports hit record high on chip boom",
+      "text_len": 1334,
+      "paragraph_1": "Seoul, Dec. 11 (SANA) Data from the Korea Customs Service showed Friday that the country’s exports rose 83.4 percent year-on-year during the first ten days of December, driven by a significant increase in semiconductor shipments.",
+      "paragraph_2": "Yonhap reported that exports totaled $37.7 billion from Dec. 1 to 10, compared with $20.5 billion in the same period last year, marking the highest value for any comparable ten-day period and surpassing the previous record of $35.1 billion set last September.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국의 수출 증가 현황을 다루는 경제 뉴스일 뿐, 한국과 중국 정부/국가 간의 직접적인 행위(군사행동, 위협, 정책 대응 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 한국의 대중국 수출 증가(135.7%)를 긍정적으로 보도하고 있으며, 이는 경제협력 관점에서 우호적/협력적입니다. 최종: 아니오"
+      }
+    },
+    "https://www.anewsa.com/detail.php?number=3227377|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "광주 군공항 전투기 서산 추가 배치 반발…17일 대규모 총궐기",
+      "text_len": 1811,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 국내 사건(충남 서산 지역 주민들의 전투기 배치 반대 집회)으로, 중국(CHINA)과의 국가 간 행위나 안보 갈등을 다루고 있지 않습니다. 조건2: 예|아니오 — (평가 대상 아님) 조건3: 예|아니오 — (평가 대상 아님) 최종: 아니오"
+      }
+    },
+    "https://www.20minutos.es/internacional/japon-se-rearma-con-misiles-largo-alcance-frente-china-rusia-corea-norte-desafiando-ocho-decadas-pacifismo_7069904_0.html|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japón se rearma con misiles de largo alcance frente a China, Rusia y Corea del Norte desafiando ocho décadas de pacifismo",
+      "text_len": 2500,
+      "paragraph_1": "Basado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.",
+      "paragraph_2": "Elígenos como tu fuente preferida en Google.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 일본의 미사일 배치에 관한 것이며, 북한은 배경적 위협 요소로만 언급되고 남북한 간 직접적인 상호작용이나 사건이 없습니다. 조건2: 아니오 — 기사의 논조는 군사력 강화, 무장 경쟁, 긴장 고조 등 명백히 갈등적·긍정적이지 않은 내용인데, GDELT가 협력적 점수(+1.9)를 부여했으므로 불일치합니다. 최종: 아니오"
+      }
+    },
+    "http://www.knnews.co.kr/news/articleView.php?idxno=1557067|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "박완수 “경부울 행정통합 언제든 가능”…경남 GRDP 300조 구상 :: 경남신문",
+      "text_len": 1325,
+      "paragraph_1": "박완수 경남도지사가 경남·부산·울산(경부울) 행정통합의 필요성에 공감하며 언제든지 통합 절차를 진행할 수 있다는 입장을 밝혔다. 제조업 혁신과 광역교통망 확충, 동서부 공간구조 재편을 통해 경남의 지역내총생산(GRDP)을 300조 원 규모로 끌어올리겠다는 구상도 제시했다.",
+      "paragraph_2": "박완수 지사는 9일 부산 벡스코에서 열린 ‘2026 대한민국 지역대포럼’에 참석해 ‘경남 대도약, 새로운 글로벌 비전’을 주제로 경남의 미래 발전 전략을 발표했다.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 경남·부산·울산 간 국내 지역 행정통합과 경제협력에 관한 것으로, 한국과 북한 두 국가 간의 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 지역 간 협력, 행정통합, 공동 사업 추진 등 협력적·긍정적 내용으로, Goldstein Scale +2.8과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.azernews.az/region/269018.html|111|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Pyongyang declares US and South Korea targets of its nuclear forces",
+      "text_len": 1515,
+      "paragraph_1": "North Korea's Foreign Ministry has stated that the United States\nand South Korea, which are seeking the country's denuclearisation,\nhave become targets of its nuclear forces.",
+      "paragraph_2": "According to the Korean Central News Agency (KCNA), Pyongyang\naccused Washington and Seoul of violating its sovereignty and\npursuing nuclear confrontation.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 미국과 한국을 자국 핵전력의 목표로 명시적으로 선언하는 일방적 위협 행위로, 한국-북한 두 나라 간의 직접적인 안보 사건입니다. 조건2: 예 — 기사의 실제 논조는 북한의 핵 위협 선언과 한국을 적대국으로 규정하는 내용으로, 명시적으로 갈등적이고 부정적이며 GoldsteinScale -2.0과 일치합니다. 조건3: 예 — 부정적 논조는 북한(코딩된 행위자)이 직접 생성"
+      }
+    },
+    "https://english.hani.co.kr/arti/english_edition/e_northkorea/862220.html|040|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Moon to take direct air route over Yellow Sea to Pyongyang",
+      "text_len": 2500,
+      "paragraph_1": "South Korean President Moon Jae-in will be flying his presidential jet on the direct route over the Yellow Sea to Pyongyang for the inter-Korean summit that will be held there from Sept. 18 to 20. Moon’s first meeting with North Korean leader Kim Jong-un in Pyongyang and the main events of the summit will be broadcast live to the world.",
+      "paragraph_2": "These were some of the points related to the principles of protocol, security, press coverage and communication to which South and North Korea agreed during high-level technical talks held at Panmunjom on Sept. 14 in preparation for the summit, explained Kwon Hyuk-ki, director of the Blue House press center (Spring and Autumn Pavilion). No explanation was given for why Moon will be flying directly above the Yellow Sea as former president Kim Dae-jung did in 2000 rather than taking the overland route as former president Roh Moo-hyun did in 2007, but this presumably has something to do with the poor condition of the roads to Pyongyang.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 문 대통령의 평양 방문과 남북 정상회담 준비를 위한 남북한 정부 간 고위급 기술협상이 양국 간 직접적인 국가급 사건이다. 조건2: 예 — 기사 내용은 정상회담 개최 합의, 프로토콜 협의, 언론 중계 허용 등 실질적인 협력과 우호적 상호작용을 다루고 있으며, GoldsteinScale +1.0의 협력적/긍정적 분류와 일치한다. 최종: 예"
+      }
+    },
+    "https://www.hani.co.kr/arti/english_edition/e_national/1291347.html|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Outgoing unification minister to North Korea: ‘There won’t be another Trump’",
+      "text_len": 2500,
+      "paragraph_1": "Outgoing South Korean Unification Minister Chung Dong-young urged North Korea on Wednesday to seize the opportunity for dialogue with US President Donald Trump before it disappears, warning that “there won’t be another Trump.”",
+      "paragraph_2": "“From the North’s perspective, President Trump represents an open window of opportunity,” Chung said. “I hope it will take advantage of that opportunity before the window closes.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국-북한 간의 직접적인 국가 행위(미사일, 무력시위, 영공침범, 위협 등)를 다루지 않으며, 한국 통일부 장관의 개인적 발언과 정책 입장을 보도한 것으로 제3자적 평론에 해당합니다. 조건2: 아니오 — 기사 내용은 대화 기회 촉구와 평화 메시지이지만, GDELT 분류는 \"북한→서울\"의 행위로 등록되어 있어 기사 본문과 분류 대상이 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/south-koreas-defectors-turned-lawmakers|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea's defectors-turned-lawmakers - The Korea Times",
+      "text_len": 2500,
+      "paragraph_1": "Most North Korean defectors spend years rebuilding their lives from scratch after reaching the South. A handful have gone further — winning seats in the National Assembly and turning their experiences of life under the Kim regime into a platform for change. Each came from a different background and had a different reason for leaving, but they share a conviction that South Korea has a role to play in what happens next on the peninsula.",
+      "paragraph_2": "Park Choong-kwon, a People Power Party (PPP) representative at the 22nd National Assembly, is the most recent defector to become a lawmaker, following in the footsteps of three others.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한 출신 망명자들이 한국 국회의원이 된 개인의 경력과 성취를 다루는 인물 기사이며, 북한과 한국 정부 간의 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않아 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.boursorama.com/actualite-economique/actualites/russie-chine-coree-du-nord-face-aux-menaces-le-japon-veut-porter-ses-depenses-militaires-a-3-du-pib-d-ici-a-mars-2032-5cb6da729171ef49f1e571f61ff4c265|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Russie, Chine, Corée du Nord... face aux menaces, le Japon veut porter ses dépenses militaires à 3 % du PIB d'ici à mars 2032 - 11/12/2026 à 19:06 - Boursorama",
+      "text_len": 2500,
+      "paragraph_1": "( AFP / RICHARD A. BROOKS )",
+      "paragraph_2": "( AFP / RICHARD A. BROOKS )",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본의 방위비 증액 계획을 주로 다루고 있으며, 한국과 러시아 간의 직접적인 국가급 행위(위협, 갈등, 군사 행동 등)를 전혀 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 러시아의 항공기 침범, 중국의 군사 확장, 북한의 위협 등을 \"갈등적/부정적\" 맥락으로 다루고 있어 Goldstein Scale -10.0과 일치합니다. 조건3: 해당 없음 — 조건1을 "
+      }
+    },
+    "https://www.clickorlando.com/news/world/2026/12/09/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/|025|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "North Korea resumes missile tests, days after leader Kim's visit to China",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 미사일을 발사한 사건으로, 한국의 안보에 직접 영향을 주는 군사행동이며 한국군이 이를 감지·보도하고 있으므로 한-북 양국 사이의 사건에 해당합니다. 조건2: 예 — 기사의 실제 내용은 북한의 미사일 발사 시험으로, 한국 국방부가 \"유엔 안보리 결의 위반\"이라고 우려를 표명하고 있어 갈등적/부정적 성격과 일치합니다. 조건3: 예 — 부정적 논조는 북한의 미사일 발사 행위"
+      }
+    },
+    "https://www.wpbf.com/article/north-korea-resumes-missile-tests-after-china-visit/74649944|025|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "North Korea resumes missile tests, days after leader Kim's visit to China - WPBF",
+      "text_len": 2300,
+      "paragraph_1": "North Korea launched multiple short-range ballistic missiles toward the sea on Wednesday, South Korea's military said, days after North Korean leader Kim Jong Un wrapped up his state visit to China meant to deepen ties.",
+      "paragraph_2": "South Korea’s Joint Chiefs of Staff said the missiles fired from North Korea's capital region flew more than 800 kilometers (500 miles) toward the North's eastern waters.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥한 미사일을 발사했으며, 이는 남한의 안보에 직접 영향을 주는 군사행위입니다. 조건2: 예 — 기사의 실제 논조는 북한의 미사일 발사를 \"갈등적/부정적\" 사건으로 다루고 있으며, 이는 부정적 코드와 일치합니다. 조건3: 예 — 부정적 논조는 북한의 미사일 발사 행위 자체에서 나온 것이며, 남한 국방부와 국가안보실의 우려 표현도 코딩된 당사자(남한)에 의한 것"
+      }
+    },
+    "https://isp.netscape.com:443/news/world/story/0001/20261210/08f76b191dc72a9a1fd33fee04b91cbd|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea fires ballistic missiles into sea for second straight day - Netscape News",
+      "text_len": 2500,
+      "paragraph_1": "SEOUL, South Korea (AP) — North Korea fired several ballistic missiles toward the sea for a second straight day on Thursday, South Korea's military said, hours after the U.S. and South Korea said they were still working to get the North to abandon its nuclear weapons.",
+      "paragraph_2": "South Korea’s military said the missiles flew more than 900 kilometers (560 miles) toward North Korea's eastern waters.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥하여 탄도미사일을 발사한 사건으로, 남한의 안보에 직접 영향을 주는 군사행동이며 한반도 양국 간의 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 미사일 발사, 핵무장 의지 표현, 미-한의 핵확장억지력 강화 등 갈등과 위협으로 가득 차 있으나, GDELT가 부여한 GoldsteinScale +1.9는 협력적/긍정적 상호작용을 의미하므로 명"
+      }
+    },
+    "http://www.goskagit.com/news/world/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea fires ballistic missiles into sea for second straight day | News | goskagit.com",
+      "text_len": 2500,
+      "paragraph_1": "A TV screen shows a file image of a North Korean missile launch during a news program at Seoul Railway Station in Seoul, South Korea, Wednesday, Dec. 9, 2026.",
+      "paragraph_2": "SEOUL, South Korea (AP) — North Korea fired several ballistic missiles toward the sea for a second straight day on Thursday, South Korea's military said, hours after the U.S. and South Korea said they were still working to get the North to abandon its nuclear weapons.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥한 탄도미사일을 연속으로 발사한 사건으로, 남한의 안보에 직접 영향을 미치는 한반도 양국 간의 군사행동입니다. 조건2: 아니오 — 기사 내용은 북한의 미사일 발사, 핵무기 개발 의지 표명, 한미의 핵군축 압박이라는 명백한 갈등·긴장 상황인데, Goldstein Scale +1.9(협력적/긍정적)로 분류된 것은 실제 논조와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea fires ballistic missiles into sea for second straight day - The Hindu",
+      "text_len": 2500,
+      "paragraph_1": "You don’t have any Active Subscription.",
+      "paragraph_2": "Subscribed with another email? Logout and Login with that one.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 한반도 동쪽 해역으로 탄도미사일을 발사한 사건으로, 남한의 안보에 직접 영향을 주는 군사적 행위이며 한국-북한 두 국가 간의 직접적인 사건입니다. 조건2: 아니오 — 기사는 북한의 미사일 발사, 핵무기 위협, 전쟁 선포 발언 등 명백한 군사적 위협과 갈등 상황을 다루고 있으나, GDELT가 긍정적 점수(+1.9)를 부여한 것은 논조와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreaherald.com/article/10965724|194|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence - The Korea Herald",
+      "text_len": 533,
+      "paragraph_1": "Staff reporter at The Korea Herald’s National Desk, based in Seoul. Covers South Korea’s national security and foreign policy, with a focus on the Defense, Foreign and Unification Ministries, as well as the National Assembly. Before entering journalism, served as an Air Force officer. Experience includes providing translation and interpretation, as well as strategic input for planning efforts, at the ROK-US Combined Forces Command. During three years of military service, took part in six major South Korea-US combined exercises.",
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문에서 제시된 텍스트는 기자 소개글일 뿐 실제 기사 내용이 없어 한-북 간 직접적 행위나 사건을 확인할 수 없습니다. 조건2: 판정불가 — 실제 기사 본문 내용이 제공되지 않아 논조를 검증할 수 없습니다. 조건3: 판정불가 — 실제 기사 본문 내용이 제공되지 않아 부정적 논조의 출처를 판단할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://english.aawsat.com/world/5351196-nkorea-fires-short-range-ballistic-missiles-2nd-straight-day|194|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "NKorea Fires Short-range Ballistic Missiles for 2nd Straight Day",
+      "text_len": 1771,
+      "paragraph_1": "North Korea fired multiple short-range ballistic missiles on Thursday, South Korea's military said, a day after Pyongyang launched ballistic missiles toward the sea off its east coast.",
+      "paragraph_2": "North Korea launched the missiles at around 4 p.m. (0700 GMT) from an area near the capital Pyongyang, South Korea's Joint Chiefs of Staff (JCS) said.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥한 미사일을 발사했으며, 이는 남한의 안보에 직접 영향을 주는 군사행위로서 한-북 두 국가 간 사건입니다. 조건2: 예 — 기사의 실제 논조는 북한의 미사일 발사를 갈등적·부정적으로 다루고 있으며(UN 결의 위반, 남한의 경계 태세 강화 등), GoldsteinScale -10.0의 갈등적 분류와 일치합니다. 조건3: 예 — 부정적 논조는 북한의 미사일 발사"
+      }
+    },
+    "https://www.telugupeople.com/news/news.asp?newsId=109887|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Aruna Miller to Lead US Trade Mission to India",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 메릴랜드주와 인도 간의 무역·투자 미션을 다루고 있으며, 한국과 메릴랜드 사이의 직접적인 국가 간 사건을 다루지 않습니다. 조건2: 예 — 기사의 논조는 경제협력, 투자 확대, 교육 협력 등 우호적이고 협력적인 내용으로, +2.8의 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://theconversation.com/donald-trump-threatens-to-withdraw-us-troops-from-allied-countries-does-he-mean-it-298749|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Donald Trump threatens to withdraw US troops from allied countries – does he mean it?",
+      "text_len": 2500,
+      "paragraph_1": "Donald Trump has threatened to withdraw US troops from allied countries if Congress does not reach a budget agreement to avoid a government shutdown.",
+      "paragraph_2": "This is not standard procedure during US government shutdowns, which have become more common in recent years. Instead, it reflects Trump’s longstanding complaints about the costs of basing US forces abroad.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 미국의 해외 주둔 군대의 일반적인 목적과 가치에 대한 설명이며, 한국과 미국 간의 구체적인 양자 사건이 아니라 트럼프의 일반적인 위협을 제3국(독일, 일본 등) 사례와 함께 언급하는 것일 뿐이다. 조건2: 아니오 — 기사의 실제 내용은 미국 군대 철수 위협이라는 갈등적·위협적 성격인데, GoldsteinScale +2.8(협력적/긍정적)로 분류되어 명백한 불일"
+      }
+    },
+    "https://www.independent.co.uk/news/world/americas/us-politics/trump-us-troop-withdrawal-nato-europe-b3099923.html|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump has threatened to pull US troops from European countries. Could it actually happen? | The Independent",
+      "text_len": 2500,
+      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+      "paragraph_2": "Already a member? Log in",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 해외 주둔군 철수 위협을 다루되, 한국과 미국 간의 직접적인 사건이 아니라 트럼프의 일반적인 위협 발언에서 한국이 제3국 사례로만 언급되고 있습니다. 조건2: 아니오 — 기사의 논조는 미국 군 철수 위협이라는 부정적/위협적 내용이지만, CAMEO 043과 +2.8 점수는 협력적·긍정적 상호작용을 나타내어 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks|043|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "US, South Korea agree to resume nuclear submarine and fuel talks | News | Al Jazeera",
+      "text_len": 2500,
+      "paragraph_1": "The United States and South Korea have agreed to resume stalled negotiations over Seoul’s plans to build nuclear-powered submarines and expand its nuclear fuel capabilities, according to a senior South Korean official.",
+      "paragraph_2": "South Korean National Security Adviser Wi Sung-lac announced the agreement on Thursday following meetings with senior US officials in Washington, including Secretary of State Marco Rubio.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국과 한국 두 국가 정부 간의 핵 협상 재개에 관한 사건으로, 한국의 핵추진 잠수함 건조 및 핵연료 능력 확대라는 한쪽의 군사 의도가 다른 쪽의 승인과 직접 영향을 주는 양자 관계입니다. 조건2: 예 — 기사의 실제 내용은 협상 재개, 합의, 협력 약속 등 우호적이고 협력적인 조치들을 다루고 있으며, GoldsteinScale +2.8의 긍정적 코드와 일치합니다. 최"
+      }
+    },
+    "https://www.prokerala.com/news/articles/a1847804.html|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US Trade Representative defends Trump's targeted tariff policy",
+      "text_len": 2500,
+      "paragraph_1": "Washington, Dec 11 : US Trade Representative Jamieson Greer on Friday defended President Donald Trump's proposed tariffs on major trading partners, accusing several economies of pursuing state-backed industrial policies that distort global trade, fuel excess manufacturing capacity and undermine American jobs.",
+      "paragraph_2": "Writing in the 'Financial Times' ahead of next week's G20 Leaders' Summit in Miami, Greer argued that a decade of international commitments to address industrial overcapacity had largely failed to produce meaningful results.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 관세 정책 방어가 주제이며, 한국은 중국 부품 수입 사례로 부수적으로만 언급되어 있고 한국-미국 간의 직접적인 국가급 행위나 상호작용이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 미국이 한국을 포함한 여러 국가의 무역 관행을 비판하는 내용으로, 갈등적·비판적이며 긍정적 협력 방향과 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.tanjug.rs/svet/politika/305416/severna-koreja-osudila-sastanak-juzne-koreje-i-sad-o-nuklearnom-odvracanju/vest|180|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Severna Koreja osudila sastanak JuÅ¾ne Koreje i SAD o nuklearnom odvraÄanju",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 한국과 미국 간의 핵 억제력 협의(NCG 회담)를 직접 겨냥하여 비난하고 있으며, 이는 한국의 안보 정책에 직접 영향을 주는 한-북 관계의 사건입니다. 조건2: 예 — 북한의 공식 성명이 한국-미국의 핵 협의를 \"핵전쟁 메커니즘\", \"적대 정책\"으로 규정하며 강하게 비난하는 것으로, GoldsteinScale -9.0의 갈등적/부정적 평가와 일치합니다. 조건3: 예 —"
+      }
+    },
+    "https://www.rfa.org:443/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Direct Moscow-Pyongyang flights remain limited as Russian tourists prefer Europe – Radio Free Asia",
+      "text_len": 2500,
+      "paragraph_1": "In July 2025, a direct flight from Moscow touched down in Pyongyang for the first time in 30 years, underscoring the era of improved relations between Russia and North Korea and signaling the Northeast Asian country was eager to cash in on an influx of Russian tourists. But since that inaugural flight, the route has operated only once a month – Muscovites would rather visit cheaper destinations in nearby Europe, experts in South Korea told Radio Free Asia.",
+      "paragraph_2": "When direct flights between the two capitals were restored, Russian aviation authorities authorized Nordwind Airlines to operate the route twice a week, but the plan was to start with a single flight per month until demand could justify more, Russian officials explained at the time.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 러시아-북한 간 항공노선 운영 현황을 다루고 있으며, 한국은 제3국으로서 전문가 의견 제공 역할만 하고 있어 한국-러시아 간의 직접적인 국가 간 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 항공노선의 낮은 수요, 운영 부진, 북한 여행의 불편함 등 부정적 현황을 다루고 있으나, GDELT가 이를 \"협력적/긍정적\"(+0.0, Goldstein)로 코드화한"
       }
     }
   }
