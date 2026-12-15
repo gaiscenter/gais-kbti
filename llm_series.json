@@ -5961,7 +5961,7 @@
   "generated_at": "2026-11-23T05:12:36"
  },
  "_meta": {
-  "updated_at": "2026-12-14T18:05:04.769993",
+  "updated_at": "2026-12-15T15:19:04.763344",
   "note": "날짜별 LLM 코딩 지수. llm_index.json 은 그날치만 담고 매 실행 덮이므로, 전환 후 그래프가 쓸 과거는 이 파일에만 있다. 날짜마다 codebook_fingerprint 를 적어 방법론 전환일을 남긴다."
  },
  "2026-11-20": {
@@ -7874,5 +7874,96 @@
   "model": "claude-haiku-4-5-20251001",
   "mode": "shadow",
   "generated_at": "2026-12-14T18:05:04.764734"
+ },
+ "2026-12-15": {
+  "cells": {
+   "USA_response": {
+    "value": -2.0483,
+    "raw": -4.6087,
+    "e": 4,
+    "mentions": 23
+   },
+   "USA_threat": {
+    "value": -0.8611,
+    "raw": -1.9375,
+    "e": 4,
+    "mentions": 32
+   },
+   "PRK_threat": {
+    "value": 1.0661,
+    "raw": 1.2438,
+    "e": 30,
+    "mentions": 137
+   },
+   "JPN_threat": {
+    "value": 1.5455,
+    "raw": 2.8333,
+    "e": 6,
+    "mentions": 24
+   },
+   "CHN_response": {
+    "value": -0.0,
+    "raw": -0.0,
+    "e": 2,
+    "mentions": 10
+   }
+  },
+  "channels": {
+   "military": {
+    "USA_threat": {
+     "value": -0.0341,
+     "raw": -0.0909,
+     "e": 3,
+     "mentions": 22
+    },
+    "PRK_threat": {
+     "value": 1.0661,
+     "raw": 1.2438,
+     "e": 30,
+     "mentions": 137
+    },
+    "JPN_threat": {
+     "value": 1.5455,
+     "raw": 2.8333,
+     "e": 6,
+     "mentions": 24
+    },
+    "USA_response": {
+     "value": -0.1667,
+     "raw": -1.0,
+     "e": 1,
+     "mentions": 2
+    }
+   },
+   "diplomatic": {
+    "CHN_response": {
+     "value": -0.0,
+     "raw": -0.0,
+     "e": 2,
+     "mentions": 10
+    }
+   },
+   "economic": {
+    "USA_response": {
+     "value": -1.8571,
+     "raw": -4.9524,
+     "e": 3,
+     "mentions": 21
+    },
+    "USA_threat": {
+     "value": -1.0,
+     "raw": -6.0,
+     "e": 1,
+     "mentions": 10
+    }
+   }
+  },
+  "n_articles": 99,
+  "n_coded": 99,
+  "n_relevant": 44,
+  "codebook_fingerprint": "97aafd3a77dd1321",
+  "model": "claude-haiku-4-5-20251001",
+  "mode": "shadow",
+  "generated_at": "2026-12-15T15:19:04.758820"
  }
 }
