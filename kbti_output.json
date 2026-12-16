@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:09:21.268111",
+  "generated_at": "2026-12-16T19:06:29.066992",
   "query_date": "2026-12-16",
   "total_rows": 304,
   "dates": [
@@ -100,7 +100,7 @@
       -0.2425,
       -0.6667,
       -0.1808,
-      0.15
+      3.2898
     ],
     "PRK_response": [
       1.1455,
@@ -133,7 +133,7 @@
       -0.6874,
       -0.0909,
       -0.2821,
-      -0.9045
+      0.6032
     ],
     "JPN_threat": [
       -1.3645,
@@ -199,7 +199,7 @@
       -0.3519,
       -1.0,
       0.4473,
-      -0.6306
+      -0.9714
     ],
     "CHN_threat": [
       -1.007,
@@ -232,7 +232,7 @@
       1.1667,
       0.525,
       -0.0571,
-      -2.3994
+      -2.4966
     ],
     "CHN_response": [
       -0.5355,
@@ -265,7 +265,7 @@
       0.6667,
       0.1875,
       0.1143,
-      -2.3396
+      -1.3398
     ],
     "USA_threat": [
       -0.5459,
@@ -298,7 +298,7 @@
       -0.2222,
       -2.4641,
       -2.085,
-      -0.1765
+      -0.7725
     ],
     "USA_response": [
       -1.0565,
@@ -331,7 +331,7 @@
       -0.2857,
       -1.9555,
       -1.3241,
-      -1.8245
+      -2.3292
     ],
     "RUS_threat": [
       -0.4608,
@@ -401,26 +401,26 @@
     ]
   },
   "current": {
-    "PRK_threat": 0.15,
-    "PRK_response": -0.9045,
+    "PRK_threat": 3.2898,
+    "PRK_response": 0.6032,
     "JPN_threat": -1.1596,
-    "JPN_response": -0.6306,
-    "CHN_threat": -2.3994,
-    "CHN_response": -2.3396,
-    "USA_threat": -0.1765,
-    "USA_response": -1.8245,
+    "JPN_response": -0.9714,
+    "CHN_threat": -2.4966,
+    "CHN_response": -1.3398,
+    "USA_threat": -0.7725,
+    "USA_response": -2.3292,
     "RUS_threat": -0.9308,
     "RUS_response": -1.6296
   },
   "level": {
-    "PRK_threat": "mod",
+    "PRK_threat": "crit",
     "PRK_response": "mod",
     "JPN_threat": "mod",
     "JPN_response": "mod",
-    "CHN_threat": "mod",
-    "CHN_response": "low",
+    "CHN_threat": "low",
+    "CHN_response": "mod",
     "USA_threat": "mod",
-    "USA_response": "mod",
+    "USA_response": "low",
     "RUS_threat": "mod",
     "RUS_response": "mod"
   },
@@ -458,7 +458,7 @@
           -0.2425,
           -0.6667,
           -0.1808,
-          0.15
+          3.2898
         ],
         "PRK_response": [
           1.1455,
@@ -491,7 +491,7 @@
           -0.6874,
           -0.0909,
           -0.2821,
-          -0.9045
+          0.6032
         ],
         "JPN_threat": [
           -1.3645,
@@ -557,7 +557,7 @@
           -0.3519,
           -1.0,
           0.4473,
-          -0.6306
+          -0.9714
         ],
         "CHN_threat": [
           -1.007,
@@ -590,7 +590,7 @@
           1.1667,
           0.525,
           -0.0571,
-          -2.3994
+          -2.4966
         ],
         "CHN_response": [
           -0.5355,
@@ -623,7 +623,7 @@
           0.6667,
           0.1875,
           0.1143,
-          -2.3396
+          -1.3398
         ],
         "USA_threat": [
           -0.5459,
@@ -656,7 +656,7 @@
           -0.2222,
           -2.4641,
           -2.085,
-          -0.1765
+          -0.7725
         ],
         "USA_response": [
           -1.0565,
@@ -689,7 +689,7 @@
           -0.2857,
           -1.9555,
           -1.3241,
-          -1.8245
+          -2.3292
         ],
         "RUS_threat": [
           -0.4608,
@@ -759,26 +759,26 @@
         ]
       },
       "current": {
-        "PRK_threat": 0.15,
-        "PRK_response": -0.9045,
+        "PRK_threat": 3.2898,
+        "PRK_response": 0.6032,
         "JPN_threat": -1.1596,
-        "JPN_response": -0.6306,
-        "CHN_threat": -2.3994,
-        "CHN_response": -2.3396,
-        "USA_threat": -0.1765,
-        "USA_response": -1.8245,
+        "JPN_response": -0.9714,
+        "CHN_threat": -2.4966,
+        "CHN_response": -1.3398,
+        "USA_threat": -0.7725,
+        "USA_response": -2.3292,
         "RUS_threat": -0.9308,
         "RUS_response": -1.6296
       },
       "level": {
-        "PRK_threat": "mod",
+        "PRK_threat": "crit",
         "PRK_response": "mod",
         "JPN_threat": "mod",
         "JPN_response": "mod",
-        "CHN_threat": "mod",
-        "CHN_response": "low",
+        "CHN_threat": "low",
+        "CHN_response": "mod",
         "USA_threat": "mod",
-        "USA_response": "mod",
+        "USA_response": "low",
         "RUS_threat": "mod",
         "RUS_response": "mod"
       },
@@ -1139,14 +1139,14 @@
           -1.5,
           -1.9783,
           -0.9879,
-          3.4577,
+          3.168,
           2.6945,
           1.539,
           -0.485,
           -2.3833,
           -0.8564,
           1.4151,
-          -1.2378
+          2.0408
         ],
         "PRK_response": [
           -1.2794,
@@ -1172,14 +1172,14 @@
           -0.9211,
           -0.1636,
           -1.8385,
-          1.7583,
+          1.5415,
           0.3655,
           0.6496,
           -1.3748,
           -2.0875,
           0.3802,
-          -1.809,
-          -0.8246
+          -1.7565,
+          -0.5617
         ],
         "JPN_threat": [
           -0.926,
@@ -1212,7 +1212,7 @@
           -1.0939,
           -2.3147,
           -2.3192,
-          -0.5833
+          -2.5923
         ],
         "JPN_response": [
           -2.664,
@@ -1245,7 +1245,7 @@
           0.071,
           -2.1165,
           -1.2611,
-          -0.4182
+          -1.8888
         ],
         "CHN_threat": [
           -2.6457,
@@ -1278,7 +1278,7 @@
           -0.8105,
           -1.7609,
           -2.1872,
-          -2.2952
+          -2.5536
         ],
         "CHN_response": [
           0.0345,
@@ -1311,7 +1311,7 @@
           0.1145,
           -0.6283,
           -2.676,
-          -2.0832
+          -1.6509
         ],
         "USA_threat": [
           -2.6245,
@@ -1344,7 +1344,7 @@
           -3.0167,
           -2.2393,
           -2.0671,
-          -1.5233
+          -1.523
         ],
         "USA_response": [
           -1.0829,
@@ -1377,7 +1377,7 @@
           -3.3068,
           -2.3789,
           -2.3973,
-          -2.7515
+          -3.0377
         ],
         "RUS_threat": [
           -0.6475,
@@ -1447,8 +1447,6 @@
         ]
       },
       "carried_forward": {
-        "PRK_response": true,
-        "JPN_response": true,
         "JPN_threat": true
       }
     },
@@ -1485,7 +1483,7 @@
           2.6715,
           1.5545,
           1.9805,
-          2.8508
+          4.7373
         ],
         "PRK_response": [
           0.0062,
@@ -1518,7 +1516,7 @@
           1.4717,
           1.1569,
           0.7656,
-          0.445
+          0.133
         ],
         "JPN_threat": [
           0.0,
@@ -1584,7 +1582,7 @@
           0.8833,
           0.8561,
           0.5266,
-          0.3293
+          0.2802
         ],
         "CHN_threat": [
           0.0,
@@ -1786,10 +1784,10 @@
         ]
       },
       "current": {
-        "PRK_threat": 2.8508,
-        "PRK_response": 0.445,
+        "PRK_threat": 4.7373,
+        "PRK_response": 0.133,
         "JPN_threat": -0.0463,
-        "JPN_response": 0.3293,
+        "JPN_response": 0.2802,
         "CHN_threat": 0.0,
         "CHN_response": 0.0,
         "USA_threat": -1.8161,
@@ -2173,7 +2171,7 @@
           0.9112,
           1.9855,
           2.8571,
-          2.3294
+          2.758
         ],
         "PRK_response": [
           0.0,
@@ -2206,7 +2204,7 @@
           1.1816,
           -0.0,
           0.6502,
-          0.3699
+          -0.7125
         ],
         "JPN_threat": [
           0.0,
@@ -3500,10 +3498,10 @@
         ]
       },
       "carried_forward": {
-        "JPN_threat": true,
-        "CHN_threat": true,
+        "CHN_response": true,
         "USA_response": true,
-        "CHN_response": true
+        "JPN_threat": true,
+        "CHN_threat": true
       }
     },
     "diplomatic": {
@@ -3539,7 +3537,7 @@
           0.7349,
           0.0952,
           0.1524,
-          0.078
+          0.6176
         ],
         "PRK_response": [
           -0.1181,
@@ -3704,7 +3702,7 @@
           -0.0486,
           -0.0244,
           -0.0123,
-          -1.5714
+          -2.2909
         ],
         "USA_threat": [
           -0.1826,
@@ -3737,7 +3735,7 @@
           -0.9662,
           -0.9455,
           -0.5548,
-          -1.4243
+          -2.4755
         ],
         "USA_response": [
           -0.4923,
@@ -3770,7 +3768,7 @@
           -1.0875,
           -0.9177,
           -0.5921,
-          -1.7809
+          -2.1515
         ],
         "RUS_threat": [
           -0.2286,
@@ -3840,14 +3838,14 @@
         ]
       },
       "current": {
-        "PRK_threat": 0.078,
+        "PRK_threat": 0.6176,
         "PRK_response": -0.0441,
         "JPN_threat": -0.6429,
         "JPN_response": -0.6429,
         "CHN_threat": -1.1667,
-        "CHN_response": -1.5714,
-        "USA_threat": -1.4243,
-        "USA_response": -1.7809,
+        "CHN_response": -2.2909,
+        "USA_threat": -2.4755,
+        "USA_response": -2.1515,
         "RUS_threat": -0.4185,
         "RUS_response": -0.2931
       },
@@ -3857,9 +3855,9 @@
         "JPN_threat": "mod",
         "JPN_response": "mod",
         "CHN_threat": "mod",
-        "CHN_response": "mod",
-        "USA_threat": "mod",
-        "USA_response": "mod",
+        "CHN_response": "low",
+        "USA_threat": "low",
+        "USA_response": "low",
         "RUS_threat": "mod",
         "RUS_response": "mod"
       },
@@ -4227,7 +4225,7 @@
           0.6379,
           0.6667,
           0.4803,
-          0.2778
+          -1.551
         ],
         "PRK_response": [
           -0.7031,
@@ -4260,7 +4258,7 @@
           -1.0931,
           -0.8889,
           0.5,
-          -0.2912
+          -1.1667
         ],
         "JPN_threat": [
           0.0,
@@ -4293,7 +4291,7 @@
           0.0415,
           -2.0,
           -1.2857,
-          -1.2619
+          -0.5667
         ],
         "JPN_response": [
           0.0,
@@ -4392,7 +4390,7 @@
           -0.1107,
           -0.0434,
           -0.4667,
-          -2.0
+          -2.4317
         ],
         "USA_threat": [
           0.0,
@@ -4425,7 +4423,7 @@
           -0.4667,
           -1.475,
           -1.65,
-          -1.91
+          -2.9769
         ],
         "USA_response": [
           0.3143,
@@ -4458,7 +4456,7 @@
           -0.4143,
           -1.4332,
           -1.8384,
-          -1.7694
+          -2.4932
         ],
         "RUS_threat": [
           0.0,
@@ -4528,10 +4526,10 @@
         ]
       },
       "carried_forward": {
-        "JPN_response": true,
         "JPN_threat": true,
-        "RUS_response": true,
-        "RUS_threat": true
+        "JPN_response": true,
+        "RUS_threat": true,
+        "RUS_response": true
       }
     },
     "cyber": {
@@ -4882,38 +4880,38 @@
     "window_days": 30,
     "run_date": "2026-12-16",
     "events": {
-      "total_events_matched": 9198,
-      "total_mentions_matched": 36250,
-      "military_events": 337,
-      "military_mentions": 1703,
+      "total_events_matched": 9396,
+      "total_mentions_matched": 37026,
+      "military_events": 357,
+      "military_mentions": 1796,
       "supply_events": 211,
       "supply_mentions": 973,
-      "diplomatic_events": 919,
-      "diplomatic_mentions": 3399,
+      "diplomatic_events": 938,
+      "diplomatic_mentions": 3480,
       "by_partner": {
         "PRK": {
-          "events_all": 1959,
-          "events_military": 155,
+          "events_all": 2037,
+          "events_military": 175,
           "events_supply": 7,
-          "events_diplomatic": 143
+          "events_diplomatic": 146
         },
         "JPN": {
-          "events_all": 1245,
+          "events_all": 1261,
           "events_military": 33,
           "events_supply": 62,
-          "events_diplomatic": 78
+          "events_diplomatic": 79
         },
         "CHN": {
-          "events_all": 2544,
+          "events_all": 2587,
           "events_military": 4,
           "events_supply": 67,
-          "events_diplomatic": 425
+          "events_diplomatic": 429
         },
         "USA": {
-          "events_all": 2341,
+          "events_all": 2402,
           "events_military": 34,
           "events_supply": 69,
-          "events_diplomatic": 167
+          "events_diplomatic": 178
         },
         "RUS": {
           "events_all": 1109,
@@ -4936,129 +4934,139 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-16",
-      "checked": 150,
-      "flagged": 107,
+      "checked": 175,
+      "flagged": 117,
       "flagged_urls": [
-        "https://english.aawsat.com/world/5351196-nkorea-fires-short-range-ballistic-missiles-2nd-straight-day",
-        "https://www.koreaherald.com/article/10968917",
-        "https://www.koreatimes.co.kr/world/20261215/lee-urges-investment-innovation-to-tackle-low-growth-at-g20-summit",
-        "https://www.segye.com:443/newsView/20261211509308",
-        "https://isp.netscape.com:443/news/world/story/0001/20261210/08f76b191dc72a9a1fd33fee04b91cbd",
-        "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1",
-        "https://www.newsway.co.kr/news/view?ud=2026121615101821296",
-        "https://www.pressian.com/pages/articles/2026121215082536830",
-        "http://www.knnews.co.kr/news/articleView.php?idxno=1557067",
-        "https://honestreporting.com/who-are-black-anti-israel-voices-really-talking-to/",
-        "https://www.prokerala.com/news/articles/a1847804.html",
-        "https://www.theepochtimes.com/world/north-korea-to-enhance-nuclear-buildup-plans-views-japan-as-a-target-state-media-report-6137195",
-        "https://www.vesti.ru/ns/ssha-ne-smogut-sokratit-svoi-vojska-v-evrope-nizhe-76-tysyachi-chelovek",
-        "https://slguardian.org/us-and-south-korea-reaffirm-north-korea-denuclearisation-goal-amid-missile-tests/",
-        "https://www.voakorea.com/a/iaea-grossi-north-korea-nuclear-arsenal/8233351.html",
-        "https://www.kmib.co.kr/article/20261209500112",
-        "https://www.globaltimes.cn/page/202612/1376278.shtml",
-        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514009",
-        "https://www.hurriyetdailynews.com/trump-kim-both-feel-the-need-to-meet-again-230538",
-        "https://www.viva.co.id/otomotif/1951031-mobil-buatan-indonesia-tembus-amerika-dan-jepang-ini-model-yang-diekspor",
-        "https://www.munhwa.com:443/article/11637336",
-        "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
-        "https://www.bursa.ro/cnbc-presedintele-sud-coreean-a-declarat-ca-sustine-discutiile-nucleare-cu-coreea-de-nord-si-reafirma-obiectivul-de-denuclearizare-81204164",
-        "https://www.stiripesurse.ro/volvo-cars-negociaza-cu-grupul-chinez-geely-preluarea-partiala-a-operatiunilor-din-fabricile-ghent-si-chengdu_3945047",
-        "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit",
-        "https://www.prokerala.com/news/articles/a1847196.html",
-        "https://www.artforum.com/news/chinese-exchange-programs-in-doubt-gwangju-fallout-1234765883/",
-        "https://www.koreaherald.com/article/10971571",
-        "https://www.segye.com:443/newsView/20261216505636",
-        "https://www.segye.com:443/newsView/20261211503258",
-        "https://theconversation.com/donald-trump-threatens-to-withdraw-us-troops-from-allied-countries-does-he-mean-it-298749",
-        "https://biz.heraldcorp.com/article/10971053",
-        "https://www.independent.co.uk/news/world/americas/us-politics/trump-us-troop-withdrawal-nato-europe-b3099923.html",
-        "https://www.wpbf.com/article/north-korea-resumes-missile-tests-after-china-visit/74649944",
-        "https://www.sfin.ro/armele-nucleare-ale-coreei-de-nord/",
-        "https://www.huffingtonpost.kr:443/article/262964",
-        "https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/",
-        "https://naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
-        "https://jp.ibtimes.com/his-partners-korean-air-tap-expanded-incheon-network-105489",
-        "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
-        "https://www.donga.com/news/Inter/article/all/20261208/135165685/1",
-        "https://www.eurasiareview.com/15122026-trump-pitches-us-oil-exports-to-china-at-g20-as-xi-warns-against-protectionism/",
-        "https://www.etoday.co.kr/news/view/2660468",
-        "https://lb.ua/world/2026/12/09/787059_kndr_zapustila_balistichni.html",
-        "https://www.rtvslo.si/svet/severna-koreja-po-navedbah-seula-izstrelila-vec-balisticnih-raket/802837",
-        "https://www.chvnradio.com/articles/russia-appeals-court-adjourns-until-december-17-in-missionary-park-tae-yeon-case",
-        "https://www.arabnews.com/world/north-korea-fires-at-least-one-unidentified-projectile-seoul-military-3015921",
-        "https://www.hani.co.kr/arti/international/america/1292262.html",
-        "https://www.nippon.com/en/articles/-/58648",
-        "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-        "https://www.vesti.ru/ns/kongressvumen-luna-vnesla-rezolyuciyu-protiv-uchastiya-ssha-v-voennykh-konfliktakh",
-        "https://www.hani.co.kr/arti/international/international_general/1292249.html",
-        "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/",
-        "http://www.goskagit.com/news/world/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html",
-        "https://www.asiaone.com/asia/north-koreas-kim-opens-factory-and-shopping-mall-near-chinese-border",
-        "https://newsway.co.kr/news/view?ud=2026121514262064434",
-        "https://asianews.network/north-korean-leader-kim-jong-un-talks-economy-not-missiles-ahead-of-trump-xi-meeting/",
-        "https://english.hani.co.kr/arti/english_edition/e_international/781812.html",
-        "https://www.bnnbloomberg.ca/business/international/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
-        "https://www.2news.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_6a75a768-198f-5d2b-a544-0fc3fbf76b53.html",
-        "https://www.asiaone.com/world/north-korea-fires-ballistic-missiles-sea-second-straight-day",
-        "https://rcrwireless.com/20261209/ai/nvidia-korea-ai-ran-research-hub-mou",
-        "https://www.fnnews.com/news/202612131819334955",
-        "https://news.mail.ru/politics/73446853/",
-        "http://www.idahopress.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_f5d2d1d4-ca32-5ede-bda8-e29718f3a75c.html",
-        "https://www.koreaherald.com:443/article/10960428",
-        "https://biz.heraldcorp.com/article/10970870",
-        "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
-        "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
-        "https://www.dailynews.co.th/news/6441930/",
-        "https://www.telugupeople.com/news/news.asp?newsId=109887",
-        "https://dailytimes.com.pk/1594101/japan-reports-fresh-north-korean-missile-launch/",
-        "https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/",
-        "https://www.business-standard.com/world-news/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-126121300143_1.html",
-        "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
-        "https://sana.sy/en/economic/2367398/",
-        "https://www.koreaherald.com/article/10970850",
-        "https://www.koreaherald.com/article/10965138",
-        "https://www.gazetadopovo.com.br/economia/sk-hynix-planeja-primeira-fabrica-no-japao-coreia-do-sul-lanca-tres-servicos-gratuitos-de-ia/",
-        "https://www.nippon.com/en/articles/-/58841",
-        "https://www.koreaherald.com:443/article/10970049",
-        "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
-        "https://www.kyivpost.com/post/92972",
-        "https://mobile.naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
-        "https://www.koreaherald.com/article/10967493",
-        "https://www.progressive-charlestown.com/2026/12/donald-trump-threatened-to-withdraw-us.html",
-        "https://charter97.org/ru/news/2026/12/12/708690/",
-        "https://www.clickorlando.com/news/world/2026/12/09/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
-        "https://www.etnews.com/20261215000133",
-        "https://www.insight.co.kr/news/586117",
-        "http://inews24.com/view/2037687",
         "https://www.kmib.co.kr/article/20261216500275",
-        "https://www.koreaherald.com/article/10971128",
-        "https://www.ddaily.co.kr:443/page/view/2026121609153047293",
-        "https://www.hani.co.kr/arti/english_edition/e_national/1291347.html",
-        "https://www.svoboda.org/a/izgoy-na-krasnoy-dorozhke-pereigryvaet-li-kim-chen-yn-mirovyh-liderov/33915882.html",
-        "https://www.koreaherald.com/article/10966419",
-        "https://www.koreatimes.co.kr/business/companies/20261215/amcham-seminar-highlights-visa-strategies-for-korean-firms-in-us",
-        "https://www.ibtimes.co.uk/seoul-court-upholds-sentence-pornographic-deepfakes-1839005",
-        "https://www.edaily.co.kr/News/Read?newsId=03414486645679176&mediaCodeNo=257",
-        "http://french.xinhuanet.com/20261215/9adace3ac42543949f2d25b9f20a30e0/c.html",
-        "https://www.theepochtimes.com/us/trump-set-to-sign-trade-deal-with-vietnam-at-g20-6136387",
         "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-        "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/",
-        "https://vz.ru/news/2026/12/10/1487079.html",
+        "https://news.bigmir.net/ua/world/10482966-pivdenna-koreya-zafiksuvala-raketni-zapuski-kndr-naperedodni-samitu-zi-ssha",
+        "https://www.koreaherald.com/article/10970850",
+        "https://www.globaltimes.cn/page/202612/1376278.shtml",
+        "https://www.nippon.com/en/articles/-/58841",
+        "https://mobile.naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
+        "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+        "https://www.sfin.ro/armele-nucleare-ale-coreei-de-nord/",
+        "https://www.chvnradio.com/articles/russia-appeals-court-adjourns-until-december-17-in-missionary-park-tae-yeon-case",
+        "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
+        "https://www.hurriyetdailynews.com/trump-kim-both-feel-the-need-to-meet-again-230538",
+        "http://french.xinhuanet.com/20261215/9adace3ac42543949f2d25b9f20a30e0/c.html",
+        "https://www.wnp.pl/rynki/korea-pld-wojsko-korea-pln-wystrzelila-kilka-pociskow-balistycznych-krotkiego-zasiegu,1130456.html",
+        "https://www.hani.co.kr/arti/international/america/1292262.html",
+        "https://www.eurasiareview.com/15122026-trump-pitches-us-oil-exports-to-china-at-g20-as-xi-warns-against-protectionism/",
+        "https://www.pressian.com/pages/articles/2026121215082536830",
+        "https://english.hani.co.kr/arti/english_edition/e_international/781812.html",
+        "https://news.mail.ru/politics/73446853/",
+        "https://www.dailynews.co.th/news/6441930/",
+        "https://asianews.network/north-korean-leader-kim-jong-un-talks-economy-not-missiles-ahead-of-trump-xi-meeting/",
+        "https://english.aawsat.com/world/5351196-nkorea-fires-short-range-ballistic-missiles-2nd-straight-day",
+        "https://www.globaltimes.cn/page/202612/1376379.shtml",
+        "https://honestreporting.com/who-are-black-anti-israel-voices-really-talking-to/",
+        "https://www.kmib.co.kr/article/20261209500112",
+        "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
+        "https://www.edaily.co.kr/News/Read?newsId=03414486645679176&mediaCodeNo=257",
+        "https://www.stiripesurse.ro/volvo-cars-negociaza-cu-grupul-chinez-geely-preluarea-partiala-a-operatiunilor-din-fabricile-ghent-si-chengdu_3945047",
+        "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+        "https://isp.netscape.com:443/news/world/story/0001/20261210/08f76b191dc72a9a1fd33fee04b91cbd",
+        "https://lb.ua/world/2026/12/10/787323_kndr_vipustila_kilka.html",
+        "https://www.koreaherald.com/article/10966419",
         "https://www.koreaherald.com/article/10964067",
-        "https://lb.ua/world/2026/12/10/787323_kndr_vipustila_kilka.html"
+        "https://www.segye.com:443/newsView/20261216505636",
+        "https://www.kyivpost.com/post/92972",
+        "https://www.theepochtimes.com/us/trump-set-to-sign-trade-deal-with-vietnam-at-g20-6136387",
+        "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
+        "https://www.viva.co.id/otomotif/1951031-mobil-buatan-indonesia-tembus-amerika-dan-jepang-ini-model-yang-diekspor",
+        "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
+        "https://www.svoboda.org/a/izgoy-na-krasnoy-dorozhke-pereigryvaet-li-kim-chen-yn-mirovyh-liderov/33915882.html",
+        "https://www.munhwa.com:443/article/11637336",
+        "https://sana.sy/en/economic/2367398/",
+        "https://rcrwireless.com/20261209/ai/nvidia-korea-ai-ran-research-hub-mou",
+        "https://www.etnews.com/20261215000133",
+        "https://www.mirror.co.uk/news/world-news/north-korea-launches-projectile-after-37982597",
+        "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+        "https://www.telugupeople.com/news/news.asp?newsId=109887",
+        "https://www.bursa.ro/cnbc-presedintele-sud-coreean-a-declarat-ca-sustine-discutiile-nucleare-cu-coreea-de-nord-si-reafirma-obiectivul-de-denuclearizare-81204164",
+        "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
+        "https://www.vesti.ru/ns/kongressvumen-luna-vnesla-rezolyuciyu-protiv-uchastiya-ssha-v-voennykh-konfliktakh",
+        "http://www.goskagit.com/news/world/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html",
+        "https://www.arabnews.com/world/north-korea-fires-at-least-one-unidentified-projectile-seoul-military-3015921",
+        "https://www.newsway.co.kr/news/view?ud=2026121615101821296",
+        "https://www.2news.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_6a75a768-198f-5d2b-a544-0fc3fbf76b53.html",
+        "https://www.koreaherald.com/article/10971571",
+        "https://www.ibtimes.co.uk/seoul-court-upholds-sentence-pornographic-deepfakes-1839005",
+        "https://vz.ru/news/2026/12/10/1487079.html",
+        "https://www.donga.com/news/Inter/article/all/20261208/135165685/1",
+        "https://www.clickorlando.com/news/world/2026/12/09/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
+        "https://www.business-standard.com/world-news/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-126121300143_1.html",
+        "https://zdnet.co.kr/view/?no=20261216161742",
+        "https://www.ddaily.co.kr:443/page/view/2026121609153047293",
+        "https://www.therecord.com/news/world/asia/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea/article_96d59afe-e852-5126-a724-ac2700d1f920.html",
+        "https://www.bnnbloomberg.ca/business/international/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
+        "https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/",
+        "https://www.koreaherald.com:443/article/10960428",
+        "https://www.koreaherald.com/article/10967493",
+        "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1",
+        "https://www.koreaherald.com/article/10965138",
+        "https://www.wpbf.com/article/north-korea-resumes-missile-tests-after-china-visit/74649944",
+        "https://www.koreaherald.com/article/10968917",
+        "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+        "https://lb.ua/world/2026/12/09/787059_kndr_zapustila_balistichni.html",
+        "http://inews24.com/view/2037687",
+        "https://www.hani.co.kr/arti/english_edition/e_national/1291347.html",
+        "https://www.artforum.com/news/chinese-exchange-programs-in-doubt-gwangju-fallout-1234765883/",
+        "https://www.rtvslo.si/svet/severna-koreja-po-navedbah-seula-izstrelila-vec-balisticnih-raket/802837",
+        "http://www.knnews.co.kr/news/articleView.php?idxno=1557067",
+        "https://newsway.co.kr/news/view?ud=2026121514262064434",
+        "https://www.etoday.co.kr/news/view/2660468",
+        "https://vecer.com/svet/severna-koreja-balisticne-rakete-izstrelitev-japonska-10502407",
+        "https://charter97.org/ru/news/2026/12/12/708690/",
+        "https://thefrontierpost.com/north-korea-fires-at-least-one-ballistic-missile-seoul-military/",
+        "https://www.segye.com:443/newsView/20261211503258",
+        "https://www.newsweek.com/mark-carney-details-g20-wins-doesnt-mention-trump-12829836",
+        "https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/",
+        "https://www.progressive-charlestown.com/2026/12/donald-trump-threatened-to-withdraw-us.html",
+        "https://english.news.cn/20261216/a9742ae329204a7698a185f5ac3430fe/c.html",
+        "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
+        "https://www.prokerala.com/news/articles/a1847196.html",
+        "https://www.insight.co.kr/news/586117",
+        "https://naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
+        "https://www.vesti.ru/ns/ssha-ne-smogut-sokratit-svoi-vojska-v-evrope-nizhe-76-tysyachi-chelovek",
+        "https://www.brandonsun.com/world/2026/12/16/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea-3",
+        "https://www.koreaherald.com:443/article/10970049",
+        "https://www.voakorea.com/a/iaea-grossi-north-korea-nuclear-arsenal/8233351.html",
+        "https://www.independent.co.uk/news/world/americas/us-politics/trump-us-troop-withdrawal-nato-europe-b3099923.html",
+        "https://article.wn.com/view/2026/12/11/North_Korea_warns_US_South_against_challenging_its_nuclear_s/",
+        "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/",
+        "https://www.koreaherald.com/article/10971128",
+        "https://slguardian.org/us-and-south-korea-reaffirm-north-korea-denuclearisation-goal-amid-missile-tests/",
+        "https://biz.heraldcorp.com/article/10970870",
+        "https://www.prokerala.com/news/articles/a1847804.html",
+        "https://jp.ibtimes.com/his-partners-korean-air-tap-expanded-incheon-network-105489",
+        "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/",
+        "https://theconversation.com/donald-trump-threatens-to-withdraw-us-troops-from-allied-countries-does-he-mean-it-298749",
+        "https://news.mail.ru/politics/73500614/",
+        "https://www.fleetpoint.org/logistics/distribution/europe/made-in-europe-rules-move-to-welcome-british-evs/",
+        "https://www.fnnews.com/news/202612131819334955",
+        "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
+        "http://www.idahopress.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_f5d2d1d4-ca32-5ede-bda8-e29718f3a75c.html",
+        "https://www.edaily.co.kr/News/Read?newsId=03608006645679176&mediaCodeNo=257",
+        "https://www.segye.com:443/newsView/20261211509308",
+        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514009",
+        "https://www.nippon.com/en/articles/-/58648",
+        "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit",
+        "https://www.gazetadopovo.com.br/economia/sk-hynix-planeja-primeira-fabrica-no-japao-coreia-do-sul-lanca-tres-servicos-gratuitos-de-ia/"
       ],
       "corrections_applied": 31,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 140,
+      "api_calls": 51,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 264975,
-        "output_tokens": 32066,
+        "input_tokens": 92403,
+        "output_tokens": 11673,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 114,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.JPN_response",
@@ -5067,15 +5075,13 @@
         "diplomatic.RUS_threat",
         "military.RUS_response",
         "military.RUS_threat",
-        "overall.JPN_response",
         "overall.JPN_threat",
-        "overall.PRK_response",
         "supply.CHN_response",
         "supply.CHN_threat",
         "supply.JPN_threat",
         "supply.USA_response"
       ],
-      "carried_forward_count": 13
+      "carried_forward_count": 11
     }
   },
   "partner_names": {
@@ -5088,72 +5094,7 @@
   "note": "KBTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
-      "CHN_threat": [
-        {
-          "url": "https://www.koreaherald.com/article/10970853",
-          "goldstein": 7.0,
-          "mentions": 6,
-          "actor1": "CHINESE",
-          "actor2": "SOUTH KOREAN",
-          "event_code": "046",
-          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.almasryalyoum.com/news/details/4439371",
-          "goldstein": 2.8,
-          "mentions": 10,
-          "actor1": "CHINESE",
-          "actor2": "SOUTH KOREA",
-          "event_code": "043",
-          "title": "رئيس كوريا الجنوبية يدعو نظيره الصيني  إلى بذل الجهود من أجل السلام في شبه الجزيرة الكورية | المصري اليوم",
-          "days_ago": 0
-        }
-      ],
-      "CHN_response": [
-        {
-          "url": "https://www.koreaherald.com/article/10970853",
-          "goldstein": 7.0,
-          "mentions": 6,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "CHINESE",
-          "event_code": "046",
-          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
-          "days_ago": 0
-        },
-        {
-          "url": "https://aa.com.tr/en/asia-pacific/south-koreas-lee-urges-china-s-xi-to-play-constructive-role-in-promoting-peace-on-korean-peninsula/4160750",
-          "goldstein": 4.0,
-          "mentions": 10,
-          "actor1": "SOUTH KOREA",
-          "actor2": "CHINA",
-          "event_code": "027",
-          "title": "South Korea's Lee urges China’s Xi to play ‘constructive’ role in promoting peace on Korean peninsula",
-          "days_ago": 0
-        }
-      ],
-      "USA_threat": [
-        {
-          "url": "https://biz.heraldcorp.com/article/10971538",
-          "goldstein": -9.5,
-          "mentions": 8,
-          "actor1": "THE US",
-          "actor2": "SOUTH KOREA",
-          "event_code": "191",
-          "title": "“강남 살아도 청주국제공항 갑니다”…요즘 역대급 대박났다는데, 무슨 일 - 헤럴드경제",
-          "days_ago": 0
-        },
-        {
-          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88226",
-          "goldstein": 4.0,
-          "mentions": 10,
-          "actor1": "US LEADER",
-          "actor2": "SOUTH KOREA",
-          "event_code": "036",
-          "title": "Президенты РК и США встретятся 19 декабря в Майами",
-          "days_ago": 0
-        }
-      ],
+      "JPN_threat": [],
       "USA_response": [
         {
           "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88226",
@@ -5176,33 +5117,176 @@
           "days_ago": 0
         }
       ],
-      "PRK_response": [],
-      "PRK_threat": [
+      "USA_threat": [
         {
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294718&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
-          "goldstein": -0.4,
+          "url": "https://biz.heraldcorp.com/article/10971538",
+          "goldstein": -9.5,
           "mentions": 8,
-          "actor1": "NORTH KOREA",
-          "actor2": "REPUBLIC OF KOREA",
-          "event_code": "012",
-          "title": null,
+          "actor1": "THE US",
+          "actor2": "SOUTH KOREA",
+          "event_code": "191",
+          "title": "“강남 살아도 인천 대신 청주공항 갑니다”…역대급 대박났다는데, 무슨 일 - 헤럴드경제",
           "days_ago": 0
         },
         {
-          "url": "https://tert.am/en/news/2026/12/16/North%20Korea/4294085",
-          "goldstein": -0.4,
-          "mentions": 5,
-          "actor1": "NORTH KOREA",
+          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88226",
+          "goldstein": 4.0,
+          "mentions": 10,
+          "actor1": "US LEADER",
           "actor2": "SOUTH KOREA",
-          "event_code": "012",
-          "title": null,
+          "event_code": "036",
+          "title": "Президенты РК и США встретятся 19 декабря в Майами",
           "days_ago": 0
         }
       ],
-      "JPN_response": [],
-      "JPN_threat": []
+      "CHN_threat": [
+        {
+          "url": "https://www.fnnews.com/news/202612161829008807",
+          "goldstein": 7.0,
+          "mentions": 6,
+          "actor1": "CHINA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "046",
+          "title": "李 \"中, 한반도 평화 위해 건설적 역할해야\" [G20 정상회의 폐막] - 파이낸셜뉴스",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10970853",
+          "goldstein": 7.0,
+          "mentions": 6,
+          "actor1": "CHINESE",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "046",
+          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
+          "days_ago": 0
+        }
+      ],
+      "PRK_response": [
+        {
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869607",
+          "goldstein": -4.0,
+          "mentions": 10,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "NORTH KOREAN",
+          "event_code": "120",
+          "title": "N Korea launches ballistic missile into Yellow Sea - Taipei Times",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.nbcnews.com/world/north-korea/north-korea-fires-ballistic-missile-sea-third-weapons-test-week-rcna614885",
+          "goldstein": -4.0,
+          "mentions": 10,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "NORTH KOREAN",
+          "event_code": "120",
+          "title": "North Korea fires ballistic missile into sea in third weapons test this week",
+          "days_ago": 0
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://ksevradio.com/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says/",
+          "goldstein": -10.0,
+          "mentions": 8,
+          "actor1": "SEOUL",
+          "actor2": "CHINA",
+          "event_code": "190",
+          "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - KSEV Radio 700",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10970853",
+          "goldstein": 7.0,
+          "mentions": 6,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "CHINESE",
+          "event_code": "046",
+          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
+          "days_ago": 0
+        }
+      ],
+      "PRK_threat": [
+        {
+          "url": "https://www.thehindubusinessline.com/news/world/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says/article71821914.ece",
+          "goldstein": -10.0,
+          "mentions": 10,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "194",
+          "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says - The HinduBusinessLine",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.moz.de/nachrichten/politik/konflikt-in-asien-suedkorea-nordkorea-feuert-erneut-mutmassliche-rakete-ab-79863488.html",
+          "goldstein": -10.0,
+          "mentions": 8,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "194",
+          "title": "Konflikt in Asien: Südkorea: Nordkorea feuert erneut mutmaßliche Rakete ab | moz.de",
+          "days_ago": 0
+        }
+      ],
+      "JPN_response": [
+        {
+          "url": "https://biz.heraldcorp.com/article/10971879",
+          "goldstein": 3.4,
+          "mentions": 8,
+          "actor1": "SOUTH KOREA",
+          "actor2": "JAPAN",
+          "event_code": "051",
+          "title": "올해 일본 찾은 한국인 첫 1000만 돌파…등 돌린 中 빈자리 채웠다 - 헤럴드경제",
+          "days_ago": 0
+        }
+      ]
     },
     "diplomatic": {
+      "JPN_threat": [],
+      "JPN_response": [],
+      "PRK_threat": [
+        {
+          "url": "https://www.koreaherald.com/article/10971836",
+          "goldstein": -4.0,
+          "mentions": 1,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "160",
+          "title": "N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS - The Korea Herald",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.azernews.az/region/269018.html",
+          "goldstein": -2.0,
+          "mentions": 6,
+          "actor1": "NORTH KOREAN",
+          "actor2": "SOUTH KOREA",
+          "event_code": "111",
+          "title": "Pyongyang declares US and South Korea targets of its nuclear forces",
+          "days_ago": 5
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://www.koreaherald.com/article/10970853",
+          "goldstein": 7.0,
+          "mentions": 6,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "CHINESE",
+          "event_code": "046",
+          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
+          "days_ago": 0
+        },
+        {
+          "url": "https://lurer.com/article/767147/am",
+          "goldstein": 4.0,
+          "mentions": 10,
+          "actor1": "SOUTH KOREA",
+          "actor2": "CHINA",
+          "event_code": "027",
+          "title": "Lurer.com | Հարավային Կորեայի նախագահը Չինաստանին կոչ է արել նպաստել Կորեական թերակղզում խաղաղությանը",
+          "days_ago": 0
+        }
+      ],
       "USA_response": [
         {
           "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88226",
@@ -5259,29 +5343,6 @@
           "days_ago": 0
         }
       ],
-      "CHN_response": [
-        {
-          "url": "https://www.koreaherald.com/article/10970853",
-          "goldstein": 7.0,
-          "mentions": 6,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "CHINESE",
-          "event_code": "046",
-          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
-          "days_ago": 0
-        },
-        {
-          "url": "https://aa.com.tr/en/asia-pacific/south-koreas-lee-urges-china-s-xi-to-play-constructive-role-in-promoting-peace-on-korean-peninsula/4160750",
-          "goldstein": 4.0,
-          "mentions": 6,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "CHINESE",
-          "event_code": "027",
-          "title": "South Korea's Lee urges China’s Xi to play ‘constructive’ role in promoting peace on Korean peninsula",
-          "days_ago": 0
-        }
-      ],
-      "JPN_response": [],
       "PRK_response": [
         {
           "url": "https://www.lsm.lv/raksts/zinas/arzemes/12.12.2026-lsm-skaidro-vai-dienvidkoreja-uzlabo-attiecibas-ar-krieviju-un-kada-tam-ir-saistiba-ar-ukrainu-un-ziemelkoreju.a675753/",
@@ -5304,33 +5365,88 @@
           "days_ago": 7
         }
       ],
-      "PRK_threat": [
+      "RUS_threat": [],
+      "RUS_response": []
+    },
+    "military": {
+      "JPN_threat": [
         {
-          "url": "https://article.wn.com/view/2026/12/11/North_Korea_warns_US_South_against_challenging_its_nuclear_s/",
-          "goldstein": -4.4,
-          "mentions": 8,
-          "actor1": "NORTH KOREA",
+          "url": "https://www.elwatannews.com/news/details/8415637",
+          "goldstein": 1.9,
+          "mentions": 2,
+          "actor1": "JAPAN",
           "actor2": "SOUTH KOREA",
-          "event_code": "130",
-          "title": "502 Bad Gateway",
-          "days_ago": 5
+          "event_code": "042",
+          "title": "Just a moment...",
+          "days_ago": 4
+        }
+      ],
+      "JPN_response": [
+        {
+          "url": "https://www.elwatannews.com/news/details/8415637",
+          "goldstein": -9.0,
+          "mentions": 2,
+          "actor1": "SOUTH KOREA",
+          "actor2": "JAPAN",
+          "event_code": "180",
+          "title": "Just a moment...",
+          "days_ago": 4
         },
         {
-          "url": "https://www.azernews.az/region/269018.html",
-          "goldstein": -2.0,
-          "mentions": 6,
-          "actor1": "NORTH KOREAN",
-          "actor2": "SOUTH KOREA",
-          "event_code": "111",
-          "title": "Pyongyang declares US and South Korea targets of its nuclear forces",
+          "url": "https://www.gdnonline.com:443/Details/1415481",
+          "goldstein": -10.0,
+          "mentions": 5,
+          "actor1": "SEOUL",
+          "actor2": "JAPAN",
+          "event_code": "194",
+          "title": "World News: North Korea fires suspected ballistic missile, Japan's coast guard says",
+          "days_ago": 6
+        }
+      ],
+      "PRK_response": [
+        {
+          "url": "https://www.bordermail.com.au/story/9410764/nkorea-launches-projectile-towards-the-sea/",
+          "goldstein": 1.9,
+          "mentions": 8,
+          "actor1": "SOUTH KOREA",
+          "actor2": "NORTH KOREA",
+          "event_code": "042",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "http://www.massachusettssun.com/news/279496046/north-korea-steps-up-ballistic-missile-tests",
+          "goldstein": -10.0,
+          "mentions": 40,
+          "actor1": "SOUTH KOREA",
+          "actor2": "NORTH KOREA",
+          "event_code": "194",
+          "title": "North Korea steps up ballistic missile tests",
           "days_ago": 5
         }
       ],
-      "JPN_threat": [],
-      "RUS_response": [],
-      "RUS_threat": []
-    },
-    "military": {
+      "PRK_threat": [
+        {
+          "url": "https://www.thehindubusinessline.com/news/world/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says/article71821914.ece",
+          "goldstein": -10.0,
+          "mentions": 10,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "194",
+          "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says - The HinduBusinessLine",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.moz.de/nachrichten/politik/konflikt-in-asien-suedkorea-nordkorea-feuert-erneut-mutmassliche-rakete-ab-79863488.html",
+          "goldstein": -10.0,
+          "mentions": 8,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "194",
+          "title": "Konflikt in Asien: Südkorea: Nordkorea feuert erneut mutmaßliche Rakete ab | moz.de",
+          "days_ago": 0
+        }
+      ],
       "USA_threat": [
         {
           "url": "https://www.koreaherald.com/article/10969815",
@@ -5375,90 +5491,12 @@
           "days_ago": 0
         }
       ],
-      "PRK_threat": [
-        {
-          "url": "https://www.ksbw.com/article/north-korea-bolstering-nuclear-forces/74703562",
-          "goldstein": -10.0,
-          "mentions": 8,
-          "actor1": "NORTH KOREA",
-          "actor2": "SOUTH KOREA",
-          "event_code": "194",
-          "title": "North Korea to take steps toward bolstering its nuclear forces  - KSBW",
-          "days_ago": 1
-        },
-        {
-          "url": "https://www.marinecorpstimes.com/flashpoints/2017/08/28/south-korea-says-north-fires-ballistic-missile-over-japan/",
-          "goldstein": -2.0,
-          "mentions": 4,
-          "actor1": "NORTH KOREA",
-          "actor2": "SOUTH KOREAN",
-          "event_code": "111",
-          "title": null,
-          "days_ago": 2
-        }
-      ],
-      "PRK_response": [
-        {
-          "url": "http://www.massachusettssun.com/news/279496046/north-korea-steps-up-ballistic-missile-tests",
-          "goldstein": -10.0,
-          "mentions": 40,
-          "actor1": "SOUTH KOREA",
-          "actor2": "NORTH KOREA",
-          "event_code": "194",
-          "title": "North Korea steps up ballistic missile tests",
-          "days_ago": 5
-        },
-        {
-          "url": "https://www.wesh.com/article/north-korea-ballistic-missile-tests-2nd-consecutive-day/74660744",
-          "goldstein": -10.0,
-          "mentions": 20,
-          "actor1": "SOUTH KOREA",
-          "actor2": "NORTH KOREA",
-          "event_code": "194",
-          "title": "North Korea performs ballistic missile tests for 2nd consecutive day - WESH",
-          "days_ago": 6
-        }
-      ],
-      "JPN_threat": [
-        {
-          "url": "https://www.elwatannews.com/news/details/8415637",
-          "goldstein": 1.9,
-          "mentions": 2,
-          "actor1": "JAPAN",
-          "actor2": "SOUTH KOREA",
-          "event_code": "042",
-          "title": "Just a moment...",
-          "days_ago": 4
-        }
-      ],
-      "JPN_response": [
-        {
-          "url": "https://www.elwatannews.com/news/details/8415637",
-          "goldstein": -9.0,
-          "mentions": 2,
-          "actor1": "SOUTH KOREA",
-          "actor2": "JAPAN",
-          "event_code": "180",
-          "title": "Just a moment...",
-          "days_ago": 4
-        },
-        {
-          "url": "https://vecer.com/svet/severna-koreja-balisticne-rakete-izstrelitev-japonska-10502407",
-          "goldstein": -10.0,
-          "mentions": 6,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "JAPAN",
-          "event_code": "194",
-          "title": "Severna Koreja izstrelila več balističnih raket",
-          "days_ago": 6
-        }
-      ],
       "RUS_threat": [],
       "RUS_response": []
     },
     "supply": {
-      "JPN_threat": [],
-      "CHN_threat": [],
+      "CHN_response": [],
+      "USA_response": [],
       "USA_threat": [
         {
           "url": "https://www.edaily.co.kr/News/Read?newsId=03716246645676880&mediaCodeNo=257",
@@ -5471,8 +5509,8 @@
           "days_ago": 7
         }
       ],
-      "USA_response": [],
-      "CHN_response": []
+      "JPN_threat": [],
+      "CHN_threat": []
     }
   },
   "llm_top_articles": {
@@ -5511,14 +5549,14 @@
           "days_ago": 1
         },
         {
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293134&PAGE_CD=N0002&CMPT_CD=M0112",
-          "goldstein": 4.0,
+          "url": "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+          "goldstein": 6.0,
           "mentions": 10,
           "actor1": "한국",
           "actor2": "미국",
-          "event_code": "030",
-          "title": "한미 \"북 비핵화 변함없는 공동목표\" 다시 명시 - 오마이뉴스",
-          "days_ago": 6
+          "event_code": "060",
+          "title": "Samsung to spend up to $133 billion to expand US chipmaking operations- Moneycontrol.com",
+          "days_ago": 0
         }
       ],
       "USA_threat": [
@@ -5533,14 +5571,14 @@
           "days_ago": 1
         },
         {
-          "url": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/",
-          "goldstein": -4.4,
+          "url": "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+          "goldstein": 6.0,
           "mentions": 10,
           "actor1": "미국",
           "actor2": "한국",
-          "event_code": "130",
-          "title": "El régimen norcoreano amenazó a EEUU y Corea del Sur con “pagar un alto precio” si intentan socavar su programa nuclear - Infobae",
-          "days_ago": 5
+          "event_code": "060",
+          "title": "Samsung to spend up to $133 billion to expand US chipmaking operations- Moneycontrol.com",
+          "days_ago": 0
         }
       ],
       "PRK_response": [
@@ -5577,13 +5615,13 @@
           "days_ago": 0
         },
         {
-          "url": "https://www.koreaherald.com/article/10970853",
+          "url": "https://lurer.com/article/767147/am",
           "goldstein": 1.0,
-          "mentions": 6,
+          "mentions": 10,
           "actor1": "중국",
           "actor2": "한국",
           "event_code": "040",
-          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
+          "title": "Lurer.com | Հարավային Կորեայի նախագահը Չինաստանին կոչ է արել նպաստել Կորեական թերակղզում խաղաղությանը",
           "days_ago": 0
         }
       ],
@@ -5813,13 +5851,13 @@
           "days_ago": 0
         },
         {
-          "url": "https://www.koreaherald.com/article/10970853",
+          "url": "https://lurer.com/article/767147/am",
           "goldstein": 1.0,
-          "mentions": 6,
+          "mentions": 10,
           "actor1": "중국",
           "actor2": "한국",
           "event_code": "040",
-          "title": "Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi - The Korea Herald",
+          "title": "Lurer.com | Հարավային Կորեայի նախագահը Չինաստանին կոչ է արել նպաստել Կորեական թերակղզում խաղաղությանը",
           "days_ago": 0
         }
       ],
@@ -5859,14 +5897,14 @@
           "days_ago": 1
         },
         {
-          "url": "https://asianews.network/south-korean-president-lee-sees-nuclear-fuel-deal-with-us-within-reach/",
-          "goldstein": 4.0,
-          "mentions": 8,
+          "url": "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+          "goldstein": 6.0,
+          "mentions": 10,
           "actor1": "한국",
           "actor2": "미국",
-          "event_code": "030",
-          "title": "South Korean President Lee sees nuclear fuel deal with US within reach – Asia News Network",
-          "days_ago": 1
+          "event_code": "060",
+          "title": "Samsung to spend up to $133 billion to expand US chipmaking operations- Moneycontrol.com",
+          "days_ago": 0
         }
       ],
       "USA_threat": [
@@ -5881,52 +5919,22 @@
           "days_ago": 1
         },
         {
-          "url": "https://www.hani.co.kr/arti/international/international_general/1292249.html",
-          "goldstein": -5.0,
-          "mentions": 5,
+          "url": "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+          "goldstein": 6.0,
+          "mentions": 10,
           "actor1": "미국",
           "actor2": "한국",
-          "event_code": "100",
-          "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+          "event_code": "060",
+          "title": "Samsung to spend up to $133 billion to expand US chipmaking operations- Moneycontrol.com",
           "days_ago": 0
         }
       ]
     }
   },
   "commentary": {
-    "ko": "한국-미국 공급망 채널이 어제 대비 1.56 상승하여 긴장 쪽으로 움직였다. 삼성중공업의 미 해군 함정 수리 계약 체결 보도가 협력 신호를 보냈으나, 그보다 최근의 공급망 관련 보도들이 긴장을 높였다. 한국-미국 외교 채널은 어제 대비 0.69 하락하며 협력 쪽으로 향했다. 트럼프 전 대통령의 동맹국 주둔군 철수 위협 보도에도 불구하고, 한미 간 북한 비핵화 공동목표 재확인 보도들이 외교 수치를 낮췄다. 한국-북한 간에는 남측의 군사 조치와 북측의 미사일 발사 활동이 양방향 긴장을 높였다. 한국-중국 관계는 협력 신호가 나타났으며, 한국-일본·한국-러시아 관계는 오늘 새로운 증거가 부족하다.",
-    "en": "The Korea-US supply chain channel rose 1.56 points from yesterday, moving toward tension. While Samsung Heavy's US Navy ship repair contract signaled cooperation, more recent supply chain reports heightened tension. The Korea-US diplomatic channel declined 0.69 points, shifting toward cooperation. Despite reports of US troop withdrawal threats, Korean-US reaffirmations of joint denuclearization goals lowered diplomatic readings. Between Korea and North Korea, Seoul's military measures and Pyongyang's missile tests raised tensions in both directions. Korea-China relations showed cooperative signals. Korea-Japan and Korea-Russia relations lack new evidence today.",
+    "ko": "북한 -> 한국 군사 채널이 어제 대비 +4.88 상승하여 +5.95로 위급 수준에 도달했습니다. 최근 북한의 탄도미사일 시험 강화와 미확인 발사체 발사 보도가 긴장을 크게 높였습니다. 한국 -> 미국 공급망 채널은 어제 대비 +0.38 상승하여 -1.48을 기록했으며, 삼성전자의 미국 해군 함정 수리 계약과 미국 반도체 공장 확장 계획 보도가 협력을 보여주고 있습니다. 중국 -> 한국 외교 채널은 어제 대비 -0.44 하락하여 협력 방향으로 움직였고, 한국 -> 중국 외교 채널도 어제 대비 -0.87 하락했습니다. 한국-일본, 한국-러시아 관계는 오늘 새로운 증거가 없습니다.",
+    "en": "North Korea -> South Korea military channel surged +4.88 from yesterday to +5.95, reaching critical alert level, driven by reports of intensified ballistic missile tests and unidentified projectile launches. South Korea -> US supply chain channel rose +0.38 to -1.48, reflecting cooperation signals from Samsung Heavy's US Navy ship repair agreement and Samsung's chipmaking expansion plans in the US. China -> South Korea diplomatic channel declined -0.44 toward cooperation, while South Korea -> China diplomatic channel also fell -0.87. No new evidence recorded today for Korea-Japan and Korea-Russia relations.",
     "sources": [
-      {
-        "url": "https://www.koreaherald.com/article/10969815",
-        "title": "Samsung Heavy secures US Navy ship repair agreement - The Korea Herald",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
-      {
-        "url": "https://www.progressive-charlestown.com/2026/12/donald-trump-threatened-to-withdraw-us.html",
-        "title": "Donald Trump threatened to withdraw US troops from allied countries",
-        "actor1": "미국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/",
-        "title": "El régimen norcoreano amenazó a EEUU y Corea del Sur con “pagar un alto precio” si intentan socavar su programa nuclear - Infobae",
-        "actor1": "미국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293134&PAGE_CD=N0002&CMPT_CD=M0112",
-        "title": "한미 \"북 비핵화 변함없는 공동목표\" 다시 명시 - 오마이뉴스",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
-      {
-        "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
-        "title": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink - CNA",
-        "actor1": "한국",
-        "actor2": "북한"
-      },
       {
         "url": "http://www.massachusettssun.com/news/279496046/north-korea-steps-up-ballistic-missile-tests",
         "title": "North Korea steps up ballistic missile tests",
@@ -5940,38 +5948,32 @@
         "actor2": "한국"
       },
       {
+        "url": "https://www.koreaherald.com/article/10969815",
+        "title": "Samsung Heavy secures US Navy ship repair agreement - The Korea Herald",
+        "actor1": "한국",
+        "actor2": "미국"
+      },
+      {
+        "url": "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+        "title": "Samsung to spend up to $133 billion to expand US chipmaking operations- Moneycontrol.com",
+        "actor1": "한국",
+        "actor2": "미국"
+      },
+      {
         "url": "https://www.marinecorpstimes.com/flashpoints/2017/08/28/south-korea-says-north-fires-ballistic-missile-over-japan/",
         "title": "North Korea fires ballistic missile over Japan",
         "actor1": "일본",
         "actor2": "한국"
       },
       {
-        "url": "https://article.wn.com/view/2026/12/11/North_Korea_warns_US_South_against_challenging_its_nuclear_s/",
-        "title": "North Korea warns US_ South against challenging its nuclear status",
-        "actor1": "미국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.koreaherald.com/article/10965724",
-        "title": "S. Korea, US reaffirm denuclearization of N. Korea, bolster nuclear deterrence - The Korea Herald",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
-      {
-        "url": "https://www.koreaherald.com/article/10965065",
-        "title": "S. Korea, US reaffirm shared goal of denuclearizing N. Korea amid Pyongyang's nuclear push - The Korea Herald",
-        "actor1": "한국",
-        "actor2": "북한"
-      },
-      {
-        "url": "https://www.bursa.ro/cnbc-presedintele-sud-coreean-a-declarat-ca-sustine-discutiile-nucleare-cu-coreea-de-nord-si-reafirma-obiectivul-de-denuclearizare-81204164",
-        "title": "CNBC: Preşedintele sud-coreean a declarat că susţine discuţiile nucleare cu Coreea de Nord şi reafirmă obiectivul de denuclearizare",
+        "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
+        "title": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink - CNA",
         "actor1": "한국",
         "actor2": "북한"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-16T08:20:22.038578",
+    "generated_at": "2026-12-16T19:13:19.822032",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
