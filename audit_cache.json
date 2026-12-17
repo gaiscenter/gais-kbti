@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "prompt_version": 3,
-  "saved_at": "2026-12-17T17:21:36.166973",
+  "saved_at": "2026-12-17T21:29:15.691370",
   "entries": {
     "https://www.koreatimes.co.kr/business/companies/20261217/korea-stuck-in-self-driving-limbo-despite-eus-fsd-approval|100|neg": {
       "ok": false,
@@ -2619,6 +2619,62 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 존 볼턴 전 미국 국가안보보좌관의 개인적 견해와 분석을 담은 인터뷰이며, 한국 정부와 미국 정부 사이의 실제 행위나 사건(위협, 제재, 군사행동 등)을 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 트럼프 행정부의 한미동맥 접근 방식을 비판적으로 평가하고 있으며(\"모든 것이 돈\", \"부동산 거래로 봐\", \"큰 실수\"), 이는 GoldsteinScale -4."
+      }
+    },
+    "https://www.ixbt.com/news/2026/12/17/byvsego-inzenera-samsung-posadili-v-kitae-xotel-sdat-kitaicev-iuznokoreiskoi-razvedke-i-polucil-vosem-let-tiurmy.html|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Бывшего инженера Samsung посадили в Китае: хотел сдать китайцев южнокорейской разведке — и получил восемь лет тюрьмы",
+      "text_len": 2039,
+      "paragraph_1": "Бывший сотрудник Samsung Electronics и китайского производителя памяти CXMT\nполучил восемь лет тюрьмы в Китае по обвинению в шпионаже. Суд в городе Хэфэй\nтакже назначил ему штраф в размере 100 тысяч юаней (около $15 тысяч). Инженера\nзадержали ещё в декабре 2023 года, а теперь вынесли приговор — почти через три\nгода после ареста.",
+      "paragraph_2": "Мужчина, известный под фамилией Нам, около 20 лет проработал в Samsung, а в\n2016 году перешёл в CXMT. Позже он устроился в другую китайскую\nполупроводниковую компанию. По версии обвинения, Нам передавал представителю\nюжнокорейской разведки конфиденциальные сведения о CXMT, в том числе\nорганизационную структуру компании и список некоторых сотрудников.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 아니오 — 이 기사는 개인 엔지니어의 스파이 혐의 사건이며, 한국 정부와 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 공식 정책 대결 등)가 아니라 개인의 첩보 활동에 대한 중국의 사법 처벌을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국이 한국 엔지니어를 스파이 혐의로 체포·기소·투옥한 것으로, 명백히 갈등적/부정적 내용이며 부여된 코드와 일치합니다. 조건3"
+      }
+    },
+    "https://www.globaltimes.cn/page/202612/1376433.shtml|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Exclusive: Incheon ambassador eyes closer China-South Korea ties, proposes greater Yellow Sea economic connectivity - Global Times",
+      "text_len": 2500,
+      "paragraph_1": "Global Times reporter tracking China's space programs and cutting-edge science and technology projects.",
+      "paragraph_2": "Photo: Courtesy of Incheon Metropolitan City",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 인천 시의 국제관계대사의 개인적 제안과 비전에 관한 것으로, 한국 정부와 중국 정부 간의 공식적인 국가급 행위(외교성명, 협약, 군사행동, 공식 정책 선언 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 경제협력, 문화교류, 지역 간 연계 강화라는 명확하게 협력적이고 긍정적인 내용으로, GoldsteinScale +2.8의 긍정적 분류와 일치합니다."
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869658|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump’s ambitions worry Tokyo - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The US midterm elections last month have changed the political environment for US President Donald Trump, after Democrats won control of both chambers of Congress. They could make legislation, budget negotiations and congressional oversight more difficult for Trump, who might instead look to foreign policy to secure political wins. For Japan, this creates two major concerns: that Trump could prioritize a major bargain with China at the expense of clear support for Taiwan, and that he could pursue direct negotiations with North Korea without protecting Japan’s security interests.",
+      "paragraph_2": "Trump might seek a high-profile agreement with Chinese President Xi Jinping (習近平) covering trade, market access, critical minerals or supply chains. Such a deal would allow him to claim economic gains for the US and demonstrate that personal diplomacy can deliver results. His approach combines tariffs and pressure with a willingness to negotiate.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Trump의 대중국·대북한 외교 정책에 대한 일본의 우려를 다루고 있으며, 한국과 북한 간의 직접적인 군사행동, 위협, 충돌 등 국가 간 행위를 다루지 않고 있습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요. 조건3: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요. 최종: 아니오"
+      }
+    },
+    "https://time.com/article/2026/12/17/trump-xi-jinping-china-america-g20/|128|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump, Xi, and the Limits of Great Power Summits",
+      "text_len": 2500,
+      "paragraph_1": "Leaders of great powers should be able to communicate clearly with one another. President Donald Trump and President Xi Jinping of China have had enough opportunities to do so. This year alone, they have met four times, twice in China and twice in the United States.",
+      "paragraph_2": "But the two leaders have remarkably little to show for this flurry of summits. Their encounters have demonstrated, once again, that smiles and handshakes cannot on their own resolve the deep-seated differences between Washington and Beijing.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-중국 간의 \"부산 협정\" 이행 문제를 다루고 있으며, 한국과 한국-중국 간의 직접적인 국가급 행위(위협, 무력시위, 영공·영해 침범 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국이 \"부산 협정\"을 이행하지 않았다는 비판과 미중 관계의 근본적 차이를 강조하는 갈등적·부정적 내용으로, 부정적 코드와 일치합니다. 조건3: 해당 없음 — 조건"
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:19:56.600881",
+  "generated_at": "2026-12-17T21:28:56.406080",
   "query_date": "2026-12-17",
   "total_rows": 304,
   "dates": [
@@ -100,7 +100,7 @@
       -0.6667,
       -0.1808,
       3.2898,
-      0.8
+      -0.1167
     ],
     "PRK_response": [
       -0.2946,
@@ -265,7 +265,7 @@
       0.1875,
       0.1143,
       -1.3398,
-      1.4093
+      1.2063
     ],
     "USA_threat": [
       -1.271,
@@ -331,7 +331,7 @@
       -1.9555,
       -1.3241,
       -2.3292,
-      -0.9509
+      -1.1584
     ],
     "RUS_threat": [
       -0.9222,
@@ -401,14 +401,14 @@
     ]
   },
   "current": {
-    "PRK_threat": 0.8,
+    "PRK_threat": -0.1167,
     "PRK_response": -0.3886,
     "JPN_threat": -0.0667,
     "JPN_response": -0.9444,
     "CHN_threat": 1.3559,
-    "CHN_response": 1.4093,
+    "CHN_response": 1.2063,
     "USA_threat": -0.69,
-    "USA_response": -0.9509,
+    "USA_response": -1.1584,
     "RUS_threat": -0.4654,
     "RUS_response": -0.8148
   },
@@ -458,7 +458,7 @@
           -0.6667,
           -0.1808,
           3.2898,
-          0.8
+          -0.1167
         ],
         "PRK_response": [
           -0.2946,
@@ -623,7 +623,7 @@
           0.1875,
           0.1143,
           -1.3398,
-          1.4093
+          1.2063
         ],
         "USA_threat": [
           -1.271,
@@ -689,7 +689,7 @@
           -1.9555,
           -1.3241,
           -2.3292,
-          -0.9509
+          -1.1584
         ],
         "RUS_threat": [
           -0.9222,
@@ -759,14 +759,14 @@
         ]
       },
       "current": {
-        "PRK_threat": 0.8,
+        "PRK_threat": -0.1167,
         "PRK_response": -0.3886,
         "JPN_threat": -0.0667,
         "JPN_response": -0.9444,
         "CHN_threat": 1.3559,
-        "CHN_response": 1.4093,
+        "CHN_response": 1.2063,
         "USA_threat": -0.69,
-        "USA_response": -0.9509,
+        "USA_response": -1.1584,
         "RUS_threat": -0.4654,
         "RUS_response": -0.8148
       },
@@ -1146,7 +1146,7 @@
           -0.8564,
           1.4151,
           2.0408,
-          -2.0379
+          -1.7449
         ],
         "PRK_response": [
           -1.4274,
@@ -1278,7 +1278,7 @@
           -1.7609,
           -2.1872,
           -2.3276,
-          -0.4774
+          -0.1236
         ],
         "CHN_response": [
           -1.876,
@@ -1311,7 +1311,7 @@
           -0.6283,
           -2.676,
           -1.6059,
-          0.174
+          0.2764
         ],
         "USA_threat": [
           -2.5386,
@@ -1377,7 +1377,7 @@
           -2.3789,
           -2.3973,
           -2.6118,
-          -2.029
+          -2.0551
         ],
         "RUS_threat": [
           -1.259,
@@ -3537,7 +3537,7 @@
           0.0952,
           0.1524,
           0.6176,
-          0.3734
+          -0.4602
         ],
         "PRK_response": [
           -0.0178,
@@ -3702,7 +3702,7 @@
           -0.0244,
           -0.0123,
           -2.2909,
-          -1.2143
+          -1.3636
         ],
         "USA_threat": [
           -0.0279,
@@ -3838,12 +3838,12 @@
         ]
       },
       "current": {
-        "PRK_threat": 0.3734,
+        "PRK_threat": -0.4602,
         "PRK_response": -0.0211,
         "JPN_threat": -0.2833,
         "JPN_response": -0.5375,
         "CHN_threat": -0.6364,
-        "CHN_response": -1.2143,
+        "CHN_response": -1.3636,
         "USA_threat": -1.8913,
         "USA_response": -1.4474,
         "RUS_threat": -0.2273,
@@ -4526,9 +4526,9 @@
         ]
       },
       "carried_forward": {
+        "JPN_threat": true,
         "RUS_threat": true,
         "RUS_response": true,
-        "JPN_threat": true,
         "JPN_response": true
       }
     },
@@ -4880,8 +4880,8 @@
     "window_days": 30,
     "run_date": "2026-12-17",
     "events": {
-      "total_events_matched": 9403,
-      "total_mentions_matched": 37405,
+      "total_events_matched": 9410,
+      "total_mentions_matched": 37444,
       "military_events": 363,
       "military_mentions": 1839,
       "supply_events": 217,
@@ -4890,7 +4890,7 @@
       "diplomatic_mentions": 3539,
       "by_partner": {
         "PRK": {
-          "events_all": 2011,
+          "events_all": 2013,
           "events_military": 182,
           "events_supply": 7,
           "events_diplomatic": 145
@@ -4902,13 +4902,13 @@
           "events_diplomatic": 79
         },
         "CHN": {
-          "events_all": 2596,
+          "events_all": 2598,
           "events_military": 4,
           "events_supply": 68,
           "events_diplomatic": 418
         },
         "USA": {
-          "events_all": 2464,
+          "events_all": 2467,
           "events_military": 36,
           "events_supply": 76,
           "events_diplomatic": 196
@@ -4934,149 +4934,151 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-17",
-      "checked": 168,
-      "flagged": 127,
+      "checked": 170,
+      "flagged": 129,
       "flagged_urls": [
-        "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-        "https://naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
-        "https://www.hani.co.kr/arti/opinion/because/1292483.html",
-        "https://now.uiowa.edu/news/2026/12/artistic-tradition-helps-ui-professor-alumna-find-her-roots",
-        "https://article.wn.com/view/2026/12/17/China_jails_South_Korean_chip_engineer_for_eight_years_on_es/",
-        "https://www.nspna.com/news/?mode=view&newsid=841178",
-        "https://www.independent.co.uk/news/world/americas/us-politics/trump-us-troop-withdrawal-nato-europe-b3099923.html",
-        "https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/",
-        "https://dailytimes.com.pk/1594101/japan-reports-fresh-north-korean-missile-launch/",
-        "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
-        "https://www.bordermail.com.au/story/9410764/nkorea-launches-projectile-towards-the-sea/",
-        "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit",
-        "http://www.goskagit.com/news/world/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html",
-        "https://www.segye.com:443/newsView/20261211509308",
-        "https://www.lrt.lt/naujienos/pasaulyje/6/3147075/kim-jong-unas-ragina-plesti-siaures-korejos-ginklu-gamybos-pajegumus",
-        "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-        "https://www.theepochtimes.com/us/trump-set-to-sign-trade-deal-with-vietnam-at-g20-6136387",
-        "https://www.chvnradio.com/articles/russia-appeals-court-adjourns-until-december-17-in-missionary-park-tae-yeon-case",
-        "https://lb.ua/world/2026/12/10/787323_kndr_vipustila_kilka.html",
-        "http://www.idahopress.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_f5d2d1d4-ca32-5ede-bda8-e29718f3a75c.html",
-        "https://www.koreaherald.com/article/10966419",
-        "https://www.etoday.co.kr/news/view/2662016",
-        "https://isp.netscape.com:443/news/world/story/0001/20261210/08f76b191dc72a9a1fd33fee04b91cbd",
-        "https://www.saratogian.com/2024/09/20/south-korean-adoptions-fraud/",
-        "https://www.koreaherald.com/article/10972910",
-        "https://vz.ru/news/2026/12/10/1487079.html",
-        "https://www.newsweek.com/mark-carney-details-g20-wins-doesnt-mention-trump-12829836",
-        "https://www.bursa.ro/cnbc-presedintele-sud-coreean-a-declarat-ca-sustine-discutiile-nucleare-cu-coreea-de-nord-si-reafirma-obiectivul-de-denuclearizare-81204164",
-        "https://www.freshplaza.com/north-america/article/9903613/grapes-become-south-korea-s-first-fresh-crop-to-reach-us-100-million-in-exports/",
-        "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/",
-        "https://www.nippon.com/en/articles/-/58841",
-        "https://www.asiaone.com/world/north-korea-fires-ballistic-missiles-sea-second-straight-day",
-        "https://www.koreatimes.co.kr/lifestyle/travel-food/20261217/inside-dilkusha-real-life-mansion-behind-tvns-100-days-of-deception",
-        "https://www.prokerala.com/news/articles/a1847196.html",
-        "https://www.hurriyetdailynews.com/trump-kim-both-feel-the-need-to-meet-again-230538",
-        "https://www.etoday.co.kr/news/view/2662166",
-        "https://www.business-standard.com/world-news/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-126121300143_1.html",
-        "https://www.gazetadopovo.com.br/economia/sk-hynix-planeja-primeira-fabrica-no-japao-coreia-do-sul-lanca-tres-servicos-gratuitos-de-ia/",
-        "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
-        "https://www.wnp.pl/rynki/korea-pld-wojsko-korea-pln-wystrzelila-kilka-pociskow-balistycznych-krotkiego-zasiegu,1130456.html",
-        "https://english.aawsat.com/world/5351196-nkorea-fires-short-range-ballistic-missiles-2nd-straight-day",
-        "http://www.vietnamtribune.com/news/279508088/samsung-lifts-texas-chip-spending-to-usd133-billion-from-usd37-billion",
-        "https://theshillongtimes.com/2026/12/17/south-korea-says-north-korea-launched-projectile-toward-the-sea/",
-        "https://www.freemalaysiatoday.com/category/business/2026/12/17/samsung-hikes-investment-in-us-chipmaking-to-us-133bil",
-        "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
-        "https://www.hani.co.kr/arti/english_edition/e_national/1291347.html",
-        "https://news.mail.ru/politics/73446853/",
-        "https://sana.sy/en/economic/2367398/",
-        "https://www.focus-news.net/novini/mejdunarodni/Kitai-osudi-bivsh-inzhener-na-Samsung-na-osem-godini-zatvor-za-shpionazh-3073520",
-        "https://www.pressian.com/pages/articles/2026121215082536830",
-        "https://www.insight.co.kr/news/586574",
-        "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/",
-        "https://www.koreaherald.com/article/10971128",
-        "https://charter97.org/ru/news/2026/12/12/708690/",
-        "https://www.koreatimes.co.kr/southkorea/defense/20261217/korea-us-defense-chiefs-make-no-headway-on-opcon",
-        "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn",
-        "https://www.sfin.ro/armele-nucleare-ale-coreei-de-nord/",
-        "https://www.hellenicshippingnews.com/us-set-to-import-steel-at-pre-tariff-levels-in-2027/",
-        "https://ekonomi.republika.co.id/berita/tq63xm475/wamenperin-lirik-ieucepa-dan-fta-eurasia-untuk-ekspor-mobil-nasional",
-        "https://theasian.asia/archives/205813",
-        "https://www.globaltimes.cn/page/202612/1376433.shtml",
-        "https://www.rtvslo.si/svet/severna-koreja-po-navedbah-seula-izstrelila-vec-balisticnih-raket/802837",
-        "https://www.telugupeople.com/news/news.asp?newsId=109887",
-        "https://www.etoday.co.kr/news/view/2662349",
-        "https://english.hani.co.kr/arti/english_edition/e_international/781812.html",
-        "https://asianews.network/north-korean-leader-kim-jong-un-talks-economy-not-missiles-ahead-of-trump-xi-meeting/",
-        "https://www.fnnews.com/news/202612131819334955",
-        "https://www.insight.co.kr/news/586117",
-        "https://www.brandonsun.com/world/2026/12/16/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea-3",
-        "https://telecomlead.com/semiconductor/samsung-texas-chip-investment-133-billion-tsmc-ai-semiconductors-129156",
-        "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-        "https://mobile.naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
-        "https://www.etoday.co.kr/news/view/2660468",
-        "https://www.segye.com:443/newsView/20261211503258",
-        "https://www.koreatimes.co.kr/opinion/columns/columnists/chuninbum/20261217/wartime-opcon-be-careful-what-we-wish-for",
-        "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
-        "https://www.koreaherald.com/article/10970850",
-        "https://www.ibtimes.co.uk/kim-jong-un-opens-sinuiju-shopping-mall-food-factory-1839304",
-        "https://www.therecord.com/news/world/asia/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea/article_96d59afe-e852-5126-a724-ac2700d1f920.html",
-        "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm",
         "https://jp.ibtimes.com/his-partners-korean-air-tap-expanded-incheon-network-105489",
-        "https://www.military.com/topics/missiles",
-        "https://honestreporting.com/who-are-black-anti-israel-voices-really-talking-to/",
-        "https://www.koreaherald.com/article/10965138",
-        "https://www.newsway.co.kr/news/view?ud=2026121615101821296",
-        "https://www.progressive-charlestown.com/2026/12/donald-trump-threatened-to-withdraw-us.html",
-        "https://www.bnnbloomberg.ca/business/international/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
-        "https://slguardian.org/us-and-south-korea-reaffirm-north-korea-denuclearisation-goal-amid-missile-tests/",
-        "https://www.glassrpske.com/lat/novosti/svijet/kim-dzong-un-fabrika-oruzja-severna-koreja-naoruzanje-balisticke-rakete-nuklearni-program-vojne-aktivnosti/667087",
-        "https://drimble.nl/economie/analyse/108936664/aziatische-chipfabrikanten-presenteren-groeiplannen-in-texas.html",
-        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514131",
-        "https://www.gdnonline.com:443/Details/1415481",
-        "https://www.prokerala.com/news/articles/a1847804.html",
-        "https://www.globaltimes.cn/page/202612/1376278.shtml",
-        "https://www.koreaherald.com/article/10972249",
-        "https://www.viva.co.id/otomotif/1951031-mobil-buatan-indonesia-tembus-amerika-dan-jepang-ini-model-yang-diekspor",
-        "https://www.mining.com/press-release/?id=6b23d4b4d57b579955751734",
-        "https://www.hankookilbo.com/news/article/A2026121709480005479",
-        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514119",
-        "http://inews24.com/view/2038640",
-        "https://www.voakorea.com/a/iaea-grossi-north-korea-nuclear-arsenal/8233351.html",
-        "https://newsway.co.kr/news/view?ud=2026121514262064434",
-        "https://www.artforum.com/news/chinese-exchange-programs-in-doubt-gwangju-fallout-1234765883/",
-        "https://world.kbs.co.kr/service/news_view.htm?lang=a&Seq_Code=88682",
-        "https://news.mail.ru/politics/73500614/",
-        "https://www.eurasiareview.com/15122026-trump-pitches-us-oil-exports-to-china-at-g20-as-xi-warns-against-protectionism/",
-        "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-        "https://www.digi24.ro/stiri/externe/mapamond/acordul-secret-dintre-putin-si-kim-jong-un-ce-ascunde-schimbul-de-informatii-clasificate-si-care-sunt-mizele-dincolo-de-razboi-4082331",
-        "https://www.freshplaza.com/north-america/article/9903609/chinese-mandarin-prices-hit-record-low-in-vietnam-as-imports-surge/",
-        "https://www.mirror.co.uk/news/world-news/north-korea-launches-projectile-after-37982597",
-        "https://www.koreatimes.co.kr/business/companies/20261217/korean-air-takes-off-as-integrated-airline",
-        "https://www.aaj.tv/news/30530717/south-korean-chip-engineer-jailed-for-8-years-in-china-on-espionage-charges",
-        "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1",
-        "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
-        "https://www.etnews.com/20261215000133",
-        "https://www.2news.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_6a75a768-198f-5d2b-a544-0fc3fbf76b53.html",
-        "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
-        "https://www.kyivpost.com/post/92972",
-        "https://www.openpr.com/news/4718633/palm-free-indulgent-spreads-market-to-reach-usd-537-2-million",
-        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514009",
         "https://www.koreaherald.com/article/10972309",
-        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295241&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
-        "https://www.koreaherald.com/article/10972128",
-        "https://vecer.com/svet/severna-koreja-balisticne-rakete-izstrelitev-japonska-10502407",
-        "https://www.koreaherald.com/article/10968917",
+        "https://www.independent.co.uk/news/world/americas/us-politics/trump-us-troop-withdrawal-nato-europe-b3099923.html",
+        "https://ekonomi.republika.co.id/berita/tq63xm475/wamenperin-lirik-ieucepa-dan-fta-eurasia-untuk-ekspor-mobil-nasional",
+        "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm",
+        "https://dailytimes.com.pk/1594101/japan-reports-fresh-north-korean-missile-launch/",
+        "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1",
+        "https://www.business-standard.com/world-news/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-126121300143_1.html",
+        "https://www.asiaone.com/world/north-korea-fires-ballistic-missiles-sea-second-straight-day",
+        "https://english.hani.co.kr/arti/english_edition/e_international/781812.html",
         "https://greentechlead.com/power/global-coal-demand-2026-india-growth-coal-prices-2031-57132",
-        "https://www.koreaherald.com/article/10967493"
+        "https://www.etnews.com/20261215000133",
+        "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869658",
+        "https://www.globaltimes.cn/page/202612/1376278.shtml",
+        "https://www.lrt.lt/naujienos/pasaulyje/6/3147075/kim-jong-unas-ragina-plesti-siaures-korejos-ginklu-gamybos-pajegumus",
+        "https://now.uiowa.edu/news/2026/12/artistic-tradition-helps-ui-professor-alumna-find-her-roots",
+        "https://theasian.asia/archives/205813",
+        "http://www.idahopress.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_f5d2d1d4-ca32-5ede-bda8-e29718f3a75c.html",
+        "https://sana.sy/en/economic/2367398/",
+        "https://www.gdnonline.com:443/Details/1415481",
+        "https://mobile.naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
+        "https://www.koreaherald.com/article/10966419",
+        "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
+        "https://article.wn.com/view/2026/12/17/China_jails_South_Korean_chip_engineer_for_eight_years_on_es/",
+        "https://www.sfin.ro/armele-nucleare-ale-coreei-de-nord/",
+        "https://www.mirror.co.uk/news/world-news/north-korea-launches-projectile-after-37982597",
+        "https://honestreporting.com/who-are-black-anti-israel-voices-really-talking-to/",
+        "https://www.voakorea.com/a/iaea-grossi-north-korea-nuclear-arsenal/8233351.html",
+        "https://www.hankookilbo.com/news/article/A2026121709480005479",
+        "https://www.saratogian.com/2024/09/20/south-korean-adoptions-fraud/",
+        "https://www.kyivpost.com/post/92972",
+        "https://www.hani.co.kr/arti/english_edition/e_national/1291347.html",
+        "https://www.freshplaza.com/north-america/article/9903613/grapes-become-south-korea-s-first-fresh-crop-to-reach-us-100-million-in-exports/",
+        "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
+        "https://www.aaj.tv/news/30530717/south-korean-chip-engineer-jailed-for-8-years-in-china-on-espionage-charges",
+        "https://www.koreaherald.com/article/10971128",
+        "https://www.koreaherald.com/article/10972249",
+        "https://theshillongtimes.com/2026/12/17/south-korea-says-north-korea-launched-projectile-toward-the-sea/",
+        "https://www.ixbt.com/news/2026/12/17/byvsego-inzenera-samsung-posadili-v-kitae-xotel-sdat-kitaicev-iuznokoreiskoi-razvedke-i-polucil-vosem-let-tiurmy.html",
+        "https://www.koreaherald.com/article/10968917",
+        "https://www.koreaherald.com/article/10970850",
+        "https://www.chvnradio.com/articles/russia-appeals-court-adjourns-until-december-17-in-missionary-park-tae-yeon-case",
+        "https://www.newsway.co.kr/news/view?ud=2026121615101821296",
+        "https://www.2news.com/news/world/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/article_6a75a768-198f-5d2b-a544-0fc3fbf76b53.html",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/17/samsung-hikes-investment-in-us-chipmaking-to-us-133bil",
+        "https://www.pressian.com/pages/articles/2026121215082536830",
+        "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-norcoreano-amenazo-a-eeuu-y-corea-del-sur-con-pagar-un-alto-precio-si-intentan-socavar-el-programa-nuclear-de-pyongyang/",
+        "https://telecomlead.com/semiconductor/samsung-texas-chip-investment-133-billion-tsmc-ai-semiconductors-129156",
+        "https://www.hani.co.kr/arti/opinion/because/1292483.html",
+        "http://www.vietnamtribune.com/news/279508088/samsung-lifts-texas-chip-spending-to-usd133-billion-from-usd37-billion",
+        "https://www.insight.co.kr/news/586117",
+        "https://www.gazetadopovo.com.br/economia/sk-hynix-planeja-primeira-fabrica-no-japao-coreia-do-sul-lanca-tres-servicos-gratuitos-de-ia/",
+        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514131",
+        "https://vz.ru/news/2026/12/10/1487079.html",
+        "https://www.fnnews.com/news/202612131819334955",
+        "https://www.etoday.co.kr/news/view/2662349",
+        "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn",
+        "https://www.digi24.ro/stiri/externe/mapamond/acordul-secret-dintre-putin-si-kim-jong-un-ce-ascunde-schimbul-de-informatii-clasificate-si-care-sunt-mizele-dincolo-de-razboi-4082331",
+        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514119",
+        "https://world.kbs.co.kr/service/news_view.htm?lang=a&Seq_Code=88682",
+        "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
+        "https://www.military.com/topics/missiles",
+        "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
+        "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+        "https://www.bnnbloomberg.ca/business/international/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
+        "https://www.progressive-charlestown.com/2026/12/donald-trump-threatened-to-withdraw-us.html",
+        "https://www.segye.com:443/newsView/20261211503258",
+        "https://www.focus-news.net/novini/mejdunarodni/Kitai-osudi-bivsh-inzhener-na-Samsung-na-osem-godini-zatvor-za-shpionazh-3073520",
+        "https://www.mining.com/press-release/?id=6b23d4b4d57b579955751734",
+        "http://inews24.com/view/2038640",
+        "https://www.brandonsun.com/world/2026/12/16/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea-3",
+        "https://www.koreaherald.com/article/10965138",
+        "https://www.viva.co.id/otomotif/1951031-mobil-buatan-indonesia-tembus-amerika-dan-jepang-ini-model-yang-diekspor",
+        "https://www.koreaherald.com/article/10967493",
+        "https://www.koreatimes.co.kr/business/companies/20261217/korean-air-takes-off-as-integrated-airline",
+        "https://naharnet.com/stories/en/324337-north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
+        "https://www.insight.co.kr/news/586574",
+        "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit",
+        "https://www.glassrpske.com/lat/novosti/svijet/kim-dzong-un-fabrika-oruzja-severna-koreja-naoruzanje-balisticke-rakete-nuklearni-program-vojne-aktivnosti/667087",
+        "https://www.bursa.ro/cnbc-presedintele-sud-coreean-a-declarat-ca-sustine-discutiile-nucleare-cu-coreea-de-nord-si-reafirma-obiectivul-de-denuclearizare-81204164",
+        "https://www.hurriyetdailynews.com/trump-kim-both-feel-the-need-to-meet-again-230538",
+        "https://www.openpr.com/news/4718633/palm-free-indulgent-spreads-market-to-reach-usd-537-2-million",
+        "https://www.theepochtimes.com/us/trump-set-to-sign-trade-deal-with-vietnam-at-g20-6136387",
+        "https://www.newsweek.com/mark-carney-details-g20-wins-doesnt-mention-trump-12829836",
+        "https://charter97.org/ru/news/2026/12/12/708690/",
+        "https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/",
+        "https://www.wnp.pl/rynki/korea-pld-wojsko-korea-pln-wystrzelila-kilka-pociskow-balistycznych-krotkiego-zasiegu,1130456.html",
+        "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
+        "https://www.koreaherald.com/article/10972910",
+        "https://vecer.com/svet/severna-koreja-balisticne-rakete-izstrelitev-japonska-10502407",
+        "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
+        "https://www.telugupeople.com/news/news.asp?newsId=109887",
+        "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
+        "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+        "http://www.goskagit.com/news/world/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html",
+        "https://www.etoday.co.kr/news/view/2660468",
+        "https://www.globaltimes.cn/page/202612/1376433.shtml",
+        "https://www.nspna.com/news/?mode=view&newsid=841178",
+        "https://time.com/article/2026/12/17/trump-xi-jinping-china-america-g20/",
+        "https://www.artforum.com/news/chinese-exchange-programs-in-doubt-gwangju-fallout-1234765883/",
+        "https://drimble.nl/economie/analyse/108936664/aziatische-chipfabrikanten-presenteren-groeiplannen-in-texas.html",
+        "https://news.mail.ru/politics/73500614/",
+        "https://slguardian.org/us-and-south-korea-reaffirm-north-korea-denuclearisation-goal-amid-missile-tests/",
+        "https://english.aawsat.com/world/5351196-nkorea-fires-short-range-ballistic-missiles-2nd-straight-day",
+        "https://www.eurasiareview.com/15122026-trump-pitches-us-oil-exports-to-china-at-g20-as-xi-warns-against-protectionism/",
+        "https://isp.netscape.com:443/news/world/story/0001/20261210/08f76b191dc72a9a1fd33fee04b91cbd",
+        "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/",
+        "https://asianews.network/north-korean-leader-kim-jong-un-talks-economy-not-missiles-ahead-of-trump-xi-meeting/",
+        "https://www.segye.com:443/newsView/20261211509308",
+        "https://www.prokerala.com/news/articles/a1847804.html",
+        "https://newsway.co.kr/news/view?ud=2026121514262064434",
+        "https://www.freshplaza.com/north-america/article/9903609/chinese-mandarin-prices-hit-record-low-in-vietnam-as-imports-surge/",
+        "https://www.ibtimes.co.uk/kim-jong-un-opens-sinuiju-shopping-mall-food-factory-1839304",
+        "https://www.koreatimes.co.kr/opinion/columns/columnists/chuninbum/20261217/wartime-opcon-be-careful-what-we-wish-for",
+        "https://news.mail.ru/politics/73446853/",
+        "https://www.therecord.com/news/world/asia/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea/article_96d59afe-e852-5126-a724-ac2700d1f920.html",
+        "https://www.hellenicshippingnews.com/us-set-to-import-steel-at-pre-tariff-levels-in-2027/",
+        "https://www.etoday.co.kr/news/view/2662166",
+        "https://www.prokerala.com/news/articles/a1847196.html",
+        "https://www.koreaherald.com/article/10972128",
+        "https://www.etoday.co.kr/news/view/2662016",
+        "https://www.rtvslo.si/svet/severna-koreja-po-navedbah-seula-izstrelila-vec-balisticnih-raket/802837",
+        "https://www.bordermail.com.au/story/9410764/nkorea-launches-projectile-towards-the-sea/",
+        "https://www.koreatimes.co.kr/southkorea/defense/20261217/korea-us-defense-chiefs-make-no-headway-on-opcon",
+        "https://www.ilyo.co.kr/?ac=article_view&entry_id=514009",
+        "https://www.koreatimes.co.kr/lifestyle/travel-food/20261217/inside-dilkusha-real-life-mansion-behind-tvns-100-days-of-deception",
+        "https://www.nippon.com/en/articles/-/58841",
+        "https://lb.ua/world/2026/12/10/787323_kndr_vipustila_kilka.html"
       ],
       "corrections_applied": 32,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 29,
+      "api_calls": 4,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 55299,
-        "output_tokens": 6390,
+        "input_tokens": 8149,
+        "output_tokens": 1006,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 134,
+      "cache_hits": 160,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.JPN_response",
@@ -5105,6 +5107,155 @@
   },
   "note": "KBTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
+    "overall": {
+      "CHN_response": [
+        {
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says",
+          "goldstein": -10.0,
+          "mentions": 8,
+          "actor1": "SEOUL",
+          "actor2": "CHINA",
+          "event_code": "190",
+          "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Internazionale",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295241&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
+          "goldstein": 3.0,
+          "mentions": 4,
+          "actor1": "SOUTH KOREA",
+          "actor2": "CHINA",
+          "event_code": "020",
+          "title": "\"호남 반도체, 기업·정부가 좌우... 통합시는 맹목 추종\" - 오마이뉴스",
+          "days_ago": 0
+        }
+      ],
+      "USA_response": [
+        {
+          "url": "https://www.singletonargus.com.au/story/9411018/south-korea-entry-rules-what-australians-need-before-arrival/",
+          "goldstein": 3.0,
+          "mentions": 12,
+          "actor1": "SOUTH KOREA",
+          "actor2": "GOOGLE",
+          "event_code": "020",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://veja.abril.com.br/mundo/kim-jong-un-ordena-aumento-da-producao-de-armas-na-coreia-do-norte-ao-visitar-fabrica/",
+          "goldstein": 3.4,
+          "mentions": 8,
+          "actor1": "SEOUL",
+          "actor2": "WASHINGTON",
+          "event_code": "051",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "PRK_threat": [
+        {
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295241&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
+          "goldstein": 3.4,
+          "mentions": 6,
+          "actor1": "HONAM",
+          "actor2": "GWANGJU",
+          "event_code": "051",
+          "title": "\"호남 반도체, 기업·정부가 좌우... 통합시는 맹목 추종\" - 오마이뉴스",
+          "days_ago": 0
+        },
+        {
+          "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/QVS6MMIOVVEZLE5JIDUXDQ6ZKM/",
+          "goldstein": -10.0,
+          "mentions": 2,
+          "actor1": "NORTH KOREA",
+          "actor2": "SOUTH KOREA",
+          "event_code": "193",
+          "title": "北, 이달에만 탄도미사일 세 차례 발사… 관영매체는 침묵 - 조선비즈",
+          "days_ago": 0
+        }
+      ],
+      "CHN_threat": [
+        {
+          "url": "https://www.dagospia.com/cronache/tribunale-cinese-condannato-8-anni-carcere-tecnico-sudcoreano-accusato-497576",
+          "goldstein": -5.0,
+          "mentions": 10,
+          "actor1": "CHINESE",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "173",
+          "title": "Un tribunale cinese ha condannato a 8 anni di carcere un tecnico sudcoreano accusato di spionaggio",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.tanjug.rs/svet/hronika/307198/kina-osudila-bivseg-samsungovog-inzenjera-na-osam-godina-zatvora-zbog-spijunaze/vest",
+          "goldstein": -5.0,
+          "mentions": 4,
+          "actor1": "SHANGHAI",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "173",
+          "title": "Kina osudila bivÅ¡eg Samsungovog inÅ¾enjera na osam godina zatvora zbog Å¡pijunaÅ¾e",
+          "days_ago": 0
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "https://wccftech.com/msi-mpg-oled-322urdx36-penta-tandem-qd-oled-4k-360hz-1080p-680hz/",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "UNITED STATES",
+          "actor2": "SAMSUNG",
+          "event_code": "090",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.prokerala.com/news/articles/a1850073.html",
+          "goldstein": 4.0,
+          "mentions": 4,
+          "actor1": "UNITED STATES",
+          "actor2": "SOUTH KOREA",
+          "event_code": "036",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "JPN_response": [],
+      "JPN_threat": [
+        {
+          "url": "https://www.koreaherald.com/article/10972902",
+          "goldstein": 0.4,
+          "mentions": 6,
+          "actor1": "JAPAN",
+          "actor2": "SOUTH KOREA",
+          "event_code": "013",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "PRK_response": [
+        {
+          "url": "https://www.dailymaverick.co.za/article/2026-12-17-china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says/",
+          "goldstein": 3.4,
+          "mentions": 2,
+          "actor1": "SOUTH KOREA",
+          "actor2": "NORTH KOREA",
+          "event_code": "051",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://sana.sy/en/international/2369318/",
+          "goldstein": 0.0,
+          "mentions": 3,
+          "actor1": "SOUTH KOREA",
+          "actor2": "NORTH KOREA",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "RUS_threat": [],
+      "RUS_response": []
+    },
     "military": {
       "JPN_threat": [
         {
@@ -5219,156 +5370,8 @@
         }
       ]
     },
-    "overall": {
-      "USA_threat": [
-        {
-          "url": "https://wccftech.com/msi-mpg-oled-322urdx36-penta-tandem-qd-oled-4k-360hz-1080p-680hz/",
-          "goldstein": -2.0,
-          "mentions": 10,
-          "actor1": "UNITED STATES",
-          "actor2": "SAMSUNG",
-          "event_code": "090",
-          "title": null,
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.prokerala.com/news/articles/a1850073.html",
-          "goldstein": 4.0,
-          "mentions": 4,
-          "actor1": "UNITED STATES",
-          "actor2": "SOUTH KOREA",
-          "event_code": "036",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.dagospia.com/cronache/tribunale-cinese-condannato-8-anni-carcere-tecnico-sudcoreano-accusato-497576",
-          "goldstein": -5.0,
-          "mentions": 10,
-          "actor1": "CHINESE",
-          "actor2": "SOUTH KOREAN",
-          "event_code": "173",
-          "title": "Un tribunale cinese ha condannato a 8 anni di carcere un tecnico sudcoreano accusato di spionaggio",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.tanjug.rs/svet/hronika/307198/kina-osudila-bivseg-samsungovog-inzenjera-na-osam-godina-zatvora-zbog-spijunaze/vest",
-          "goldstein": -5.0,
-          "mentions": 4,
-          "actor1": "SHANGHAI",
-          "actor2": "SOUTH KOREAN",
-          "event_code": "173",
-          "title": "Kina osudila bivÅ¡eg Samsungovog inÅ¾enjera na osam godina zatvora zbog Å¡pijunaÅ¾e",
-          "days_ago": 0
-        }
-      ],
-      "CHN_response": [
-        {
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says",
-          "goldstein": -10.0,
-          "mentions": 8,
-          "actor1": "SEOUL",
-          "actor2": "CHINA",
-          "event_code": "190",
-          "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Internazionale",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.dagospia.com/cronache/tribunale-cinese-condannato-8-anni-carcere-tecnico-sudcoreano-accusato-497576",
-          "goldstein": -2.0,
-          "mentions": 6,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "CHINESE",
-          "event_code": "111",
-          "title": "Un tribunale cinese ha condannato a 8 anni di carcere un tecnico sudcoreano accusato di spionaggio",
-          "days_ago": 0
-        }
-      ],
-      "USA_response": [
-        {
-          "url": "https://veja.abril.com.br/mundo/kim-jong-un-ordena-aumento-da-producao-de-armas-na-coreia-do-norte-ao-visitar-fabrica/",
-          "goldstein": 3.4,
-          "mentions": 8,
-          "actor1": "SEOUL",
-          "actor2": "WASHINGTON",
-          "event_code": "051",
-          "title": null,
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.prokerala.com/news/articles/a1850073.html",
-          "goldstein": 4.0,
-          "mentions": 4,
-          "actor1": "SOUTH KOREA",
-          "actor2": "UNITED STATES",
-          "event_code": "036",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "PRK_threat": [
-        {
-          "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/QVS6MMIOVVEZLE5JIDUXDQ6ZKM/",
-          "goldstein": -10.0,
-          "mentions": 2,
-          "actor1": "NORTH KOREA",
-          "actor2": "SOUTH KOREA",
-          "event_code": "193",
-          "title": "北, 이달에만 탄도미사일 세 차례 발사… 관영매체는 침묵 - 조선비즈",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.koreaherald.com/article/10972219",
-          "goldstein": -2.0,
-          "mentions": 4,
-          "actor1": "N. KOREA",
-          "actor2": "SOUTH KOREA",
-          "event_code": "090",
-          "title": "N. Korea's Kim inspects munitions factory on day of missile launch - The Korea Herald",
-          "days_ago": 0
-        }
-      ],
-      "JPN_response": [],
-      "JPN_threat": [
-        {
-          "url": "https://www.koreaherald.com/article/10972902",
-          "goldstein": 0.4,
-          "mentions": 6,
-          "actor1": "JAPAN",
-          "actor2": "SOUTH KOREA",
-          "event_code": "013",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "PRK_response": [
-        {
-          "url": "https://www.dailymaverick.co.za/article/2026-12-17-china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says/",
-          "goldstein": 3.4,
-          "mentions": 2,
-          "actor1": "SOUTH KOREA",
-          "actor2": "NORTH KOREA",
-          "event_code": "051",
-          "title": null,
-          "days_ago": 0
-        },
-        {
-          "url": "https://sana.sy/en/international/2369318/",
-          "goldstein": 0.0,
-          "mentions": 3,
-          "actor1": "SOUTH KOREA",
-          "actor2": "NORTH KOREA",
-          "event_code": "010",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "RUS_threat": [],
-      "RUS_response": []
-    },
     "diplomatic": {
+      "JPN_threat": [],
       "USA_threat": [
         {
           "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88226",
@@ -5387,7 +5390,7 @@
           "actor1": "WASHINGTON",
           "actor2": "SOUTH KOREAN",
           "event_code": "043",
-          "title": "Just a moment...",
+          "title": null,
           "days_ago": 0
         }
       ],
@@ -5415,6 +5418,16 @@
       ],
       "PRK_threat": [
         {
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295241&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
+          "goldstein": 3.4,
+          "mentions": 6,
+          "actor1": "HONAM",
+          "actor2": "GWANGJU",
+          "event_code": "051",
+          "title": "\"호남 반도체, 기업·정부가 좌우... 통합시는 맹목 추종\" - 오마이뉴스",
+          "days_ago": 0
+        },
+        {
           "url": "https://www.koreaherald.com/article/10971836",
           "goldstein": -4.0,
           "mentions": 1,
@@ -5423,16 +5436,6 @@
           "event_code": "160",
           "title": "N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS - The Korea Herald",
           "days_ago": 1
-        },
-        {
-          "url": "https://article.wn.com/view/2026/12/11/North_Korea_warns_US_South_against_challenging_its_nuclear_s/",
-          "goldstein": -4.4,
-          "mentions": 8,
-          "actor1": "NORTH KOREA",
-          "actor2": "SOUTH KOREA",
-          "event_code": "130",
-          "title": "North Korea warns US_ South against challenging its nuclear status",
-          "days_ago": 6
         }
       ],
       "CHN_threat": [
@@ -5483,7 +5486,6 @@
           "days_ago": 5
         }
       ],
-      "JPN_threat": [],
       "JPN_response": []
     },
     "supply": {
@@ -5956,5 +5958,44 @@
         }
       ]
     }
+  },
+  "commentary": {
+    "ko": "중국이 한국에 대해 긴장을 높였다. 중국 -> 한국 전체 채널이 어제 대비 +2.17 상승했는데, 남한 칩 엔지니어 스파이 혐의 투옥 보도가 주요 요인이다. 공급망 채널도 +2.38 상승했다. 미국 -> 한국 쪽은 협력 방향으로 움직였다. 전체 채널이 -0.98 하락하고 공급망 채널이 -1.26 하락했는데, 삼성 헤비 미해군 함정 수리 계약과 삼성의 미국 반도체 투자 확대 계약 뉴스가 협력을 견인했다. 북한 -> 한국 군사 채널은 -3.27 하락했으나, 이는 6일 전의 탄도미사일 발사 보도 영향이 소멸하면서 나타난 것이다. 한국 -> 북한 쪽은 오늘 새 측정값이 없다.",
+    "en": "China heightened tensions toward South Korea, with the China → Korea overall channel rising +2.17 from yesterday, primarily driven by reports of a South Korean chip engineer jailed on espionage charges. The supply chain channel also rose +2.38. The US → Korea direction moved toward cooperation, with the overall channel falling −0.98 and supply chain falling −1.26, supported by Samsung Heavy's US Navy ship repair contract and Samsung's $133 billion US chipmaking investment expansion. The North Korea → Korea military channel fell −3.27 as the effect of ballistic missile test reports from six days ago dissipated. The Korea → North Korea direction has no new measurements today.",
+    "sources": [
+      {
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says",
+        "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Internazionale",
+        "actor1": "중국",
+        "actor2": "한국"
+      },
+      {
+        "url": "https://www.koreaherald.com/article/10969815",
+        "title": "Samsung Heavy secures US Navy ship repair agreement - The Korea Herald",
+        "actor1": "미국",
+        "actor2": "한국"
+      },
+      {
+        "url": "https://www.moneycontrol.com/technology/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations-article-14105657.html",
+        "title": "Samsung to spend up to $133 billion to expand US chipmaking operations- Moneycontrol.com",
+        "actor1": "미국",
+        "actor2": "한국"
+      },
+      {
+        "url": "http://www.massachusettssun.com/news/279496046/north-korea-steps-up-ballistic-missile-tests",
+        "title": "North Korea steps up ballistic missile tests",
+        "actor1": "북한",
+        "actor2": "한국"
+      },
+      {
+        "url": "https://www.asiaone.com/world/north-korea-fires-ballistic-missiles-sea-second-straight-day",
+        "title": "North Korea fires ballistic missiles into sea for second straight day, World News - AsiaOne",
+        "actor1": "북한",
+        "actor2": "한국"
+      }
+    ],
+    "model": "claude-haiku-4-5-20251001",
+    "generated_at": "2026-12-17T21:30:28.333178",
+    "basis": "index values and the audited records listed in sources; no external search"
   }
 }
