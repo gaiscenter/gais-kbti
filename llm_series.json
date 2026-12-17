@@ -5961,7 +5961,7 @@
   "generated_at": "2026-11-23T05:12:36"
  },
  "_meta": {
-  "updated_at": "2026-12-17T08:54:48.260567",
+  "updated_at": "2026-12-17T17:23:46.184334",
   "note": "날짜별 LLM 코딩 지수. llm_index.json 은 그날치만 담고 매 실행 덮이므로, 전환 후 그래프가 쓸 과거는 이 파일에만 있다. 날짜마다 codebook_fingerprint 를 적어 방법론 전환일을 남긴다."
  },
  "2026-11-20": {
@@ -8089,38 +8089,38 @@
     "e": 3,
     "mentions": 20
    },
+   "CHN_response": {
+    "value": 0.1616,
+    "raw": 0.3636,
+    "e": 4,
+    "mentions": 33
+   },
    "USA_response": {
-    "value": -2.0923,
-    "raw": -3.4,
-    "e": 8,
-    "mentions": 25
+    "value": -2.0714,
+    "raw": -3.2222,
+    "e": 9,
+    "mentions": 27
    },
    "USA_threat": {
-    "value": -2.0923,
-    "raw": -3.4,
-    "e": 8,
-    "mentions": 25
+    "value": -2.0714,
+    "raw": -3.2222,
+    "e": 9,
+    "mentions": 27
    },
    "PRK_threat": {
-    "value": 3.5368,
-    "raw": 6.0632,
-    "e": 7,
-    "mentions": 19
-   },
-   "CHN_response": {
-    "value": -0.1667,
-    "raw": -1.0,
-    "e": 1,
-    "mentions": 8
+    "value": 2.6824,
+    "raw": 4.0235,
+    "e": 10,
+    "mentions": 34
    }
   },
   "channels": {
    "military": {
     "PRK_threat": {
-     "value": 3.5368,
-     "raw": 6.0632,
-     "e": 7,
-     "mentions": 19
+     "value": 2.6824,
+     "raw": 4.0235,
+     "e": 10,
+     "mentions": 34
     },
     "USA_response": {
      "value": -0.1667,
@@ -8137,10 +8137,10 @@
    },
    "diplomatic": {
     "CHN_response": {
-     "value": -0.1667,
-     "raw": -1.0,
-     "e": 1,
-     "mentions": 8
+     "value": 0.1905,
+     "raw": 0.6667,
+     "e": 2,
+     "mentions": 18
     },
     "CHN_threat": {
      "value": -0.1667,
@@ -8149,16 +8149,16 @@
      "mentions": 8
     },
     "USA_response": {
-     "value": -0.4444,
+     "value": -0.5,
      "raw": -1.0,
-     "e": 4,
-     "mentions": 7
+     "e": 5,
+     "mentions": 9
     },
     "USA_threat": {
-     "value": -0.4444,
+     "value": -0.5,
      "raw": -1.0,
-     "e": 4,
-     "mentions": 7
+     "e": 5,
+     "mentions": 9
     }
    },
    "economic": {
@@ -8167,6 +8167,12 @@
      "raw": 8.3333,
      "e": 2,
      "mentions": 12
+    },
+    "CHN_response": {
+     "value": -0.0,
+     "raw": -0.0,
+     "e": 2,
+     "mentions": 15
     },
     "USA_response": {
      "value": -2.1058,
@@ -8182,12 +8188,12 @@
     }
    }
   },
-  "n_articles": 70,
-  "n_coded": 70,
-  "n_relevant": 18,
+  "n_articles": 106,
+  "n_coded": 106,
+  "n_relevant": 25,
   "codebook_fingerprint": "97aafd3a77dd1321",
   "model": "claude-haiku-4-5-20251001",
   "mode": "shadow",
-  "generated_at": "2026-12-17T08:54:48.256725"
+  "generated_at": "2026-12-17T17:23:46.178781"
  }
 }
