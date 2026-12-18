@@ -5961,7 +5961,7 @@
   "generated_at": "2026-11-23T05:12:36"
  },
  "_meta": {
-  "updated_at": "2026-12-18T11:39:23.724976",
+  "updated_at": "2026-12-18T16:57:33.913851",
   "note": "날짜별 LLM 코딩 지수. llm_index.json 은 그날치만 담고 매 실행 덮이므로, 전환 후 그래프가 쓸 과거는 이 파일에만 있다. 날짜마다 codebook_fingerprint 를 적어 방법론 전환일을 남긴다."
  },
  "2026-11-20": {
@@ -8199,69 +8199,69 @@
  "2026-12-18": {
   "cells": {
    "USA_response": {
-    "value": -2.7222,
-    "raw": -5.4444,
-    "e": 5,
-    "mentions": 27
+    "value": -2.5289,
+    "raw": -4.6364,
+    "e": 6,
+    "mentions": 33
    },
    "USA_threat": {
-    "value": -2.7222,
-    "raw": -5.4444,
-    "e": 5,
-    "mentions": 27
+    "value": -2.5289,
+    "raw": -4.6364,
+    "e": 6,
+    "mentions": 33
    },
    "JPN_response": {
-    "value": 0.439,
-    "raw": 0.6585,
-    "e": 10,
-    "mentions": 41
+    "value": 0.6029,
+    "raw": 0.8542,
+    "e": 12,
+    "mentions": 48
    },
    "JPN_threat": {
-    "value": 0.0687,
-    "raw": 0.1545,
-    "e": 4,
-    "mentions": 22
+    "value": 0.275,
+    "raw": 0.55,
+    "e": 5,
+    "mentions": 28
    },
    "PRK_threat": {
-    "value": -0.0,
-    "raw": -0.0,
-    "e": 1,
-    "mentions": 6
+    "value": 1.1755,
+    "raw": 4.1143,
+    "e": 2,
+    "mentions": 14
    }
   },
   "channels": {
    "military": {
-    "JPN_threat": {
-     "value": 0.9143,
-     "raw": 3.2,
-     "e": 2,
-     "mentions": 12
-    },
     "PRK_threat": {
-     "value": -0.0,
-     "raw": -0.0,
-     "e": 1,
-     "mentions": 6
+     "value": 1.1755,
+     "raw": 4.1143,
+     "e": 2,
+     "mentions": 14
+    },
+    "JPN_threat": {
+     "value": 1.05,
+     "raw": 2.8,
+     "e": 3,
+     "mentions": 18
     }
    },
    "diplomatic": {
     "JPN_response": {
-     "value": 1.2308,
+     "value": 1.3333,
      "raw": 2.0,
-     "e": 8,
-     "mentions": 31
+     "e": 10,
+     "mentions": 38
     },
     "USA_response": {
-     "value": -0.375,
+     "value": -0.4444,
      "raw": -1.0,
-     "e": 3,
-     "mentions": 3
+     "e": 4,
+     "mentions": 9
     },
     "USA_threat": {
-     "value": -0.375,
+     "value": -0.4444,
      "raw": -1.0,
-     "e": 3,
-     "mentions": 3
+     "e": 4,
+     "mentions": 9
     }
    },
    "economic": {
@@ -8291,12 +8291,12 @@
     }
    }
   },
-  "n_articles": 63,
-  "n_coded": 63,
-  "n_relevant": 18,
+  "n_articles": 76,
+  "n_coded": 76,
+  "n_relevant": 23,
   "codebook_fingerprint": "97aafd3a77dd1321",
   "model": "claude-haiku-4-5-20251001",
   "mode": "shadow",
-  "generated_at": "2026-12-18T11:39:23.720923"
+  "generated_at": "2026-12-18T16:57:33.715270"
  }
 }
