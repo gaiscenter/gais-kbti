@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "prompt_version": 3,
-  "saved_at": "2026-12-19T14:37:33.373496",
+  "saved_at": "2026-12-19T18:48:46.199842",
   "entries": {
     "https://www.diariodeavila.es/noticia/z9db9887a-151e-479e-971c55d4d96d4e7f/202612/trump-se-reunira-con-kim-jong-un-en-2027|051|pos": {
       "ok": false,
@@ -2577,6 +2577,188 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사의 주된 내용은 미국-북한 간 회담 가능성이며, 한국(남한)은 트럼프가 주의를 주는 대상으로만 언급되어 있고 남북한 직접 상호작용이나 남한의 북한을 겨냥한 행위가 없습니다. 조건2: 예 — 기사의 실제 논조는 트럼프의 \"좋은 관계\" 표현, \"긍정적인 것\" 발언 등 협력적/우호적 톤으로 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.riotimesonline.com/nigeria-kaduna-refinery-left-out-of-nnpc-china-deal/|060|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nigeria’s Kaduna Refinery Left Out of China Deal",
+      "text_len": 2500,
+      "paragraph_1": "NNPC picked a partner for two refineries and left the third waiting. The silence matters because a repair contract for Kaduna, signed in 2023, has still not started work.",
+      "paragraph_2": "One of Nigeria’s three state refinery sites has no repair work under way, no partner and no timetable, while the other two are set to get a Chinese-led majority owner. The plant is Kaduna, in the north, built to process 110,000 barrels of crude a day.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 나이지리아의 정유소 수리 계약을 다루고 있으며, 한국(대우)과 미국 간의 국가급 행위자 간 직접적인 상호작용이나 한쪽이 다른 쪽을 겨냥한 군사/안보적 행위가 없습니다. 조건2: 아니오 — 기사의 실제 논조는 대우와의 계약이 4년 가까이 시작되지 않은 미이행, 정보 부족, 불확실성 등 부정적 상황을 다루고 있으나, CAMEO 060(+6.0)은 협력적/긍정적으로 코딩"
+      }
+    },
+    "https://www.orissapost.com/well-have-to-leave-trump-warns-south-korea-over-defence-spending/|057|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "'We'll have to leave': Donald Trump warns South Korea over defence spending - OrissaPOST",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국 대통령이 한국-미국 방위비 분담 및 무역적자 문제를 직접 언급하면서 미군 철수 가능성을 위협하는 한국과 미국 간의 양자 안보 현안을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국 대통령의 위협, 경고, 압박(군 철수 위협)으로 충돌적이고 부정적이지만, GDELT는 이를 GoldsteinScale +8.0의 \"협력적/긍정적\" 사건으로 분류했으므로 논"
+      }
+    },
+    "https://argumenti.ru/politics/tramp-prigrozil-vyvesti-voyska-iz-yuzhnoy-korei-1018361|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Трамп пригрозил вывести войска из Южной Кореи - Аргументы Недели",
+      "text_len": 688,
+      "paragraph_1": "Трамп пригрозил вывести американские войска из Южной Кореи, если Сеул не увеличит финансирование их содержания, — New York Post.",
+      "paragraph_2": "В ходе встречи с президентом Южной Кореи Ли Чжэ Мёном в Мар-а-Лаго американский лидер выразил недовольство расходами США на содержание военного контингента численностью 28,5 тыс. военнослужащих.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국(트럼프)이 한국에 대해 군대 철수를 위협하는 직접적인 양자 간 사건을 다루고 있으며, 한국의 안보에 직접 영향을 미치는 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 위협, 불만, 조건부 철수 가능성 등 갈등적이고 부정적인 내용이지만, GDELT는 이를 협력적/긍정적(+4.0)으로 분류했으므로 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://1tv.com.ua/svit/tramp-prygrozyv-vyvesty-vijska-ssha-z-koreyi-chogo-vin-vymagaye-vid-seula/|060|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Трамп пригрозив вивести війська США з Кореї: що він вимагає",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국과 한국 간 주한미군 주둔 비용, 군사 주둔 지속성, 무역 불균형에 관한 양자 협상을 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 주한미군 철수 위협, 한국에 대한 재정적 압박, 무역 분쟁 제기 등 갈등과 위협 중심이므로, Goldstein Scale +6.0(협력적/긍정적)이라는 분류와 일치하지 않습니다. 최종: 아니오"
+      }
+    },
+    "https://www.blic.rs/vesti/svet/tramp-zapretio-povlacenjem-americkih-trupa-iz-juzne-koreje-ako-ne-smanji-trgovinski/y8mx7dz|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Tramp zapretio povlačenjem američkih trupa iz Južne Koreje ako ne smanji trgovinski suficit - Blic",
+      "text_len": 1209,
+      "paragraph_1": "Tramp je rekao da nije pravedno da SAD drže 45.000 vojnika u Južnoj Koreji bez odgovarajuće nadoknade",
+      "paragraph_2": "On je budućnost američkih vojnika u Južnoj Koreji direktno povezao sa trgovinskim odnosima između dve zemlje",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국(트럼프)이 한국에 대해 군대 철수를 직접 위협하는 한국-미국 양국 간 사건을 명확히 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 군대 철수 위협, 무역적자 불만, 방위비 증액 요구 등 갈등적이고 위협적인 내용인데, CAMEO 042와 +1.9 긍정 점수는 이러한 위협과 맞지 않습니다. 최종: 아니오"
+      }
+    },
+    "https://www.yeniakit.com.tr/haber/trumptan-guney-koreye-ticaret-acigi-ve-askeri-harcamalar-konusunda-rest-2039805.html|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump'tan Güney Kore'ye para resti! Ya ödeme yaparsınız ya da gideriz - Yeni Akit",
+      "text_len": 2500,
+      "paragraph_1": "Milli İradenin Sesi Yeni Akit",
+      "paragraph_2": "Türkiye ve dünyadaki gelişmeleri yakından takip etmek için Google listenize Yeni Akit'i ekleyin.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국(Trump) 대 한국(South Korea) 간의 양자 관계, 특히 미국의 방위비 분담 요구와 주한미군 철수 위협이라는 직접적인 국가 간 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 Trump의 강압적 금전 요구(\"pay up or we leave\"), 위협적 태도, 일방적 조건 제시 등 갈등적이고 위협적인 내용이지만, GDELT는 이를 Gol"
+      }
+    },
+    "https://www.koreaherald.com/article/10974787|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Lee, Trump seek to reset ties, but trade deficit casts long shadow - The Korea Herald",
+      "text_len": 438,
+      "paragraph_1": "For over a decade, I’ve navigated the complexities of North Korean affairs, security, and foreign policy from both Seoul and Washington, D.C. As the National Desk Political Team Lead, I track the pulse of geopolitics, closely following developments from the Unification Ministry and the Foreign Ministry. My mornings start with Rodong Sinmun—North Korea’s state mouthpiece—before diving into the day’s headlines from Seoul and Washington.",
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 제공된 기사 본문이 기자의 배경 소개일 뿐 실제 Lee와 Trump 간의 구체적인 사건 내용이 없어 플로리다와 한국 간의 직접적인 국가급 행위를 확인할 수 없습니다. 조건2: 아니오 — 기사 본문에 실제 사건의 세부 내용이 없어 긍정적 논조와의 일치 여부를 판단할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://gr.euronews.com/2026/12/19/tramp-apeilei-aposyrei-amerikanika-strateymata-notia-korea|164|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Ο Ντ. Τραμπ απειλεί να αποσύρει τα αμερικανικά στρατεύματα από τη Νότια Κορέα  | Euronews",
+      "text_len": 2500,
+      "paragraph_1": "Ο Ντόναλντ Τραμπ απειλεί να αποσύρει τα αμερικανικά στρατεύματα από τη Νότια Κορέα, αν η Σεούλ δεν μειώσει το εμπορικό της πλεόνασμα απέναντι στις Ηνωμένες Πολιτείες και δεν αυξήσει τη συμβολή της στο κόστος συντήρησης των αμερικανικών δυνάμεων.",
+      "paragraph_2": "Ο Αμερικανός πρόεδρος διατύπωσε την προειδοποίηση μιλώντας σε μέσα ενημέρωσης, έχοντας δίπλα του τον πρόεδρο της Νότιας Κορέας Λι Τζε-μιούνγκ, στο θέρετρό του Μαρ-α-Λάγκο στο Παλμ Μπιτς της Φλόριντα, την Παρασκευή.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-한국 간의 무역 불균형과 주한미군 주둔비 논쟁을 다루고 있으며, 한국과 북한 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 트럼프 대통령의 위협적 언사(주한미군 철수 위협)와 불만족을 담고 있어 갈등적/부정적 방향과 일치합니다. 조건3: 해당 없음 — 조건1이 만족되지 않아 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.rawstory.com/trump-bessent-lutnick/|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump scrambles to contain Cabinet infighting with private Mar-a-Lago meetings - Raw Story",
+      "text_len": 583,
+      "paragraph_1": "President Donald Trump speaks during a meeting with South Korean President Lee Jae Myung, at Mar-a-Lago in Palm Beach, Florida, on Dec. 18, 2026. REUTERS/Nathan Howard",
+      "paragraph_2": "Nicole Charky-Chami is a senior editor based in Los Angeles, writing and producing breaking news. She teaches journalism courses for UCLA Extension and previously taught at Loyola Marymount University. She has worked with the Los Angeles Times and Times Community News, Maria Shriver, Vertical Networks, attn:, Patch and City News Service. She is a Southern California native and Loyola University Chicago graduate.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 트럼프 행정부의 내각 갈등을 다루고 있으며, 한국-중국 간 직접적인 국가급 상호작용이나 보안 관련 행위를 다루지 않고 있습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요 최종: 아니오"
+      }
+    },
+    "https://www.980waav.com/2026/12/19/trump-plans-to-meet-kim-jong-un-in-2027-warns-of-possible-u-s-troop-withdrawal-from-south-korea/|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Plans to Meet Kim Jong Un in 2027, Warns of Possible U.S. Troop Withdrawal From South Korea | WAAV-AM",
+      "text_len": 1200,
+      "paragraph_1": "President Donald Trump has raised the possibility of withdrawing American troops from South Korea amid disagreements over trade and defense spending. He also announced plans to meet North Korean leader Kim Jong Un in 2027.",
+      "paragraph_2": "Speaking alongside South Korean President Lee Jae Myung at Mar-a-Lago on December 18, Trump called for changes to the economic and military arrangements between Washington and Seoul, according to the Associated Press in a report published by NBC News.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 한국(이재명 대통령)과 미국(트럼프) 간의 방위비 분담, 주한미군 철수 가능성, 방위력 강화 등 양국 안보에 직접 영향을 주는 사건을 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 주한미군 철수 위협, 방위비 증액 압박, 무역적자 지적 등 갈등적이고 압박적인 내용이 주를 이루므로, GoldsteinScale +0.0(협력적/긍정적)으로 분류된 "
+      }
+    },
+    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295543&PAGE_CD=N0002&CMPT_CD=M0114|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "\"민주당도, 우리 당도 싫은...\" 지지율 첫 역전에도 웃을 수 없는 정점식 - 오마이뉴스",
+      "text_len": 314,
+      "paragraph_1": "덧붙이는 글 | 한국갤럽은 지난 15~17일 전국 만 18세 이상 1004명을 대상으로 무선전화 가상번호를 활용해 전화조사원 인터뷰를 진행했다. 응답률은 12.0%, 표본오차는 95% 신뢰수준에 ±3.1%p다. 자세한 내용은 중앙선거여론조사심의위원회 누리집을 참조할 수 있다.",
+      "paragraph_2": "저작권자(c) 오마이뉴스(시민기자), 무단 전재 및 재배포 금지",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 국내 정치(민주당 지지율)에 관한 여론조사 결과를 다루고 있으며, 한국과 일본 간의 국가급 행위나 상호작용(군사행동, 외교분쟁, 위협 등)을 전혀 다루지 않고 있습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 조건3: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.wikitree.co.kr/articles/1184644|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "윤봉길 의사 순국일에 하필 이런 소식이… 일본 암장지에서 발견된 '세 글자'에 공분 | 위키트리",
+      "text_len": 1866,
+      "paragraph_1": "선호 출처로 추가하면 Google 주요 뉴스에 위키트리 기사가 더 자주 표시됩니다.",
+      "paragraph_2": "윤봉길 의사가 순국한 뒤 암매장됐던 일본 현지 암장지 인근 안내판에서 '살인범'이라는 낙서가 발견됐다. '윤의사'라고 적힌 부분에는 날카로운 물체로 긁힌 흔적까지 남아 있었다. 훼손 사실은 윤 의사의 순국일인 19일 알려졌다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본의 민간인이 한국 역사 유적지를 훼손한 사건으로, 한국과 일본 정부/국가급 행위자 간의 직접적인 정치·군사·외교 행동이 아니라 개인의 반달리즘 사건이다. 조건2: 아니오 — 기사의 실제 논조는 한국 역사 유적지 훼손에 대한 비판과 분노(\"공분\")로 명백히 부정적·갈등적이나, GDELT가 긍정적 점수(+1.9)를 부여했다. 최종: 아니오"
+      }
+    },
+    "https://www.hankookilbo.com/news/article/A2026121918300003824|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "윤봉길 의사가 살인범? 日암장지 낙서에… 보훈부 \"경위 파악\"-사회ㅣ한국일보",
+      "text_len": 1053,
+      "paragraph_1": "윤봉길 의사는 1932년 순국한 뒤 일본 카나자와시 노다야마 공동묘지에 암매장됐다가 광복 이후인 1946년 서울 용산구 효창공원에 안장됐다. 국가보훈처 제공",
+      "paragraph_2": "윤봉길(1908~1932) 의사가 순국한 뒤 묻혔던 암장지 안내판에 '살인범'이라는 낙서가 발견돼 논란이 일고 있다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본의 한국 유적지 훼손(낙서)이라는 비정부 행위자의 개별 사건을 다루고 있으며, 한국과 일본 국가 간의 정부 차원 상호작용이나 국가를 겨냥한 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 한국 역사 인물의 유적지가 훼손되는 부정적이고 도발적인 사건을 다루고 있으나, GDELT가 이를 긍정적 협력(+1.9)으로 분류한 것은 명백한 불일치입니다. 최종: 아"
       }
     }
   }
