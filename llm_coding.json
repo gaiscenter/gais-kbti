@@ -1,319 +1,328 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T21:20:31.316985",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T02:44:29.860273",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 93,
- "n_coded": 93,
- "n_relevant": 26,
+ "n_articles": 42,
+ "n_coded": 42,
+ "n_relevant": 32,
  "stats": {
-  "api_calls": 17,
+  "api_calls": 42,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 188192,
-  "input_uncached": 2715,
+  "cache_read": 482242,
+  "input_uncached": 9396,
   "folded": 0
  },
  "articles": {
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295581&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147": {
+  "https://www.ealingtimes.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 66,
+   "title": "Trump threatens to pull troops from South Korea unless trade deal agreed"
+  },
+  "https://www.gulfcoastnewsnow.com/article/trump-threat-pull-troops-south-korea-unless-reach-deal-trade/74747390": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
    },
    "mentions": 20,
-   "title": "대구지하철 참사 23년 만에...시민안전테마파크 '2·18기념공원' 병기 - 오마이뉴스"
+   "title": "Trump threatens to pull troops from South Korea unless they reach trade deal - WBBH"
   },
-  "https://biz.heraldcorp.com/article/10973791": {
+  "https://www.voakorea.com/a/8237703.html": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "미한 정상회담 마러라고 개최…트럼프 “무역 합의 없으면 주한미군 철수할 수도”"
+  },
+  "https://www.alo.rs/vesti/svet/17104997/tramp-kongres-treba-da-usvoji-zakon-koji-bi-omogucio-zavrsetak-rata-protiv-irana.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Tramp: Kongres treba da usvoji zakon koji bi omogućio završetak rata protiv Irana | Svet | Alo"
+  },
+  "https://www.munhwa.com:443/article/11639861": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
     "v4": "economic",
-    "v5": "060",
-    "conf": "low"
+    "v5": "130",
+    "conf": "high"
    },
-   "mentions": 16,
-   "title": "최윤범 고려아연 회장, 대통령 페루 순방 동참…‘16년 투자’ 광산 개발 속도 - 헤럴드경제"
+   "mentions": 10,
+   "title": "[속보]트럼프 “韓무역흑자에 美는 군사적 퍼주기만”…주한미군 철수 거론하며 투자압박 | 문화일보"
   },
-  "https://www.fnnews.com/news/202612181912274123": {
+  "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_ab9fcabf-09ac-4088-bd5e-449351589a1b.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico' - Asia - Ansa.it"
+  },
+  "https://www.etoday.co.kr/news/view/2662933": {
    "tags": {
     "v1": "yes",
-    "v2": "JPN",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "트럼프 주한미군 철수 압박에 李대통령 \"우리 스스로 대한민국 방어\" [종합] - 이투데이"
+  },
+  "https://www.20minutes.fr/monde/etats-unis/4271058-20261219-etats-unis-trump-annonce-rencontre-kim-jong-annee-prochaine": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 12,
-   "title": "\"중요한 이웃\"이라면서 또 독도 억지…외교·국방부, 日 초치 '단호 대응' - 파이낸셜뉴스"
-  },
-  "https://www.radioseoul1650.com/archives/165957": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "스타벅스 라이벌이었는데 “이젠 안녕”…25년 만에 간판 내리고 ‘커피서울’로 새 출발 - Radio Seoul"
-  },
-  "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud - GSMArena.com news"
-  },
-  "https://www.samanyoluhaber.com/abnin-made-in-eu-planinda-kriz-teklif-askiya-alindi/1496829": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "AB’nin ‘Made in EU’ planında kriz: Teklif askıya alındı"
-  },
-  "https://www.pressian.com/pages/articles/2026121720201272573": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "한국의 '이주 구금' 국제 기준과는 정반대 \"자의적으로 가둔다\""
-  },
-  "https://biz.chosun.com/industry/company/2026/12/18/XY7EOBX5F5EW5HYX5OUAUDDPIY/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "삼성SDI 원통형 배터리, 타타대우 전기 트럭에 탑재…BYD 대체  - 조선비즈"
-  },
-  "https://www.newsway.co.kr/news/view?ud=2026121815120163267": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "한미 정상회담 앞두고 76억달러 추가 송금···대미투자 벌써 100억달러 - 뉴스웨이"
-  },
-  "http://www.newstomato.com/ReadNews.aspx?no=1324792": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "일, 안보문서에 또 독도 영유권 주장…국방부·외교부 잇따라 초치"
-  },
-  "https://zerkalo.az/yuzhnaya-koreya-vyrazila-protest-yaponii-iz-za-prityazanij-na-ostrova-tokto/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
+    "v5": "030",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "Южная Корея выразила протест Японии из-за притязаний на острова Токто - Зеркало.az"
+   "title": "Etats-Unis : Trump annonce une rencontre avec Kim Jong-un « l’année prochaine »"
   },
-  "https://www.undercurrentnews.com/2026/12/18/russian-seafood-exports-to-south-korea-rise-9-5-in-value-despite-lower-volumes/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Russian seafood exports to South Korea rise 9.5% in value despite lower volumes - Undercurrent News"
-  },
-  "https://www.openpr.com/news/4720003/industrial-vacuum-pumps-market-to-reach-usd-9-154-4-million": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Industrial Vacuum Pumps Market to Reach USD 9,154.4 Million"
-  },
-  "https://www.globaltimes.cn/page/202612/1376525.shtml": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "China deplores Japanese government's revision of three key security documents - Global Times"
-  },
-  "https://econotimes.com/US-and-South-Korea-Urged-to-Deepen-Nuclear-Fuel-and-Industry-Cooperation-1788018": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "US and South Korea Urged to Deepen Nuclear Fuel and Industry Cooperation | EconoTimes"
-  },
-  "https://www.naturalnews.com/2026-12-17-commerce-department-launches-national-security-probe-imported-batteries.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "U.S. Commerce Department Launches National Security Probe Into Imported Batteries and Storage Systems   â NaturalNews.com"
-  },
-  "https://www.fnnews.com/news/202612181454348157": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "050",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "韓日, LNG 수급 위기 공동 대응..AI·반도체 협력 확대 - 파이낸셜뉴스"
-  },
-  "https://www.newsway.co.kr/news/view?ud=2026121813431056865": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "초음파·유전체 분석·암 조기검사···삼성의 진단사업 밑그림 - 뉴스웨이"
-  },
-  "https://www.koreatimes.co.kr/foreignaffairs/20261218/korea-lodges-protest-over-japans-repeated-territorial-claims-over-dokdo": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Korea lodges protest over Japan's repeated territorial claims over Dokdo - The Korea Times"
-  },
-  "https://mobile.naharnet.com/stories/en/324472-north-korea-again-launches-ballistic-missile-toward-the-sea": {
+  "https://www.latercera.com/mundo/noticia/trump-aventura-que-podria-reunirse-con-kim-jong-un-el-ano-que-viene/": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
     "conf": "high"
    },
-   "mentions": 8,
-   "title": "North Korea again launches ballistic missile toward the sea — Naharnet"
+   "mentions": 10,
+   "title": "Trump aventura que podría reunirse con Kim Jong-un el año que viene - La Tercera"
   },
-  "https://www.westernadvocate.com.au/story/9411018/south-korea-entry-rules-what-australians-need-before-arrival/": {
+  "https://www.latimes.com/world-nation/story/2026-12-18/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-two-countries-reach-deal-on-trade": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
    },
-   "mentions": 8,
-   "title": "South Korea entry rules: what Australians need before arrival | Western Advocate | Bathurst, NSW"
+   "mentions": 10,
+   "title": "Trump threatens to pull U.S. troops from South Korea unless the two countries reach a deal on trade - Los Angeles Times"
   },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295543&PAGE_CD=N0002&CMPT_CD=M0112": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "\"민주당도, 우리 당도 싫은...\" 지지율 첫 역전에도 웃을 수 없는 정점식 - 오마이뉴스"
-  },
-  "https://zdnet.co.kr/view/?no=20261218173212": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "류컬렉티브, ‘메이메이제이’ 온·오프라인 접점 늘린다 - ZDNet korea"
-  },
-  "https://www.koreatimes.co.kr/economy/20261218/koreas-1036-bil-investment-commitment-likely-to-give-lee-leverage-in-talks-with-trump": {
+  "https://news.bg/int-politics/tramp-pregovarya-za-zapazvane-na-voenniya-kontingent-v-yuzhna-koreya.html": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
-    "v4": "economic",
-    "v5": "060",
+    "v4": "diplomatic",
+    "v5": "030",
     "conf": "high"
    },
-   "mentions": 8,
-   "title": "Korea's $103.6 bil. investment commitment likely to give Lee leverage in talks with Trump - The Korea Times"
+   "mentions": 10,
+   "title": "Тръмп преговаря за запазване на военния контингент в Южна Корея - News.bg"
   },
-  "https://www.edaily.co.kr/News/Read?newsId=02794566645679832&mediaCodeNo=257": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "최윤범 고려아연 회장, 16년 뚝심 투자 결실 가시화…페루 광산 개발 속도"
-  },
-  "https://www.koreaherald.com/article/10974090": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "'Hamilton' brings devoted Asian fans to Busan - The Korea Herald"
-  },
-  "https://www.prokerala.com/news/articles/a1850474.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "US Pax Silica architect Jacob Helberg to step down"
-  },
-  "https://www.edaily.co.kr/News/Read?newsId=04109846645679832&mediaCodeNo=257": {
+  "https://nordjyske.dk/nyheder/udland/trump-truer-med-at-traekke-soldater-ud-af-sydkorea/6292627": {
    "tags": {
     "v1": "yes",
-    "v2": "JPN",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Trump truer med at trække soldater ud af Sydkorea | Nordjyske.dk"
+  },
+  "https://www.diariodeavila.es/noticia/z9db9887a-151e-479e-971c55d4d96d4e7f/202612/trump-se-reunira-con-kim-jong-un-en-2027": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "110",
+    "v5": "030",
     "conf": "high"
    },
-   "mentions": 6,
-   "title": "국방부, 日 독도 부당 주장에 주한 방위주재관 초치"
+   "mentions": 10,
+   "title": "Trump se reunirá con Kim Jong-un en 2027 | Noticias Diario de Ávila"
   },
-  "https://www.tokyoreporter.com/japan-news/fukuoka-assembly-members-used-public-funds-for-south-korea-massage-tab/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Fukuoka assembly members used public funds for South Korea massage tab - TokyoReporter"
-  },
-  "https://asianews.network/young-south-koreans-turn-to-japanese-companies-amid-tough-job-market-as-k-culture-draws-japanese-workers-to-south-korea/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Young South Koreans turn to Japanese companies amid tough job market as K-culture draws Japanese workers to South Korea – Asia News Network"
-  },
-  "https://www.koreaherald.com/article/10974408": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Is Japan next in Northeast Asia’s nuclear submarine race? - The Korea Herald"
-  },
-  "https://alquds.com/ar/posts/529302-north-korea-accuses-japan-war-state": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "كوريا الشمالية تتهم اليابان بالتحول إلى دولة حرب | جريدة القدس"
-  },
-  "https://www.novosti.rs/planeta/svet/1682011/severna-koreja-upozorava-japan-postaje-ratna-drzava-pjongjang-tvrdi-tokio-razvija-sposobnosti-preventivne-napade-susede": {
+  "https://www.etnews.com/20261219000001": {
    "tags": {
     "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
+    "v2": "USA",
+    "v3": "response",
     "v4": "military",
-    "v5": "110",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "트럼프 만난 李대통령 “우리 스스로 韓 방어…국방비 계속 증액” - 전자신문"
+  },
+  "https://www.etnews.com/20261219000002": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "트럼프, 李 만나자마자 '미군 철수' 압박…주한미군 숫자 또 틀려 - 전자신문"
+  },
+  "https://biz.chosun.com/policy/politics/president_office/2026/12/19/ZYMNDVXGXZFADECA3LSZ7UU64M/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "李대통령, 전작권 질문 받자 “국방비 증액 중…우리 스스로 방어해야” - 조선비즈"
+  },
+  "https://www.munhwa.com:443/article/11639865": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "[속보]李대통령 “전작권 전환, 우리 스스로 국가방어…국방비, GDP 3.5% 증액 목표” | 문화일보"
+  },
+  "https://biz.heraldcorp.com/article/10974646": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "경북도·도의회, 일본 독도 영유권 왜곡 강력 규탄…“즉각 철회하라” - 헤럴드경제"
+  },
+  "https://thepaper24-7.com/2026/12/trump-warns-pull-us-troops-south-korea-trade-deal/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
     "conf": "high"
    },
    "mentions": 6,
-   "title": "SEVERNA KOREJA UPOZORAVA: Japan postaje ratna država - Pjongjang tvrdi da Tokio razvija sposobnosti za preventivne napade na susede"
+   "title": "Trump Warns of U.S. Troop Pullout From South Korea on Trade"
   },
-  "https://www.digi24.ro/stiri/externe/coreea-de-nord/coreea-de-nord-avertizeaza-japonia-dupa-publicarea-unui-nou-plan-de-securitate-mai-multe-zone-vor-fi-incluse-pe-lista-tintelor-4086009": {
+  "https://newsroomamerica.com/a/XYRb3iyb5bkvLC0DxQhTb1abiAm/the_washington_post_reports_president_donald_trump_said_he_will_meet_with_north_korean_leader_kim_jong_un_next_year_comments_he_made_alongside_south_korean_president_lee_jae_myung_in_florida.html": {
    "tags": {
     "v1": "yes",
-    "v2": "JPN",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Media Monitor: Trump Says He Will Meet North Korea's Kim Jong Un Next Year — newsroomamerica.com"
+  },
+  "https://www.wnp.pl/rynki/usa-trump-zagrozil-wycofaniem-wojsk-z-korei-pld-i-zapowiedzial-spotkanie-z-polnocnokoreanskim-liderem-kim-dzong-unem,1131636.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "USA: Trump zagroził wycofaniem wojsk z Korei Płd. i zapowiedział spotkanie z północnokoreańskim liderem Kim Dzong Unem"
+  },
+  "https://ua.korrespondent.net/world/4938622-tramp-anonsuvav-zustrich-z-kim-chen-ynom": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Трамп анонсував зустріч із Кім Чен Ином - Korrespondent.net"
+  },
+  "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached | Hindustan Times"
+  },
+  "https://www.koreaherald.com:443/article/10972879": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "No timeline for wartime command transfer as Lee-Trump summit looms - The Korea Herald"
+  },
+  "https://www.akhbrna.ae/news/trmb-ylwh-bshb-qwath-mn/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "ترمب يلوح بسحب قواته من كوريا الجنوبية ويتحدث عن إيران والصين وكوبا - صحيفة اخبارنا"
+  },
+  "https://www.eleconomista.com.mx/internacionales/visita-lee-jae-myung-trump-exige-corea-sur-pague-defensa-20261218-849828.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Durante la visita de Lee Jae Myung, Trump exige a Corea del Sur que pague más por defensa"
+  },
+  "https://www.insight.co.kr/news/586761": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
     "v3": "threat",
     "v4": "military",
     "v5": "130",
     "conf": "high"
    },
-   "mentions": 6,
-   "title": "Coreea de Nord avertizează Japonia după publicarea unui nou plan de securitate: „Mai multe zone vor fi incluse pe lista țintelor” | Digi24"
+   "mentions": 4,
+   "title": "李대통령 면전에 대고 “주한미군 철수할 수밖에 없어”...트럼프의 폭탄 발언"
   },
-  "https://www.nknews.org/2026/12/jailed-founder-of-north-korean-defector-school-gets-retrial-in-second-abuse-case/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Jailed founder of North Korean defector school gets retrial in second abuse case | NK News"
-  },
-  "https://www.koreaherald.com/article/10974473": {
+  "https://www.etoday.co.kr/news/view/2662930": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -322,327 +331,124 @@
     "v5": "040",
     "conf": "high"
    },
-   "mentions": 6,
-   "title": "Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues - The Korea Herald"
+   "mentions": 4,
+   "title": "안보에 통상까지 얹은 트럼프…복잡해진 李대통령의 대미 협상 - 이투데이"
   },
-  "https://www.koreaherald.com/article/10973610": {
+  "https://www.aljazeera.net/news/2026/12/19/%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%B3%D9%88%D9%84-%D9%88%D9%8A%D9%87%D8%AF%D8%AF-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D9%8A%D8%BA%D8%A7%D8%B2%D9%84-%D8%A7%D9%84%D8%B5%D9%8A%D9%86": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "ترمب يحذر سول ويهدد طهران ويبعث برسائل لهافانا | أخبار | الجزيرة نت"
+  },
+  "https://www.staradvertiser.com/2026/12/18/breaking-news/trump-threatens-south-korea-troop-pullout-unless-seoul-pays/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Trump threatens South Korea troop pullout unless Seoul pays | Honolulu Star-Advertiser"
+  },
+  "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced  | South Korea | The Guardian"
+  },
+  "https://www.khqa.com/news/nation-world/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-korea-s-kim/article_32aade87-77c8-5d46-b005-f71c4385fa88.html": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Trump says a meeting will be scheduled ‘sometime next year’ with North Korea’s Kim Jong Un | Nation & World | khqa.com"
+  },
+  "https://www.newsweek.com/trump-threatens-withdraw-us-troops-south-korea-north-korea-12841856": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
     "v3": "threat",
-    "v4": "military",
-    "v5": "010",
-    "conf": "low"
+    "v4": "diplomatic",
+    "v5": "130",
+    "conf": "high"
    },
-   "mentions": 6,
-   "title": "N. Korea's Kim pays tribute to late father at family mausoleum on death anniv. - The Korea Herald"
+   "mentions": 2,
+   "title": "Trump Threatens to Pull Troops From North Korea Border: ‘We Should Be Paid’ - Newsweek"
   },
-  "https://www.donga.com/news/Politics/article/all/20261218/135228406/1": {
+  "https://rtarabic.com/world/1865417-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%84%D9%82%D8%A7%D8%A1-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-2027/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 6,
-   "title": "빗속에 마이애미 도착한 李대통령…“올해 정상외교 여정 종착지”｜동아일보"
+   "mentions": 2,
+   "title": "ترامب يتوقع لقاء كيم جونغ أون في عام 2027 - RT Arabic"
   },
-  "http://www.newzealandstar.com/news/279510880/jaishankar-congratulates-lim-woon-soon-on-being-appointed-as-south-korea-foreign-minister": {
+  "https://www.straitstimes.com/world/united-states/trump-says-bessent-lutnick-straightened-out-their-china-chip-export-dispute": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 6,
-   "title": "Jaishankar congratulates Lim Woon-soon on being appointed as South Korea's Foreign Minister"
+   "mentions": 1,
+   "title": "Trump, Bessent and Lutnick settle China chip dispute | The Straits Times"
   },
-  "https://www.sbctv.gr/2026/12/%CF%80%CF%85%CF%81%CE%B7%CE%BD%CE%BF%CE%BA%CE%B9%CE%BD%CE%B7%CF%84%CE%B1-%CF%85%CF%80%CE%BF%CE%B2%CF%81%CF%85%CF%87%CE%B9%CE%B1/": {
+  "https://www.yna.co.kr/view/AKR20261219028200071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[한미정상회담] '전작권' 헤그세스 배석안해…루비오 \"오늘 발표 없다\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261219025500071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[한미정상회담] 내년 북미회담 열어둔 트럼프…미군철수 카드로 北에 손짓했나 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261219027200071": {
    "tags": {
     "v1": "yes",
-    "v2": "JPN",
+    "v2": "USA",
     "v3": "threat",
-    "v4": "military",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Βόρεια Κορέα: Επικρίνει την Ιαπωνία που εξετάζει υποβρύχια πυρηνικής πρόωσης"
-  },
-  "https://english.elpais.com/culture/2026-12-18/chinamaxxing-is-the-wests-perception-of-china-changing.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "‘Chinamaxxing’: Is the West’s perception of China changing? | Culture | EL PAÍS English"
-  },
-  "https://www.makeuseof.com/android-quick-share-apple-airdrop-finally-work-together/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "The wall between Android's Quick Share and Apple's AirDrop is finally coming down"
-  },
-  "https://www.tribuneindia.com/news/business/future-tariff-changes-under-india-us-trade-pact-to-be-only-downward-goyal/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Future tariff changes under India-US trade pact to be only downward: Goyal - The Tribune"
-  },
-  "https://www.koreatimes.co.kr/business/companies/20261218/samsung-electro-mechanics-nvidia-reach-rubin-substrate-milestone-at-sejong-plant": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Samsung Electro-Mechanics, Nvidia reach Rubin substrate milestone at Sejong plant - The Korea Times"
-  },
-  "https://www.ttrweekly.com/site/2026/12/korean-air-completes-asiana-airlines-integration/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Korean Air completes Asiana Airlines integration - TTR Weekly"
-  },
-  "https://www.dealstreetasia.com/stories/rakuten-capital-kristin-company-504424": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Rakuten Capital leads $10.4m Series B in South Korea's Kristin Company"
-  },
-  "https://kfdm.com/news/nation-world/delta-flight-from-salt-lake-city-to-seoul-diverts-to-alaska-after-onboard-incident": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Delta flight from Salt Lake City to Seoul diverts to Alaska after onboard incident"
-  },
-  "https://www.koreatimes.co.kr/world/20261219/s-korean-trade-minister-visits-us-for-talks-on-non-tariff-barriers": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
     "v4": "economic",
-    "v5": "040",
+    "v5": "100",
     "conf": "high"
    },
-   "mentions": 4,
-   "title": "S. Korean trade minister visits US for talks on non-tariff barriers - The Korea Times"
+   "mentions": 1,
+   "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박 | 연합뉴스"
   },
-  "https://www.nbcnews.com/world/japan/japans-biggest-postwar-military-buildup-reaches-factories-homes-rcna615330": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Japan’s biggest postwar military buildup reaches factories and homes"
-  },
-  "https://glavcom.ua/world/world-politics/japonija-oholosila-ostrovi-pivdennoji-koreji-svojimi-seul-zhorstko-vidpoviv-1163168.html": {
+  "https://www.yna.co.kr/view/AKR20261219014452071": {
    "tags": {
     "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Японія оголосила острови Південної Кореї своїми: Сеул жорстко відповів - Главком"
-  },
-  "https://www.koreaherald.com:443/article/10972910": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "What Seoul brings to Mar-a-Lago — and what it seeks - The Korea Herald"
-  },
-  "https://www.dailymail.com/tvshowbiz/article-16378419/narnia-petition-replace-meryl-streep-aslan.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Outraged Christians petition to have Meryl Streep replaced by a male actor in Netflix's 'blasphemous' Narnia reboot: 'This is a woke disaster' | Daily Mail Online"
-  },
-  "https://www.hankookilbo.com/news/article/A2026121813300001993": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "고대 학생총회 햄버거·핫팩 나눔에 \"고무신 선거\"… 與 시의원 글 삭제-사회ㅣ한국일보"
-  },
-  "https://abc7news.com/post/students-parents-rally-plans-turn-san-franciscos-paul-revere-school-mandarin-immersion-campus/20173146/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Students, parents rally against plans to turn San Francisco's Paul Revere School into Mandarin immersion campus - ABC7 San Francisco"
-  },
-  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/2027-could-be-trump039s-last-chance-to-reengage-kim-jong-un-report": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "2027 could be Trump's last chance to reengage Kim Jong-un: report | The Star"
-  },
-  "https://english.news.cn/20261218/b8eb2830ae294773b2b0f660555d079f/c.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 3,
-   "title": "S. Korea protests Japan's renewed territorial claim to disputed islets in revised security documents-Xinhua"
-  },
-  "https://www.zerohedge.com/markets/goldman-expects-automakers-profits-rise-20-2027-despite-slowing-demand": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Goldman Expects Automakers' Profits To Rise 20% In 2027 Despite Slowing Demand | ZeroHedge"
-  },
-  "https://www.okaz.com.sa/politics/na/2281311": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "410 مليارات دولار لإعادة تسليح اليابان.. أكبر تحول عسكري منذ الحرب العالمية الثانية - أخبار السعودية | صحيفة عكاظ"
-  },
-  "https://biz.heraldcorp.com/article/10974210": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
+    "v2": "USA",
+    "v3": "threat",
     "v4": "economic",
-    "v5": "050",
+    "v5": "130",
     "conf": "high"
    },
-   "mentions": 2,
-   "title": "한일, LNG 수급 위기시 서로 빌려준다…양국 산업장관, 공급망 협력 논의 - 헤럴드경제"
+   "mentions": 1,
+   "title": "트럼프 \"무역적자 미해결시 주한미군 철수…韓에 공짜 軍지원\"(종합2보) | 연합뉴스"
   },
-  "https://asianews.network/what-seoul-brings-to-mar-a-lago-and-what-it-seeks/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "What Seoul brings to Mar-a-Lago — and what it seeks – Asia News Network"
-  },
-  "https://www.fnnews.com/news/202612181124593525": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "해밀턴 등장하자 우레와 같은 박수…'해밀턴 신드롬' 국내 상륙...\"음악의 진정성, 흥행의 힘\" - 파이낸셜뉴스"
-  },
-  "https://econotimes.com/White-House-says-India-and-Vietnam-deals-yield-500-billion-in-purchases-1787827": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "White House says India and Vietnam deals yield $500 billion in purchases | EconoTimes"
-  },
-  "https://www.dailynews.co.th/news/6447694/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "เกาหลีใต้อนุมัติคำขอโอนเงิน 2.6 แสนล้านบาท ตามแผนลงทุนโรงไฟฟ้าในรัฐเทกซัส"
-  },
-  "https://rtarabic.com/world/1865298-north-korea-accuses-japan-of-turning-into-a-war-state/": {
+  "https://www.yna.co.kr/view/AKR20261219011551504": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "كوريا الشمالية تتهم اليابان بالتحول إلى \"دولة حرب\" بعد إعلان خطة أمنية جديدة - RT Arabic"
+   "title": "北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의(종합) | 연합뉴스"
   },
-  "https://www.dealstreetasia.com/partner-content/inside-kristin-companys-ambitious-plan-to-automate-footwear-factories-with-physical-ai": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Inside Kristin Company’s ambitious plan to automate footwear factories with physical AI"
-  },
-  "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206271": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "S. Korea-Peru Summit Paves Way for Cooperation in Defense, Critical Minerals l KBS WORLD"
-  },
-  "https://www.prokerala.com/news/articles/a1850491.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "South Korean President Lee ends official visit to Peru, heads back to US for talks with Trump"
-  },
-  "https://www.yna.co.kr/view/AKR20261219009000071": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[속보] 트럼프 \"김정은과의 관계 매우 좋다…한국에도 좋은 일\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261219007800071": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "백악관, 한미회담前 기존성과 자료…알래스카 500억불 또 거론 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218152700030": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "美 UC버클리 동아시아도서관, 한국 특별자료에 '김구 문고' 명명 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218117900009": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "美검찰, 주한미군 군무원 '기밀 보유' 혐의로 형사고발 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218113800083": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "中의 한국산 수입 10년새 7.7% 증가…반도체 60% 급증 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218082900009": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "한중일 환경장관 회의 中국장급 참석…\"중일관계 악화 영향인듯\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261219008000504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[속보] 北, 노동당 전원회의 확대회의 어제 평양서 소집…김정은 사회 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218155200504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[북한단신] 캄보디아 국왕, 김정일 15주기 꽃바구니 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218061500504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "北노동자 관리인력 뽑는 러시아 기업들…대북제재 무시 노골화 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218039900504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "北여자축구팀 내고향, 내달 美마이애미서 경기…美 \"준비 완료\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261219005400001": {
+  "https://www.yna.co.kr/view/AKR20261219032600504": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -652,35 +458,9 @@
     "conf": "high"
    },
    "mentions": 1,
-   "title": "[속보] 李대통령, 마러라고 회담장 도착…곧 트럼프와 韓美정상회담 | 연합뉴스"
+   "title": "[한미정상회담] 트럼프 '주한미군 철수' 공개언급…韓, 전작권 전환 부담 커지나 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261218175300504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "정부, IAEA와 핵잠 진행 상황 점검…북핵검증 의견 교환 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218172300001": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "靑 \"한미정상 골프 회동 준비하고 있지 않아…계획된 일정 없다\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218169600504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "정부, 日안보전략 개정 예의주시…\"역내 안보 영향 면밀 분석\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218008051001": {
+  "https://www.yna.co.kr/view/AKR20261219023400071": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -690,114 +470,7 @@
     "conf": "high"
    },
    "mentions": 1,
-   "title": "李대통령, 다시 미국 도착…마러라고서 트럼프와 네 번째 대좌(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218008000001": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "李대통령, 다시 미국 도착…마러라고서 트럼프와 네 번째 대좌 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218154451504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "국방부, 日 독도 영유권 억지 주장에 주한 방위주재관 초치 항의(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218163000504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "외교부 \"日 안보정책, 평화헌법 견지하고 역내 안정 기여해야\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218162000504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "[속보] 국방부, 日 '독도 영유권' 주장에 주한 방위주재관 초치 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218154400504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "국방부, 日 독도 영유권 억지 주장 되풀이에 \"단호히 대응할 것\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218137500504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "브런슨 주한미군사령관, 퇴임 앞둔 진영승 합참의장 '환송식' | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218099800504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "美 아시아계 대상 범죄 우려에…외교부, 안전대책 점검회의 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218007951001": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "李대통령, 페루 공식방문 마무리…한미정상회담위해 다시 미국行(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218007900001": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "李대통령, 페루 공식방문 마무리…한미정상회담위해 다시 미국行 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218014300001": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "韓美정상, 내일 네번째 대좌…안보협의·조선협력 진전 '촉각' | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261218019000371": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "\"한일협정 61주년인데…\" 반크, 日 '오구라유물' 반환 회피 규탄 | 연합뉴스"
+   "title": "[한미정상회담] 李대통령 옆에서 골프스윙하더니…트럼프 이내 '비즈니스 회담' | 연합뉴스"
   }
  }
 }
