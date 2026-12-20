@@ -1,23 +1,77 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T02:27:46.255673",
+ "generated_at": "2026-12-20T08:44:58.131683",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 8,
- "n_coded": 8,
- "n_relevant": 1,
+ "n_articles": 32,
+ "n_coded": 32,
+ "n_relevant": 11,
  "stats": {
-  "api_calls": 8,
+  "api_calls": 24,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 82334,
-  "input_uncached": 1924,
+  "cache_read": 270526,
+  "input_uncached": 4069,
   "folded": 0
  },
  "articles": {
+  "https://cunews.net/detail.php?number=174798&thread=22r10%20style=": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 20,
+   "title": "인천시교육청, 일본 요코하마와 ‘읽걷쓰AI’ 미래교육 협력 확대 : 연합시민의소리"
+  },
+  "https://www.stiripesurse.ro/donald-trump-anunta-o-posibila-intalnire-cu-kim-jong-un-in-2027-si-avertizeaza-ca-sua-si-ar-putea-retrage-trupele-din-coreea-de-sud_3945974": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 20,
+   "title": "Donald Trump anunţă o posibilă întâlnire cu Kim Jong-un în 2027 şi avertizează că SUA şi-ar putea retrage trupele din Coreea de Sud"
+  },
+  "https://373news.com/news/national/oricon/detail/2501065/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "大沢あかね＆堀未央奈、韓国旅2ショット　場所は“ソウルじゃない”…韓服姿を披露 | ORICON NEWS | 国内海外のニュース | 南日本新聞デジタル"
+  },
+  "https://www.yamagata-np.jp/oricon/print.php?id=2501065": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "大沢あかね＆堀未央奈、韓国旅2ショット　場所は“ソウルじゃない”…韓服姿を披露｜山形新聞"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261220/135231741/1": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "한국인 7명, 中서 ‘불법 포교’ 처벌 추정…“사업 목적” 입국 뒤 선교 활동｜동아일보"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295744&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "국힘 \"사진 챙긴 대통령\"... 민주당 \"정상외교 성과 폄하 급급\" - 오마이뉴스"
+  },
+  "https://www.etoday.co.kr/news/view/2663062": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "외신 “트럼프, 무역적자에 주한미군 연계”⋯동맹 압박 수위 주목 - 이투데이"
+  },
   "http://www.northkoreatimes.com/news/279513958/trump-threatens-to-pull-us-troops-from-south-korea": {
    "tags": {
     "v1": "yes",
@@ -30,12 +84,60 @@
    "mentions": 10,
    "title": "Trump threatens to pull US troops from South Korea"
   },
-  "https://biz.heraldcorp.com/article/10974263": {
+  "https://www.koreaherald.com/article/10975028": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Lee heads home after G20 summit, talks with Fujimori, Trump - The Korea Herald"
+  },
+  "https://www.netnewsledger.com/2026/12/19/trump-raises-prospect-of-meeting-north-koreas-kim-in-2027/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "NetNewsLedger - Trump Raises Prospect of Meeting North Korea’s Kim in 2027"
+  },
+  "https://www.koreaherald.com/article/10975006": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "S. Korea on track to revive talks with US on nuclear-powered submarines, nuclear power program - The Korea Herald"
+  },
+  "https://www.liputan6.com/global/read/8357239/trump-ancam-tarik-pasukan-as-dari-korsel-jika-kesepakatan-dagang-dan-militer-tak-tercapai": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Trump Ancam Tarik Pasukan AS dari Korsel jika Kesepakatan Dagang dan Militer Tak Tercapai"
+  },
+  "https://www.etoday.co.kr/news/view/2662977": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "구글·아마존·MS도 원전 확보 경쟁…한국 원전 기자재 수출길 넓어진다 - 헤럴드경제"
+   "title": "한미 자율차 표준화 공동 로드맵 발간⋯북미 진출 '기술 나침반' - 이투데이"
   },
   "https://myfox28columbus.com/news/local/four-hospitalized-after-head-on-collision-in-west-columbus-friday-south-wayne-avenue-chrysler-300-eakin-road-hyundai-elantra-yellow-line-crash-vehicle-grant-medical-center-stable-condition-accident-investigation-unit": {
    "tags": {
@@ -44,12 +146,104 @@
    "mentions": 6,
    "title": "Four hospitalized after head-on collision in West Columbus"
   },
+  "https://biz.heraldcorp.com/article/10974263": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "구글·아마존·MS도 원전 확보 경쟁…한국 원전 기자재 수출길 넓어진다 - 헤럴드경제"
+  },
+  "https://www.ilyo.co.kr/?ac=article_view&entry_id=514156": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "마러라고에서 마주앉은 ‘동병상련’ 한미 정상…‘한방’은 없었다 | 일요신문"
+  },
+  "https://www.koreaherald.com/article/10975104": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "160",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "Hyundai, Kia feel China's squeeze abroad - The Korea Herald"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01600646645680488&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "김정은 만나겠다는 트럼프…‘코리아 패싱’ 막을 수 있나"
+  },
+  "https://theshillongtimes.com/2026/12/20/trump-threatens-us-troop-pullout-from-south-korea/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Trump threatens US troop pullout from South Korea | The Shillong Times"
+  },
+  "https://www.prokerala.com/news/articles/a1851272.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "South Korean President Lee heads home after G20 summit, talks with Fujimori and Trump"
+  },
+  "https://www.koreatimes.co.kr/southkorea/politics/20261220/lee-heads-home-after-g20-summit-talks-with-fujimori-trump": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Lee heads home after G20 summit, talks with Fujimori, Trump - The Korea Times"
+  },
+  "https://www.eurasiareview.com/20122026-south-koreas-naval-expansion-in-gulf-and-cost-of-balancing-between-us-and-iran-analysis/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "South Korea’s Naval Expansion In Gulf And Cost Of Balancing Between US And Iran - Analysis - Eurasia Review"
+  },
+  "http://www.jpost.com/american-politics/article-918711": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Donald Trump to press Gadi Eisenkot on Gaza, Lebanon, Syria, and Iran at Mar-a-Lago meeting | The Jerusalem Post"
+  },
+  "https://www.yna.co.kr/view/AKR20261220028700083": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "中, 한국인 추정 외국인 '불법 선교'로 잇따라 처벌·추방 | 연합뉴스"
+  },
   "https://www.yna.co.kr/view/AKR20261220012200072": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
    "title": "흥남철수 美항해사 \"무기는 총 한정뿐…韓피란민들은 차분했다\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261220041500504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한단신] 국제역도연맹 대회서 금메달 획득한 北 선수단 귀국 | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261220005651504": {
    "tags": {
@@ -58,12 +252,36 @@
    "mentions": 1,
    "title": "김정은, 전원회의서 '중요연설'…세부내용 베일속 대미 메시지 주목(종합) | 연합뉴스"
   },
+  "https://www.yna.co.kr/view/AKR20261220031300504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[한미정상회담] 톱다운 돌파구 없었던 전작권…'2028 전환' 시간표 실현 가능성은 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261220025100504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "[한미정상회담] \"트럼프 '철수 압박'에 안보 불확실성↑…핵잠 로드맵 아쉬워\" | 연합뉴스"
+  },
   "https://www.yna.co.kr/view/AKR20261220021500001": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "국힘 \"한미정상회담, 퍼주기·안보 불안만 남아…마러라고 참사\" | 연합뉴스"
+   "title": "[한미정상회담] 국힘 \"퍼주기·안보 불안만 남아…마러라고 참사\" | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261220000400001": {
    "tags": {
