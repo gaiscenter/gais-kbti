@@ -1,29 +1,69 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T09:35:17.938572",
+ "generated_at": "2026-12-22T18:17:37.351537",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 92,
- "n_coded": 92,
- "n_relevant": 27,
+ "n_articles": 124,
+ "n_coded": 124,
+ "n_relevant": 33,
  "stats": {
-  "api_calls": 68,
+  "api_calls": 32,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 788054,
-  "input_uncached": 21397,
+  "cache_read": 364622,
+  "input_uncached": 7302,
   "folded": 0
  },
  "articles": {
+  "https://ottawasun.com/press-releases/business-wire/k-beauty-brand-skin1004s-first-u-s-store-named-best-medium-retail-space-of-2026-by-interior-design/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 24,
+   "title": "K-Beauty Brand SKIN1004's First U.S. Store Named Best Medium Retail Space of 2026 by Interior Design - Ottawa Sun"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=05490726645681144&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 20,
+   "title": "`한동훈 봉변` 영남대서도…'曺 탄핵 규탄' 학생총회 개최"
+  },
   "https://www.mining.com/web/trump-imposes-100-tariff-on-us-anthracite-coal-imports/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 17,
    "title": "Trump imposes 100% tariff on US anthracite coal imports - MINING.COM"
+  },
+  "https://www.etnews.com/20261222000277": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "美 '150일 동조'·中 '자율성 촉구'…韓 반도체, 미·중 동시 압박 직면 - 전자신문"
+  },
+  "https://www.ibtimes.com.au/south-korean-stocks-fall-us-chip-export-curbs-1881415": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "KOSPI Slides 1.3% Below 5,220 as US Chip Export Curbs Hit Samsung and SK Hynix and Foreign Investors Sell"
+  },
+  "https://www.ibtimes.com.au/china-reports-mers-cases-xinjiang-one-death-1881537": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "China Confirms Rare MERS Cases and One Death in Urumqi as WHO Hunts for Source With No Camel or Travel Link"
   },
   "https://www.edaily.co.kr/News/Read?newsId=04670726645681144&mediaCodeNo=257": {
    "tags": {
@@ -32,24 +72,64 @@
    "mentions": 10,
    "title": "민관 AI 협력 성과 192건…해외 진출·산업 현장 적용 확대"
   },
-  "https://world.kbs.co.kr/service/news_view.htm?lang=i&Seq_Code=83941": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Korsel dan AS Sepakati Target Tahun Pengalihan OPCON, Diumumkan Awal Tahun Depan"
-  },
-  "https://www.teknoblog.com/samsung-cash-paypal-ingiltere/": {
+  "https://biz.chosun.com/industry/car/2026/12/22/C63HCMSIQREPPPXJZPGSCNCLVU/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Samsung Cash Ä°ngiltereâye PayPal ile gelebilir"
+   "title": "車기자협회, ‘2026 자동차인’ 혁신상에 박민우 현대차 사장 선정 - 조선비즈"
+  },
+  "https://www.hankookilbo.com/news/article/A2026122218080001536": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "\"주일미군 분담금 5년간 1조엔대 후반 조율\"... 커진 美 방위비 압박-국제ㅣ한국일보"
+  },
+  "https://sputnikglobe.com/20261222/kim-jong-un-expresses-satisfaction-with-state-of-north-koreas-nuclear-forces-1125286100.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Kim Jong-un Expresses Satisfaction With State of North Korea's Nuclear Forces"
+  },
+  "https://www.almanar.com.lb/article/1477337/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "كيم يعلن اتخاذ تدابير جديدة لتعزيز وضع كوريا الشمالية النووي – قناة المنار"
+  },
+  "https://navbharattimes.indiatimes.com/business/business-news/china-robot-export-curbs-india-robotics-business-opportunity/articleshow/136949252.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "चीन-अमेरिका की लड़ाई में भारत का फायदा! बीजिंग ने रोबोट एक्सपोर्ट पर लगाई लगाम, बड़ा मौका या चुनौती? - china robot export curbs india robotics business opportunity - Navbharat Times"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03548966645681144&mediaCodeNo=257": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "美 요구는 3배였다…日, 주일미군 주둔비 역대 최대 증액 추진"
+  },
+  "https://zdnet.co.kr/view/?no=20261222093048": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "스테이지파이브, 휴대폰 번호로 AI 에이전트 인증 추진 - ZDNet korea"
   },
   "https://www.ratopati.com/story/613357/north-koreas-nuclear-and-missile-power-is-growing": {
    "tags": {
@@ -72,36 +152,31 @@
    "mentions": 10,
    "title": "씨네21 추천도서 - <경계로 지은 집>"
   },
-  "https://www.etnews.com/20261222000277": {
+  "https://world.kbs.co.kr/service/news_view.htm?lang=i&Seq_Code=83941": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
-    "v4": "economic",
-    "v5": "100",
+    "v4": "diplomatic",
+    "v5": "040",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "美 '150일 동조'·中 '자율성 촉구'…韓 반도체, 미·중 동시 압박 직면 - 전자신문"
+   "title": "Korsel dan AS Sepakati Target Tahun Pengalihan OPCON, Diumumkan Awal Tahun Depan"
   },
-  "https://www.edaily.co.kr/News/Read?newsId=03548966645681144&mediaCodeNo=257": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "100",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "美 요구는 3배였다…日, 주일미군 주둔비 역대 최대 증액 추진"
-  },
-  "https://www.koreaherald.com/article/10977331": {
+  "https://www.kmib.co.kr/article/20261222500212": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Seoul 'in talks' with U.S. over commercial viability of Alaska LNG project: minister - The Korea Herald"
+   "title": "“트럼프, 동맹을 ‘구독 서비스’처럼 대해⋯핵잠 진전 없어” 美 전문가 - 국민일보"
+  },
+  "https://www.fnnews.com/news/202612221820546440": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "[단독] 베트남 \"닌투언 2호기, 韓이 적합\" 50조 원전 수주 '9부 능선' 넘었다 - 파이낸셜뉴스"
   },
   "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-estados-unidos-donald-trump-anuncia-encuentro-con-el-lider-de-corea-del-norte-kim-jong-un-el-proximo-ano-3611055": {
    "tags": {
@@ -110,12 +185,45 @@
    "mentions": 10,
    "title": "Presidente de Estados Unidos, Donald Trump anuncia encuentro con el líder de Corea del Norte, Kim Jong-un, el próximo año"
   },
-  "https://zdnet.co.kr/view/?no=20261222093048": {
+  "https://www.koreaherald.com/article/10977331": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "스테이지파이브, 휴대폰 번호로 AI 에이전트 인증 추진 - ZDNet korea"
+   "title": "Seoul 'in talks' with U.S. over commercial viability of Alaska LNG project: minister - The Korea Herald"
+  },
+  "https://www.14ymedio.com/internacional/trump-anuncia-reunion-lider-norcoreano_1_1134689.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Corea del Norte: Trump anuncia reunión con Kim Jong-un, el próximo año"
+  },
+  "https://www.teknoblog.com/samsung-cash-paypal-ingiltere/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung Cash Ä°ngiltereâye PayPal ile gelebilir"
+  },
+  "https://www.hani.co.kr/arti/economy/car/1293229.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "‘2026 자동차인’에 박민우·정대진·양일영·정찬희"
+  },
+  "https://www.auto-swiat.pl/uzywane/co-warto-kupic/najbardziej-bezawaryjne-samochody-to-wyjatkowy-ranking/27t21rb": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Najbardziej bezawaryjne samochody. To wyjÄtkowy ranking"
   },
   "https://www.fnnews.com/news/202612220848537763": {
    "tags": {
@@ -138,64 +246,12 @@
    "mentions": 10,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds | KELO-AM"
   },
-  "https://www.14ymedio.com/internacional/trump-anuncia-reunion-lider-norcoreano_1_1134689.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "030",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Corea del Norte: Trump anuncia reunión con Kim Jong-un, el próximo año"
-  },
-  "https://www.kmib.co.kr/article/20261222500212": {
+  "https://www.news24.com/business/markets/commodities/us-imposes-100-tariff-on-import-of-anthracite-coal-on-national-security-grounds-20261222/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "“트럼프, 동맹을 ‘구독 서비스’처럼 대해⋯핵잠 진전 없어” 美 전문가 - 국민일보"
-  },
-  "https://www.almanar.com.lb/article/1477337/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "كيم يعلن اتخاذ تدابير جديدة لتعزيز وضع كوريا الشمالية النووي – قناة المنار"
-  },
-  "https://www.ibtimes.com.au/south-korean-stocks-fall-us-chip-export-curbs-1881415": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "KOSPI Slides 1.3% Below 5,220 as US Chip Export Curbs Hit Samsung and SK Hynix and Foreign Investors Sell"
-  },
-  "https://www.rp.pl/polityka/art45672201-korea-polnocna-nie-odda-bomby-atomowej-kim-wyznacza-cele-na-2027-rok-i-zbroi-sie-dalej": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Korea Północna rozbuduje arsenał atomowy. Plany Kim Dzong Una na 2027 rok - rp.pl"
-  },
-  "https://www.soompi.com/article/1899305wpp/lee-byung-hun-and-han-ji-mins-undercover-lives-are-put-at-risk-by-neighbor-lee-hee-joon-in-new-drama-the-koreans": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Lee Byung Hun And Han Ji Min’s Undercover Lives Are Put At Risk By Neighbor Lee Hee Joon In New Drama “The Koreans” | Soompi"
-  },
-  "https://www.digitimes.com/news/a20261222PD225/data-aleees-fuel-lithium-production.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "US-China-Korea LFP supply chain battle puts Aleees at key pivot"
+   "title": "US imposes 100% tariff on import of anthracite coal on national security grounds – news24"
   },
   "https://www.business-standard.com/world-news/trump-sets-100-tariff-on-anthracite-coal-imports-citing-steel-security-126122200405_1.html": {
    "tags": {
@@ -204,6 +260,27 @@
    "mentions": 8,
    "title": "Trump sets 100% tariff on anthracite coal imports, citing steel security"
   },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296345&PAGE_CD=N0002&CMPT_CD=M0117": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "\"북미 정상회담 흐름 살아있어... 다자 협력으로 돌파구 열어야\" - 오마이뉴스"
+  },
+  "https://www.protothema.gr/world/article/1930997/thanatiforos-koronoios-xana-stin-kina-mustirio-gia-ton-pou-o-tropos-metadosis-tou-mers/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του MERS"
+  },
+  "https://www.rp.pl/polityka/art45672201-korea-polnocna-nie-odda-bomby-atomowej-kim-wyznacza-cele-na-2027-rok-i-zbroi-sie-dalej": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Korea Północna rozbuduje arsenał atomowy. Plany Kim Dzong Una na 2027 rok - rp.pl"
+  },
   "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago": {
    "tags": {
     "v1": "no"
@@ -211,12 +288,19 @@
    "mentions": 8,
    "title": "Ex-WTO Deputy Chief: China Has \"Severely Undermined\" The System It Joined 25 Years Ago | ZeroHedge"
   },
-  "https://www.vesti.bg/sviat/smyrten-sluchaj-ot-opasen-koronavirus-v-kitaj-szo-razsledva-tri-infekcii-s-mers-6279749": {
+  "https://www.zigwheels.com/news-features/general-news/2026-honda-alpha-ev-short-review-what-we-liked-what-needs-to-improve/58522/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Смъртен случай от опасен коронавирус в Китай: СЗО разследва три инфекции с MERS|Vesti.bg"
+   "title": "2026 Honda Alpha EV Short Review: What We Liked & What Needs To Improve  - ZigWheels"
+  },
+  "https://news.az/news/why-is-north-korea-expanding-its-nuclear-forces-and-what-are-the-global-risks": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Why is North Korea expanding its nuclear forces, and what are the global risks?  | News.az"
   },
   "https://openthemagazine.com/world/kim-jong-un-vows-to-expand-north-koreas-nuclear-arsenal-in-2027-additional-decisive-measures-announced": {
    "tags": {
@@ -230,12 +314,19 @@
    "mentions": 8,
    "title": "Kim Jong Un Pledges to Expand North Korea's Nuclear Arsenal by 2027 Amid Strategic Ambitions"
   },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296345&PAGE_CD=N0002&CMPT_CD=M0117": {
+  "https://www.vesti.bg/sviat/smyrten-sluchaj-ot-opasen-koronavirus-v-kitaj-szo-razsledva-tri-infekcii-s-mers-6279749": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "\"북미 정상회담 흐름 살아있어... 다자 협력으로 돌파구 열어야\" - 오마이뉴스"
+   "title": "Смъртен случай от опасен коронавирус в Китай: СЗО разследва три инфекции с MERS|Vesti.bg"
+  },
+  "https://www.digitimes.com/news/a20261222PD225/data-aleees-fuel-lithium-production.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "US-China-Korea LFP supply chain battle puts Aleees at key pivot"
   },
   "https://www.sbctv.gr/2026/12/%CE%B1%CF%83%CE%B9%CE%B1%CF%84%CE%B9%CE%BA%CE%B5%CF%82-%CE%B1%CE%B3%CE%BF%CF%81%CE%B5%CF%82-118/": {
    "tags": {
@@ -244,19 +335,12 @@
    "mentions": 8,
    "title": "Ασία: Ο Kospi υποχωρεί, ενώ Χονγκ Κονγκ και Ιαπωνία ενισχύονται"
   },
-  "https://www.protothema.gr/world/article/1930997/thanatiforos-koronoios-xana-stin-kina-mustirio-gia-ton-pou-o-tropos-metadosis-tou-mers/": {
+  "https://www.soompi.com/article/1899305wpp/lee-byung-hun-and-han-ji-mins-undercover-lives-are-put-at-risk-by-neighbor-lee-hee-joon-in-new-drama-the-koreans": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του MERS"
-  },
-  "https://news.az/news/why-is-north-korea-expanding-its-nuclear-forces-and-what-are-the-global-risks": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Why is North Korea expanding its nuclear forces, and what are the global risks?  | News.az"
+   "title": "Lee Byung Hun And Han Ji Min’s Undercover Lives Are Put At Risk By Neighbor Lee Hee Joon In New Drama “The Koreans” | Soompi"
   },
   "https://www.edaily.co.kr/News/Read?newsId=04011446645681144&mediaCodeNo=257": {
    "tags": {
@@ -284,6 +368,46 @@
    "mentions": 6,
    "title": "버즈니, 신세계면세점 온라인몰에 `에이플러스AI` 공급 - 디지털데일리"
   },
+  "https://english.ckgsb.edu.cn/knowledge/article/chinas-pivot-west/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Chengdu–Chongqing: China’s Pivot West - CKGSB Knowledge"
+  },
+  "https://www.lbc.co.uk/article/mers-virus-china-confirms-first-cases-since-2015-including-one-death-5HjdpnH_2/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Mers virus: China confirms first case since 2015 as health officials race to find source | LBC"
+  },
+  "https://www.globaltimes.cn/page/202612/1376707.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Inside Chinaâs first school of rare and endangered disciplines - Global Times"
+  },
+  "https://www.hani.co.kr/arti/international/china/1293217.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "트럼프 서명만 남은 ‘반도체 통제법’…미중 무역휴전 흔들리나"
+  },
+  "https://www.thejournal.ie:443/trump-south-korea-troop-threat-7264331-Dec2026/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Trump threatens to pull troops from South Korea unless trade deal agreed"
+  },
   "https://www.moneycontrol.com/world/kim-jong-un-stresses-nuclear-red-line-after-trump-s-overture-article-14109022.html": {
    "tags": {
     "v1": "yes",
@@ -295,6 +419,25 @@
    },
    "mentions": 6,
    "title": "Kim Jong Un stresses nuclear red line after Trump's overture"
+  },
+  "https://screenrant.com/disney-the-koreans-show-teaser-first-look-the-americans-remake/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Disney's New 2027 Spy Thriller Remakes Award-Winning Series In First Look"
+  },
+  "https://cyprusnews.eu/strategist/seoul-kai-ouasigkton-xananoigoun-tis-synomilies-gia-tin-asfaleia-meta-ti-synantisi-li-trab/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Σεούλ και Ουάσιγκτον ξανανοίγουν τις συνομιλίες για την ασφάλεια μετά τη συνάντηση Λι–Τραμπ - CyprusNews.eu"
   },
   "https://www.edaily.co.kr/News/Read?newsId=02860166645681144&mediaCodeNo=257": {
    "tags": {
@@ -308,12 +451,19 @@
    "mentions": 6,
    "title": "HD현대중공업, 이지스구축함  '다산정약용함' 해군에 조기 인도"
   },
-  "https://www.financial-news.co.uk/trump-imposes-100-tariff-on-us-anthracite-coal-imports/": {
+  "https://www.digit.in/news/mobile-phones/google-pixel-11-11-pro-11-pro-xl-and-11-pro-fold-prices-may-soon-increase-by-up-to-rs-15000-check-tipped-variant-wise-prices.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "Trump imposes 100% tariff on US anthracite coal imports - Financial News"
+   "title": "Google Pixel 11, 11 Pro, 11 Pro XL and 11 Pro Fold prices may soon increase by up to Rs 15,000: Check tipped variant-wise prices"
+  },
+  "https://www.inquisitr.com/kim-jong-un-nuclear-buildup-north-korea/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 5,
+   "title": "Just a moment..."
   },
   "https://www.freemalaysiatoday.com/category/business/2026/12/22/seoul-denies-us-demanded-fair-trade-chief-s-dismissal-over-coupang": {
    "tags": {
@@ -327,19 +477,19 @@
    "mentions": 5,
    "title": "Seoul denies US demanded fair trade chief’s dismissal over Coupang | FMT"
   },
-  "https://www.inquisitr.com/kim-jong-un-nuclear-buildup-north-korea/": {
+  "https://www.financial-news.co.uk/trump-imposes-100-tariff-on-us-anthracite-coal-imports/": {
    "tags": {
-    "v1": "unjudgeable"
+    "v1": "no"
    },
    "mentions": 5,
-   "title": "Just a moment..."
+   "title": "Trump imposes 100% tariff on US anthracite coal imports - Financial News"
   },
-  "https://news.crossmap.com/2026/12/21/billy-graham-s-granddaughter-now-us-religious-freedom-ambassador-power-of-people-s-prayers-cbn/": {
+  "https://www.albayan.ae/opinions/articles/1573547": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Billy Graham's Granddaughter Now US Religious Freedom Ambassador: 'Power of People's Prayers' | CBN - Crossmap News"
+   "title": "ماذا وراء زيارة زعيم كوريا الشمالية للصين؟"
   },
   "https://vietnam.vnanet.vn/english/tin-van/vietnam-russia-cooperation-moves-towards-tangible-results-483302.html": {
    "tags": {
@@ -348,12 +498,12 @@
    "mentions": 4,
    "title": "Vietnam-Russia cooperation moves towards tangible results"
   },
-  "https://www.unian.net/world/iran-rossiya-i-kitay-obhodyat-sankcii-ssha-strategiya-perestala-rabotat-13598904.html": {
+  "https://www.washingtonexaminer.com/op-eds/4841809/north-korea-party-meeting-2027-strategy-party-consolidation/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Иран, Россия и Китай обходят санкции США - стратегия перестала работать"
+   "title": "North Korea's 2027 strategy: A nuclear and economic mystery"
   },
   "https://zn.ua/ukr/WORLD/kim-chen-in-okresliv-jadernu-chervonu-liniju-pislja-sprob-trampa-vidnoviti-dialoh-bloomberg.html": {
    "tags": {
@@ -367,6 +517,20 @@
    "mentions": 4,
    "title": "Загроза з боку КНДР - Кім Чен Ин заявив, що не допустить перегляду ядерного статусу Пхеньяна – ZN.ua"
   },
+  "https://news.crossmap.com/2026/12/21/billy-graham-s-granddaughter-now-us-religious-freedom-ambassador-power-of-people-s-prayers-cbn/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Billy Graham's Granddaughter Now US Religious Freedom Ambassador: 'Power of People's Prayers' | CBN - Crossmap News"
+  },
+  "https://www.unian.net/world/iran-rossiya-i-kitay-obhodyat-sankcii-ssha-strategiya-perestala-rabotat-13598904.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Иран, Россия и Китай обходят санкции США - стратегия перестала работать"
+  },
   "https://www.lematin.ch/story/coree-du-nord-kim-jong-un-veut-encore-renforcer-son-arsenal-nucleaire-103689919": {
    "tags": {
     "v1": "yes",
@@ -379,17 +543,19 @@
    "mentions": 4,
    "title": "Corée du Nord: Kim Jong Un veut encore renforcer son arsenal nucléaire - lematin.ch"
   },
-  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting": {
+  "https://www.prokerala.com/news/articles/a1852038.html": {
    "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "010",
-    "conf": "high"
+    "v1": "no"
    },
    "mentions": 4,
-   "title": "NK leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting - The Korea Times"
+   "title": "South Korean President Lee rejects criticism of receiving 'unjust demands' at summit with Trump"
+  },
+  "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-could-contribute-to-australias-aukus-submarine-effort-envoy-says": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Korea could contribute to Australia's AUKUS submarine effort, envoy says - The Korea Times"
   },
   "https://www.edaily.co.kr/News/Read?newsId=03850726645681144&mediaCodeNo=257": {
    "tags": {
@@ -403,19 +569,24 @@
    "mentions": 4,
    "title": "김정은, 핵무력 강화노선 재확인…당·정·군 지도부 재편(종합)"
   },
-  "https://www.prokerala.com/news/articles/a1852038.html": {
+  "https://www.straitstimes.com/asia/east-asia/mers-cases-in-china-unusual-but-not-alarming-say-experts": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "South Korean President Lee rejects criticism of receiving 'unjust demands' at summit with Trump"
+   "title": "MERS cases in China unusual but not alarming | The Straits Times"
   },
-  "https://www.albayan.ae/opinions/articles/1573547": {
+  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
    },
    "mentions": 4,
-   "title": "ماذا وراء زيارة زعيم كوريا الشمالية للصين؟"
+   "title": "NK leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting - The Korea Times"
   },
   "https://www.ddaily.co.kr:443/page/view/2026122115340675594": {
    "tags": {
@@ -424,24 +595,69 @@
    "mentions": 4,
    "title": "[롱런의 법칙] 한국의 ‘정’(情)은 어떻게 세계로 갔나…오리온 초코파이 52년 - 디지털데일리"
   },
-  "https://www.straitstimes.com/asia/east-asia/mers-cases-in-china-unusual-but-not-alarming-say-experts": {
+  "https://www.bgr.com/2349315/cheaper-phones-buy-instead-motorola-signature-27/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 4,
-   "title": "MERS cases in China unusual but not alarming | The Straits Times"
+   "mentions": 3,
+   "title": "5 Cheaper Phones To Buy Instead Of The Motorola Signature 27"
   },
-  "https://whbl.com/2026/12/22/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says/": {
+  "https://www.wsws.org/en/articles/2026/12/22/zqsq-d22.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Workers Struggles: The Americas - World Socialist Web Site"
+  },
+  "https://mymixfm.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds | 100.7 MIX-FM | Today's Hit Music | Terre Haute, IN"
+  },
+  "https://theasian.asia/archives/205880": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "AJA Newsbites – December 22, 2026 - THE AsiaN"
+  },
+  "https://www.naturalnews.com/2026-12-21-trump-seeks-meeting-with-kim-jong-un.html": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "040",
+    "v5": "030",
     "conf": "high"
    },
    "mentions": 3,
-   "title": "South Korea, US to resume nuclear submarine talks after summit, Seoul official says | 1330 & 101.5 WHBL"
+   "title": "Trump Says He Seeks Meeting With Kim Jong Un   â NaturalNews.com"
+  },
+  "https://www.nbcnews.com/world/north-korea/north-korea-bolster-nuclear-forces-kim-jong-un-cites-hostile-threats-rcna615930": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "North Korea to bolster nuclear forces as Kim Jong Un cites ‘hostile’ threats"
+  },
+  "https://www.hngn.com/articles/274193/20261221/seoul-says-us-troop-cuts-never-discussed-after-trump-warning.htm": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "Seoul Says US Troop Cuts Never Discussed After Trump Warning"
   },
   "https://www.koreaherald.com/article/10977465": {
    "tags": {
@@ -467,31 +683,17 @@
    "mentions": 3,
    "title": "Cheong Wa Dae denies report US demanded FTC chief's replacement ahead of Lee-Trump summit - The Korea Times"
   },
-  "https://www.wsws.org/en/articles/2026/12/22/zqsq-d22.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "Workers Struggles: The Americas - World Socialist Web Site"
-  },
-  "https://theasian.asia/archives/205880": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "AJA Newsbites – December 22, 2026 - THE AsiaN"
-  },
-  "https://www.naturalnews.com/2026-12-21-trump-seeks-meeting-with-kim-jong-un.html": {
+  "https://whbl.com/2026/12/22/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says/": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "030",
+    "v5": "040",
     "conf": "high"
    },
    "mentions": 3,
-   "title": "Trump Says He Seeks Meeting With Kim Jong Un   â NaturalNews.com"
+   "title": "South Korea, US to resume nuclear submarine talks after summit, Seoul official says | 1330 & 101.5 WHBL"
   },
   "https://www.koreaherald.com/article/10976982": {
    "tags": {
@@ -505,24 +707,12 @@
    "mentions": 3,
    "title": "Cheong Wa Dae denies report US demanded FTC chief's replacement ahead of Lee-Trump summit - The Korea Herald"
   },
-  "https://www.hngn.com/articles/274193/20261221/seoul-says-us-troop-cuts-never-discussed-after-trump-warning.htm": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 3,
-   "title": "Seoul Says US Troop Cuts Never Discussed After Trump Warning"
-  },
-  "https://mymixfm.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/": {
+  "https://asianews.network/japans-revised-national-security-strategy-draws-praise-from-us-britain-condemnation-from-china-russia-north-korea/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 3,
-   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds | 100.7 MIX-FM | Today's Hit Music | Terre Haute, IN"
+   "mentions": 2,
+   "title": "Japan’s revised National Security Strategy draws praise from US, Britain; condemnation from China, Russia, North Korea – Asia News Network"
   },
   "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know": {
    "tags": {
@@ -530,46 +720,6 @@
    },
    "mentions": 2,
    "title": "MERS cases confirmed in China: Here’s what you need to know | Health News | Al Jazeera"
-  },
-  "https://www.sbctv.gr/2026/12/%CE%B4%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%B7-%CE%B5%CE%BD%CE%BF%CF%84%CE%B7%CF%84%CE%B1/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Νότια Κορέα: Ο Λι ζητεί ενότητα μετά τις επικρίσεις για ΗΠΑ"
-  },
-  "https://www.koreaherald.com/article/10977644": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "The many faces of humanity, under one roof - The Korea Herald"
-  },
-  "https://whbl.com/2026/12/21/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "North Korea adopts new measures to bolster nuclear forces, Kim says | 1330 & 101.5 WHBL"
-  },
-  "https://www.koreaherald.com/article/10977450": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Worxphere names former Hanatour CEO as new chief - The Korea Herald"
-  },
-  "https://asianews.network/japans-revised-national-security-strategy-draws-praise-from-us-britain-condemnation-from-china-russia-north-korea/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Japan’s revised National Security Strategy draws praise from US, Britain; condemnation from China, Russia, North Korea – Asia News Network"
   },
   "https://www.koreaherald.com:443/article/10976137": {
    "tags": {
@@ -583,13 +733,6 @@
    "mentions": 2,
    "title": "Trump wants to meet Kim. But who needs whom? - The Korea Herald"
   },
-  "https://www.koreaherald.com/article/10977213": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald"
-  },
   "https://thefrontierpost.com/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/": {
    "tags": {
     "v1": "yes",
@@ -602,12 +745,31 @@
    "mentions": 2,
    "title": "North Korea adopts new measures to bolster nuclear forces, Kim says – The Frontier Post"
   },
-  "https://www.hani.co.kr/arti/english_edition/e_national/1293113.html": {
+  "https://whbl.com/2026/12/21/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "North Korea adopts new measures to bolster nuclear forces, Kim says | 1330 & 101.5 WHBL"
+  },
+  "https://www.dw.com/en/can-west-fend-off-north-koreas-cryptocurrency-hackers/a-80277793": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "[News analysis] Lee’s approval falls below 30% for first time as base sours on him"
+   "title": "Can West fend off North Korea's cryptocurrency hackers?"
+  },
+  "https://www.koreaherald.com/article/10977213": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald"
   },
   "https://www.westernadvocate.com.au/story/9413049/nkorea-adopts-new-measures-to-bolster-nuclear-forces/": {
    "tags": {
@@ -621,6 +783,60 @@
    "mentions": 2,
    "title": "NKorea adopts new measures to bolster nuclear forces | Western Advocate | Bathurst, NSW"
   },
+  "https://www.hani.co.kr/arti/english_edition/e_national/1293113.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "[News analysis] Lee’s approval falls below 30% for first time as base sours on him"
+  },
+  "https://www.sbctv.gr/2026/12/%CE%B4%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%B7-%CE%B5%CE%BD%CE%BF%CF%84%CE%B7%CF%84%CE%B1/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Νότια Κορέα: Ο Λι ζητεί ενότητα μετά τις επικρίσεις για ΗΠΑ"
+  },
+  "https://24tv.ua/ru/impichment-trampa-raskol-sredi-respublikancev-ugroza-dlja-nato_n3230499": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Импичмент Трампа - раскол среди республиканцев и угроза для НАТО"
+  },
+  "https://24tv.ua/impichment-trampa-rozkol-sered-respublikantsiv-zagroza-dlya-nato_n3230236": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Імпічмент Трампа - розкол серед республіканців та загроза для НАТО"
+  },
+  "https://www.koreaherald.com/article/10977644": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "The many faces of humanity, under one roof - The Korea Herald"
+  },
+  "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-us-to-announce-target-year-for-opcon-transfer-in-early-2027": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Korea, US to announce target year for OPCON transfer in early 2027 - The Korea Times"
+  },
+  "https://www.koreaherald.com/article/10977450": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Worxphere names former Hanatour CEO as new chief - The Korea Herald"
+  },
   "https://www.digitimes.com/news/a20261221PD219/samsung-investment-texas-production-hbm.html": {
    "tags": {
     "v1": "no"
@@ -628,12 +844,12 @@
    "mentions": 2,
    "title": "Samsung bets additional US$96 billion in Texas to balance US tariff pressure, South Korea's tech security"
   },
-  "https://maritime-executive.com/article/south-korea-puts-commercial-limits-on-alaska-lng-investment": {
+  "https://www.northcountrypublicradio.org/news/npr/g-s1-160673/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "South Korea Puts Commercial Limits on Alaska LNG Investment"
+   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction | NCPR News"
   },
   "https://www.voakorea.com/a/third-party-intervention-part-1-/8238546.html": {
    "tags": {
@@ -660,6 +876,44 @@
    },
    "mentions": 1,
    "title": "North Korea adopts new measures to strengthen nuclear arsenal | Conflict News | Al Jazeera"
+  },
+  "https://maritime-executive.com/article/south-korea-puts-commercial-limits-on-alaska-lng-investment": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "South Korea Puts Commercial Limits on Alaska LNG Investment"
+  },
+  "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/trump-likely-to-continue-to-seek-summit-with-n-koreas-kim-in-2027-think-tank": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "020",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Trump likely to continue to seek summit with N. Korea's Kim in 2027: think tank - The Korea Times"
+  },
+  "https://www.yna.co.kr/view/AKR20261222183100073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "한국 다시 앞선 일본…\"작년 1인당 GDP 6달러 차로 역전\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261222181900009": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "美, 동맹국에 '국방기술 이전' 규제 완화…한국도 포함 | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261222108800009": {
    "tags": {
