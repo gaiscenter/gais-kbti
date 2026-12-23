@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "prompt_version": 3,
-  "saved_at": "2026-12-23T09:04:16.990845",
+  "saved_at": "2026-12-23T18:12:35.342166",
   "entries": {
     "https://wkjc.com/national/70d21e262a010dafdd0ea1e7ea7ce292|046|pos": {
       "ok": false,
@@ -2563,6 +2563,370 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 예 — 북한이 미사일을 발사한 행위가 남한을 겨냥한 직접적인 안보 위협이며, 양국 간 긴장 상황의 핵심 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 미사일 발사, 핵능력 강화 의지, 미-한 회담에 대한 북한의 반발 등 명백한 갈등과 위협 상황인데, GoldsteinScale +1.9(협력적/긍정적)로 분류되어 논조와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.manilatimes.net/2026/12/24/world/asia-oceania/nkorea-threatens-to-target-japan-over-army-buildup/2496555|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "NKorea threatens to target Japan over army buildup | The Manila Times",
+      "text_len": 2500,
+      "paragraph_1": "(UPDATE) SEOUL — North Korea slammed Tokyo’s new security strategy as a “reckless” military buildup and warned that it could make Japan a target, the country’s state news agency reported on Wednesday.",
+      "paragraph_2": "Japan has been beefing up defense spending and security cooperation in Asia in response to frostier ties with China, as well as other countries such as North Korea and Russia that are strengthening their armed forces.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한이 일본의 군사력 증강을 위협하는 것이며, 한국과 북한 간의 직접적인 갈등 행위가 아니라 북한의 대일 위협을 보도하고 있습니다. 조건2: 예 — 북한의 공개적 위협과 대일 군사 목표 지정 선언이라는 갈등적 내용이 부정적 코드(GoldsteinScale: -6.5)와 일치합니다. 조건3: 해당 없음 — 조건1에서 한국-북한 간 사건이 아니므로 조건3 "
+      }
+    },
+    "https://timesofmalta.com/article/north-korea-threatens-target-japan-reckless-military-buildup.1138974|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea threatens  to target Japan over 'reckless' military buildup",
+      "text_len": 2500,
+      "paragraph_1": "Pyongyang issues statement days after Japan announced security overhaul",
+      "paragraph_2": "North Korea slammed Tokyo's new security strategy as a \"reckless\" military buildup and warned that it could make Japan a target, the country's state news agency reported Wednesday.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한의 일본에 대한 위협이며, 한국과 북한 간의 직접적인 행위나 상호작용이 아니라 북한-일본 간의 갈등을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 북한의 위협적 발언과 대립 구도를 담고 있어 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.itechpost.com/articles/238085/20261223/android-tap-share-expands-more-phones-supported-models-how-it-works.htm|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Android Tap to Share Expands to More Phones: Supported Models and How It Works",
+      "text_len": 2500,
+      "paragraph_1": "Android is expanding its Tap to Share feature to more smartphone manufacturers through the December 1, 2026, Android Drop. The update brings Google's phone-to-phone sharing experience to select Xiaomi, OPPO, and Motorola devices, extending availability beyond the Pixel lineup. It also introduces direct Tap to Share functionality in Google Photos, allowing users to send pictures by bringing two compatible phones together.",
+      "paragraph_2": "The expansion builds on Quick Share, Android's existing wireless file-sharing system. Instead of manually searching for a nearby device, users can initiate sharing through physical proximity. However, the feature remains limited to supported phones, and device compatibility determines whether the interaction works.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Google과 Samsung 간의 기술 협력(Tap to Share 기능 확대)을 다루고 있으며, 한국과 한국-미국 두 국가(정부/국가급 행위자) 간의 사건이 아니라 민간 기업 간의 기술 협력에 관한 것입니다. 조건2: 예 — 기사의 실제 논조는 Google이 Tap to Share 기능을 더 많은 제조사로 확대하고 Samsung 지원이 예정되어 있다는 긍정적인 협"
+      }
+    },
+    "https://www.koreaherald.com/article/10977469|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "[K-drama Wrap-up 2026] Biggest hits, surprises, misses - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Netflix와 한국 드라마 산업 간의 상업적 관계에 관한 것으로, 한국 정부와 미국 정부(또는 한국-미국 국가급 행위자) 사이의 국제관계 사건이 아니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 불필요. 조건3: 해당 없음 — 조건1이 충족되지 않으므로 평가 불필요. 최종: 아니오"
+      }
+    },
+    "https://www.rfdtv.com/u-s-leads-global-cheese-production-growth-in-2027|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "U.S. Leads Global Cheese Production Growth in 2027 - RFD-TV",
+      "text_len": 1146,
+      "paragraph_1": "Cheese factory production shelves are filled with aging cheese in storage.",
+      "paragraph_2": "Photo by Vasyl Diachuk via Adobe Stock",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 치즈 생산 및 수출 현황을 다루는 것이지, 한국-미국 두 국가 간의 정부/국가급 행위자 사건(안보 관련 행동, 외교 갈등, 공식 협력 등)이 아니라 단순히 한국이 치즈 수입국으로 통계에 언급된 것일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 긍정적인 경제협력(미국 치즈 수출 증대, 한국 포함 주요 시장으로의 판매 성장)을 다루고 있으며, Goldstein"
+      }
+    },
+    "https://www.asiaone.com:443/singapore/mers-cases-singapore-stepped-up-vigilance-cda|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "No MERS cases reported in Singapore: CDA, Singapore News - AsiaOne",
+      "text_len": 2500,
+      "paragraph_1": "There are no cases of Middle East respiratory syndrome (MERS) reported in Singapore to date, said the Communicable Diseases Agency (CDA) as it closely monitors the situation in Urumqi, China.",
+      "paragraph_2": "A total of three cases , including the death of an elderly woman, were reported last week in the capital of China's Xinjiang region, where MERS has not been detected before.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 싱가포르의 MERS 감시 조치에 관한 것이며, 중국(우루무치)과 한국 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 논조는 질병 감시와 예방 조치에 관한 중립적이고 협력적 성격의 보건 대응입니다. 최종: 아니오"
+      }
+    },
+    "https://economictimes.indiatimes.com/news/international/world-news/camel-covid-how-one-mers-patient-triggered-south-koreas-2015-outbreak-that-rampaged-through-17-hospitals-killing-38/articleshow/136983627.cms|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Camel COVID in China: How one MERS patient triggered South Korea's 2015 outbreak that rampaged through 17 hospitals, killing 38 - The Economic Times",
+      "text_len": 394,
+      "paragraph_1": "Listen to this article in summarized format",
+      "paragraph_2": "China MERS outbreak: Can it spread to other countries? All you need to know",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2015년 한국의 MERS 발병 사건을 다루고 있으나, 중국과 한국 정부/국가 간의 직접적인 상호작용(군사행동, 외교 조치, 정책 대응 등)이 아니라 질병 감염 경로의 역사적 추적이므로 국가 간 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 감염병 발병과 확산으로 인한 사망(38명)이라는 부정적/위기 상황인데, GoldsteinScale +6.4는 협력적"
+      }
+    },
+    "https://www.koreaherald.com/article/10978883|043|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald",
+      "text_len": 2438,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 한국 박물관(관선미술관)이 중국 정부에 문화유산을 반환하고 중국이 이를 수용하는 양국 정부 간의 공식적 문화 교류 사건입니다. 조건2: 예 — 기사의 실제 논조는 한국이 중국에 문화유산을 반환하고 양국이 협력하여 전시하는 우호적이고 협력적인 내용으로, GoldsteinScale의 긍정적 점수(+2.8)와 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.albayan.ae/opinions/articles/1573547|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "ماذا وراء زيارة زعيم كوريا الشمالية للصين؟",
+      "text_len": 2500,
+      "paragraph_1": "تعددت زيارات الرئيس الكوري الشمالي كيم جونغ أون إلى الصين منذ توليه السلطة خلفاً لوالده كيم جونغ إيل في ديسمبر 2011 دون أن تحدث دوياً كالدوي الذي رافق زيارته الأخيرة لبكين في الفترة من الأول إلى الثالث من ديسمبر الجاري. فما السبب يا ترى؟",
+      "paragraph_2": "الأسباب كثيرة، منها أن زيارته الأخيرة لم تكن زيارة مجاملة أو زيارة عمل، وإنما «زيارة دولة»، بل أول زيارة دولة يقوم بها زعيم كوري شمالي إلى الصين منذ زيارة مماثلة قام بها جده كيم إيل سونغ في عام 1982.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 북한 지도자의 중국 방문이며, 이는 남한(한국)과 중국 간의 직접적인 국가급 행위나 상호작용이 아니라 북한-중국 간의 외교 관계를 다루고 있습니다. 조건2: 예 — 기사는 북한 지도자의 국가 방문, 정상회담, 전략적 동맹 강화 등 우호적이고 협력적인 외교 활동을 긍정적으로 묘사하고 있어 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hngn.com/articles/274170/20261218/north-korea-speeds-nuclear-plans-trump-eyes-kim-meeting.htm|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea Speeds Nuclear Plans as Trump Eyes Kim Meeting",
+      "text_len": 2500,
+      "paragraph_1": "North Korea has signaled it will speed up the expansion of its nuclear arsenal at a ruling party meeting later this month, after Kim Jong Un visited what state media called a major nuclear weapons base and set \"extensive goals to be attained in the nuclear field year by year,\" according to state media.",
+      "paragraph_2": "The visit took place on Monday, Dec. 14, and was timed to mark the end of a year-long inspection of the country's nuclear sector by a state secret inspection group, the Korean Central News Agency reported. State media did not name the base or describe what Kim saw there, and the claims could not be independently verified.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한의 핵 확장 계획이며, 남한은 미국과의 핵협의그룹 회의 참석으로만 언급되어 있고, 중국은 기사에서 전혀 언급되지 않아 남한-중국 간 직접적인 상호작용 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 핵 무장 가속화, 미국·남한·일본에 대한 위협 발언 등 명백히 갈등적·위협적 성격이므로 긍정적 협력 코드(+1.9)와 불일치합니다. 최종"
+      }
+    },
+    "https://glavcom.ua/world/world-politics/japonija-oholosila-ostrovi-pivdennoji-koreji-svojimi-seul-zhorstko-vidpoviv-1163168.html|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Японія оголосила острови Південної Кореї своїми: Сеул жорстко відповів - Главком",
+      "text_len": 1746,
+      "paragraph_1": "Японія знову заявила про свої права на острови Токто, які перебувають під контролем Південної Кореї. Територіальні претензії Токіо зафіксовані в оновленій Стратегії національної безпеки країни. У відповідь Сеул висловив рішучий протест і зажадав негайно відкликати ці заяви. Про це повідомляє південнокорейське агентство Yonhap, передає « Главком ».",
+      "paragraph_2": "18 грудня уряд Японії затвердив оновлення трьох ключових документів у сфері безпеки – Стратегії національної безпеки, Стратегії національної оборони та Програми нарощування оборонного потенціалу. Попередні редакції цих документів ухвалили ще у грудні 2022 року.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 일본의 독도 영유권 주장(국가 안보 정책 문서에 포함)과 한국의 공식 항의 및 대응을 직접 다루고 있으며, 양국 정부 간의 직접적인 외교·안보 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 영토분쟁, 항의, 외교적 긴장을 다루고 있으나, GDELT가 부여한 GoldsteinScale +2.8은 협력적/긍정적 상호작용을 의미하므로 명백한 불일치입니다. 최종: 아니오"
+      }
+    },
+    "https://www.insight.co.kr/news/587282|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "전북 전주시, ‘두꺼비 로드킬’ 막기 위해 안전한 이동길 만든다",
+      "text_len": 953,
+      "paragraph_1": "전주 아중호수 무릉제에서 아중습지로 이동 중인 새끼 두꺼비 / 전주시",
+      "paragraph_2": "전북 전주시가 두꺼비 로드킬 방지를 위한 안전한 이동길 조성 사업을 추진한다. 끊어진 생태축을 복원하는 작업도 본격화할 방침이다.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 전주시의 두꺼비 로드킬 방지 사업에 관한 국내 환경 정책으로, 한국과 일본 간의 국가급 행위자 사이의 사건이 아닙니다. 조건2: 해당 없음 — 조건1이 충족되지 않아 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://www.cravenherald.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung users lose access to free app used by millions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 Samsung과 Google 간의 상업적 서비스 통합에 관한 것으로, 한국과 미국 정부/국가급 행위자 간의 사건이 아니라 민간 기업 간의 비즈니스 결정입니다. 조건2: 아니오 — 기사의 실제 논조는 Samsung News 서비스 종료로 인한 사용자의 불편(300만 명 이상의 접근 차단)이라는 부정적 내용인데, GDELT가 긍정적 코드(+3.0, 협력적)를 부여했"
+      }
+    },
+    "https://www.clactonandfrintongazette.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung users lose access to free app used by millions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 삼성과 구글 간의 상업적 앱 서비스 종료에 관한 사건으로, 한국과 미국 정부/국가급 행위자 간의 국제관계 사건이 아니라 민간 기업 간의 비즈니스 결정입니다. 조건2: 아니오 — 기사의 실제 논조는 부정적입니다(수백만 사용자가 접근 권한을 잃음, 서비스 중단). 하지만 조건1이 불만족되므로 이 평가는 의미가 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.harwichandmanningtreestandard.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung users lose access to free app used by millions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 삼성과 구글 간의 상업적 앱 서비스 종료에 관한 것으로, 한국과 미국 정부/국가급 행위자 간의 국가 안보 관련 사건이 아니라 민간 기업 간의 비즈니스 결정에 관한 것입니다. 조건2: 아니오 — 기사의 실제 논조는 부정적입니다(수백만 명의 사용자가 서비스를 잃음, 앱 폐지). 그런데 GDELT가 긍정적 코드(GoldsteinScale: +3.0, CAMEO 020)를"
+      }
+    },
+    "https://www.maldonandburnhamstandard.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung users lose access to free app used by millions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 Samsung과 Google 간의 상업적 앱 서비스 종료 사건으로, 한국과 미국 두 국가(정부/국가급 행위자) 간의 사건이 아니라 기업 간의 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 Samsung 사용자들이 서비스 접근을 잃게 된 부정적 사건(앱 폐지, 사용자 300만 명 영향)인데, GoldsteinScale +3.0(협력적/긍정적)이 부여되어 있어"
+      }
+    },
+    "https://www.heraldk.com/article/2026122303410269141|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "“외국인 대체 왜 이래?” 코스피 팔아도 이 정도일 줄…무려 ‘13거래일’ 연속 순매도 ‘충격’ [투자360] - 헤럴드경제 미주판",
+      "text_len": 2378,
+      "paragraph_1": "[헤럴드경제=김지윤 기자] 외국인이 전날까지 13거래일 연속 코스피에서 13조원 넘게 팔아치우며 지수를 짓누르고 있다. 올해 들어 외국인 순매도가 13거래일 이상 지속된 건 이번이 4번째이다. 인공지능(AI) 피크아웃 우려가 지속되는 가운데, 미국 하원의 ‘수출통제 현대화 법안’ 가결 여파까지 겹치면서 매도가 반도체 대형주에 집중됐다.",
+      "paragraph_2": "다만 기관이 오늘까지 8거래일 연속 순매수로 맞서면서 지수 하단을 방어하고 있다. 향후 미국의 반도체 규제와 증안펀드 및 미래대응기금 가동 효과 등이 연말 증시의 방향을 가를 핵심 변수로 떠올랐다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 중국 반도체 수출통제 법안이 한국 증시와 삼성·SK하이닉스에 미치는 영향을 다루고 있으며, 한국-중국 간의 직접적인 국가 간 사건이 아니라 미국의 제3국(중국) 정책이 한국 기업과 시장에 미치는 간접적 영향을 보도하는 것입니다. 조건2: 아니오 — 기사의 실제 논조는 외국인의 연속 순매도, 반도체주 급락, 미국의 수출통제 강화 등으로 인한 불확실성과 부정적 "
+      }
+    },
+    "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China's MERS cases: Everything we know so far | RNZ",
+      "text_len": 2487,
+      "paragraph_1": "Three cases of a severe respiratory illness in China are raising questions about how a virus is circulating as the link between the infected remains unknown.",
+      "paragraph_2": "The Ministry of Health said the risk to New Zealand remains low for Middle Eastern Respiratory Syndrome (MERS). Officials are monitoring the situation.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국의 MERS 발생 상황을 다루고 있으며, 한국은 2015년 과거 사례로만 언급되어 있고 현재 한국-중국 간의 직접적인 국가 행위(정부 간 상호작용)를 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.rfa.org:443/english/korea/2026/12/23/north-korea-zainichi-japan-repatriation/|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi   – Radio Free Asia",
+      "text_len": 2500,
+      "paragraph_1": "Read a version of this story in Korean .",
+      "paragraph_2": "On Dec. 14, 1959, 22-year-old Oh Mun-ja, was at Niigata Port in Japan to see off the first repatriation ship that would ferry Korean residents to what they thought would be a “paradise on Earth” in North Korea.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 1959년 재일교포의 북한 송환 사업과 그 과정에서의 개인적 경험을 다루고 있으며, 한국(남한)과 일본 간의 국가 간 사건이나 양국 정부·안보가 직접 관련된 행위를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 거짓 선전과 송환자들의 비참한 현실 간의 괴리, 그리고 그로 인한 개인적 고통을 비판적으로 다루고 있어 부정적/갈등적이며, 이는 긍정적 코"
+      }
+    },
+    "https://www.rfa.org/english/korea/2026/12/23/north-korea-zainichi-japan-repatriation/|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi   – Radio Free Asia",
+      "text_len": 2500,
+      "paragraph_1": "Read a version of this story in Korean .",
+      "paragraph_2": "On Dec. 14, 1959, 22-year-old Oh Mun-ja, was at Niigata Port in Japan to see off the first repatriation ship that would ferry Korean residents to what they thought would be a “paradise on Earth” in North Korea.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 1959년의 역사적 사건(재일동포의 북한 송환)과 개인의 증언을 다루고 있으며, 한국(남한)과 일본 정부 간의 직접적인 국가급 행위나 상호작용(군사행동, 외교분쟁, 정책결정 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 북한 선전에 속은 재일동포들의 비극적 경험과 Chongryon의 기만행위를 비판하는 부정적 내용이므로, \"+3.5\"의 협력적"
+      }
+    },
+    "https://unn.ua/ru/news/kndr-prigrozila-vzyat-na-pritsel-vsyu-yaponiyu-iz-za-masshtabnogo-perevooruzheniya-strani|014|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "КНДР пригрозила взять на прицел всю Японию из-за масштабного перевооружения страны | УНН",
+      "text_len": 2500,
+      "paragraph_1": "23 декабря 2026, 10:28 • 3268 просмотра",
+      "paragraph_2": "Пхеньян заявил, что архипелаг станет целью, если Япония продолжит обострять военную напряженность в регионе. Япония утвердила\nоборонную программу с расходами на 54% большими, чем в предыдущей.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 일본의 군사력 증강에 대응하여 일본 열도 전체를 군사 목표로 삼겠다고 공개 위협하고 있으며, 이는 일본의 안보에 직접 영향을 주는 일방적 위협 행위입니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 위협, 일본의 군사력 증강, 지역 긴장 고조 등 갈등적이고 대립적인 사건이지만, GDELT가 부여한 GoldsteinScale +0.0은 협력적/긍정적 상호작용을 의미하"
+      }
+    },
+    "https://www.openpr.com/news/4723278/global-magnetic-bearing-centrifugal-chillers-market-forecast|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Global Magnetic Bearing Centrifugal Chillers Market Forecast",
+      "text_len": 2500,
+      "paragraph_1": "Global Magnetic Bearing Centrifugal Chillers Market Forecast, 2025 to 2033 | Metastat Insights",
+      "paragraph_2": "The Global Magnetic Bearing Centrifugal Chillers Market is projected to reach USD 1,302.5 million by 2033 from USD 752.2 million in 2025, advancing at a CAGR of 7.1% during 2026-2033, according to Metastat Insights. Demand is shaped by the need for efficient cooling in commercial buildings, data centers, manufacturing, healthcare, and district cooling.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 국제 냉각기 시장 예측 보고서일 뿐 한국과 일본 정부·국가 간의 외교, 군사, 안보 관련 사건을 다루고 있지 않습니다. 조건2: 아니오 — 기사에 국가 간 상호작용이 없으므로 논조 일치 여부를 판단할 대상이 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.travelwires.com/korean-air-adds-daily-seoul-kitakyushu-flights/|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Korean Air Adds Daily Seoul-Kitakyushu Flights - TravelWires",
+      "text_len": 2421,
+      "paragraph_1": "Published by Dell Galen on December 23, 2026 in Airlines & Airports • 2 min read",
+      "paragraph_2": "From 1 February 2027, Korean Air will fly every evening from Seoul Incheon to Kitakyushu, in the north of Japan’s Kyushu island. For now, the flights are only confirmed until 27 March.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 항공사(Korean Air, Jin Air)의 상업적 노선 개설에 관한 것으로, 한국과 일본 정부 간의 국가급 행위나 안보에 직접 영향을 주는 행위를 다루지 않습니다. 조건2: 예 — 기사의 논조는 항공 노선 확대라는 긍정적이고 협력적인 내용으로, +4.0의 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.ibtimes.co.uk/north-korea-warns-japan-over-military-build-1840526|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea Warns Japan's 'Whole Archipelago' Could Become a Target Over Tokyo's Military Build-up Plans | IBTimes UK",
+      "text_len": 2500,
+      "paragraph_1": "North Korea warned on Wednesday (23 December) that Japan's entire archipelago could become a target if Tokyo continued its military build-up and escalated regional tensions, according to the state-run Korean Central News Agency (KCNA).",
+      "paragraph_2": "The warning came five days after Japan's Cabinet approved revisions to three national security documents, setting out plans to increase defence spending and improve the country's ability to sustain military operations during a prolonged conflict.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한이 일본을 겨냥한 위협을 다루고 있으나, GDELT 분류는 \"남한→일본\" 간 사건으로 되어 있어 실제 행위자(북한)와 분류 대상국(남한)이 불일치합니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 위협과 경고로 명백히 갈등적/부정적인데, GoldsteinScale +0.0(협력적/긍정적)으로 분류되어 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.anewsa.com/detail.php?number=3231310|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "충북도, 2026년 공예명인·우수공예인 선정",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 충북도의 공예명인·우수공예인 선정에 관한 지역 행정 사건으로, 한국과 북한 간의 국가급 행위자 사이의 사건이 아닙니다. 조건2: 예 — 공예명인 선정은 문화 발전을 위한 긍정적 행정 조치로서 협력적/긍정적 논조와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.lrt.lt/naujienos/pasaulyje/6/3153051/siaures-koreja-del-stiprinamos-kariuomenes-grasina-nusitaikyti-i-japonija|084|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Å iaurÄs KorÄja dÄl stiprinamos kariuomenÄs grasina nusitaikyti Ä¯ JaponijÄ - LRT",
+      "text_len": 2500,
+      "paragraph_1": "Å iaurÄs KorÄja Tokijo naujÄjÄ saugumo strategijÄ sukritikavo kaip âbeatodairiÅ¡kÄâ kariniÅ³ pajÄgÅ³ telkimÄ ir Ä¯spÄjo, kad Japonija gali tapti jos taikiniu, treÄiadienÄ¯ praneÅ¡Ä Å¡alies valstybinÄ naujienÅ³ agentÅ«ra.",
+      "paragraph_2": "Tokijas didina gynybos iÅ¡laidas ir pleÄia saugumo bendradarbiavimÄ Azijoje, reaguodamas Ä¯ atÅ¡alusius santykius su Pekinu, taip pat Ä¯ kitÅ³ Å¡aliÅ³, tokiÅ³ kaip Å iaurÄs KorÄja ir Rusija, kariuomeniÅ³ stiprinimÄ.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 북한이 일본의 새로운 안보전략에 대해 공개적으로 위협을 제기하고 일본을 군사적 타겟으로 지정하는 내용을 다루고 있으며, 이는 남한-북한 간 직접적인 안보 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 위협, 비난, 군사적 대립 에스컬레이션으로 명확히 부정적이지만, GDELT가 부여한 GoldsteinScale +7.0(협력적/긍정적)은 이와 완전히 불일치합"
       }
     }
   }
