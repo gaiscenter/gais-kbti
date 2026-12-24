@@ -1,50 +1,216 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-24T00:47:33.683849",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T09:24:58.428583",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 100,
- "n_coded": 100,
- "n_relevant": 15,
+ "n_articles": 40,
+ "n_coded": 40,
+ "n_relevant": 5,
  "stats": {
-  "api_calls": 18,
+  "api_calls": 40,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 199954,
-  "input_uncached": 2898,
+  "cache_read": 458718,
+  "input_uncached": 8078,
   "folded": 0
  },
  "articles": {
-  "https://www.northweststar.com.au/story/9413682/mers-cases-in-china-unusual-but-not-alarming-experts/": {
+  "https://www.canberratimes.com.au/story/9413821/hyundais-plan-to-fight-off-china/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 20,
-   "title": "MERS cases in China unusual but not alarming: experts | The North West Star | Mt Isa, QLD"
+   "title": "Hyundai's plan to fight off China | The Canberra Times | Canberra, ACT"
   },
-  "https://www.autospies.com/news/index.aspx?submissionid=133215": {
+  "https://www.semana.com/mundo/articulo/estados-unidos-y-china-definieron-si-sigue-la-tregua-comercial-tras-la-reunion-entre-trump-y-xi-jinping/202655/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 20,
-   "title": "Geely's Zeekr Is Bringing Three More Models to South Korea in 2027, Including Two 1,381-HP Plug-In Hybrid SUVs - AutoSpies Auto News"
+   "title": "Estados Unidos y China definieron su relación comercial por los próximos seis meses tras la tregua - Semana"
   },
-  "https://www.koreaherald.com/article/10978384": {
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297070&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "장동혁 대표가 지역 주민 상경 집회 불참하자 나온 반응 - 오마이뉴스"
+  },
+  "https://www.fox7austin.com/news/samsung-austin-fab-ramp-up-production-computer-chips-new-3-3m-grant": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 11,
+   "title": "Samsung Austin fab to ramp up production of computer chips with new $3.3M grant | FOX 7 Austin"
+  },
+  "https://www.koreatimes.co.kr/southkorea/society/20261224/white-christmas-forecast-with-expected-snow-in-jeju-central-western-regions": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "White Christmas forecast with expected snow in Jeju, central, western regions - The Korea Times"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02876566645681800&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "\"AI로 돈 얼마나 벌었길래\"…SK하이닉스, 최대 13.4조 투자(종합)"
+  },
+  "https://www.insight.co.kr/news/587339": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 9,
+   "title": "을지로 골목에 등장한 소원 돌탑... 오비맥주 ‘찰랑’의 특별한 연말"
+  },
+  "https://vz.ru/news/2026/12/24/1493216.html": {
    "tags": {
     "v1": "yes",
-    "v2": "CHN",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "ВМС Южной Кореи провели вторые за год учения у островов Токто ::  Новости дня  / ВЗГЛЯД"
+  },
+  "https://www.koreaherald.com/article/10979502": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "SNU plans chip degree with guaranteed jobs - The Korea Herald"
+  },
+  "https://rtarabic.com/business/1867055-/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "واشنطن وبكين تمددان الهدنة التجارية حتى يوليو 2027 - RT Arabic"
+  },
+  "https://www.fukuoka-now.com/en/news/korean-air-to-launch-daily-kitakyushu-seoul-flights-feb-1/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Korean Air to launch daily Kitakyushu–Seoul flights Feb. 1 | Fukuoka Now"
+  },
+  "https://unn.ua/news/postavky-zbroi-z-kndr-do-rosii-faktychno-ziishly-nanivets-bloomberg": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Поставки зброї з КНДР до Росії фактично зійшли нанівець - Bloomberg | УНН"
+  },
+  "https://www.capital.gr/bloomberg/4038018/stereuei-i-roi-oplon-tou-kim-giongk-oun-pros-ton-poutin-kathos-allazoun-ta-dedomena-ston-polemo-tis-oukranias/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Στερεύει η ροή όπλων του Κιμ Γιονγκ Ουν προς τον Πούτιν καθώς αλλάζουν τα..."
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04270566645681800&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "\"공공기관 이전도 노골적 경남 차별\""
+  },
+  "https://www.koreaherald.com/article/10979501": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
     "v3": "response",
     "v4": "economic",
-    "v5": "060",
+    "v5": "100",
     "conf": "high"
    },
-   "mentions": 14,
-   "title": "China's Great Wall Motor inches closer to Korean market entry - The Korea Herald"
+   "mentions": 6,
+   "title": "Trump turns Korea’s chip boom into a bargaining chip - The Korea Herald"
   },
-  "https://world.kbs.co.kr/service/news_view.htm?lang=f&Seq_Code=97571": {
+  "https://www.bbc.com/persian/live/cmpqqd2yx92pt": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "کاترین پولارد به‌عنوان دبیرکل موقت سازمان ملل سوگند یاد کرد - BBC News فارسی"
+  },
+  "https://www.koreatimes.co.kr/business/companies/20261224/supreme-court-finalizes-chey-tae-wons-706-mil-divorce-settlement": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Supreme Court finalizes Chey Tae-won's $706 mil. divorce settlement - The Korea Times"
+  },
+  "https://memeburn.com/china-response-us-chip-export-ban/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "US Chip Export Ban: 8 Ways China Could Hit Back in 2027 - Memeburn"
+  },
+  "https://www.wikitree.co.kr/articles/1185992": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "[다시 만날 내일]크리스마스 앞두고 찾아온 기적…32년 만에 만난 아들  | 위키트리"
+  },
+  "https://www.dailykos.com/stories/2026/12/23/800146134/community/the-return-of-mers/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "The Return of MERS? - Daily Kos"
+  },
+  "https://vz.ru/news/2026/12/24/1493267.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Япония выразила протест Южной Корее из-за учений у спорных островов ::  Новости дня  / ВЗГЛЯД"
+  },
+  "https://www.koreaherald.com/article/10979914": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "KTO targets even split between Seoul and regional visits by 2029 - The Korea Herald"
+  },
+  "https://www.freemalaysiatoday.com/category/world/2026/12/24/south-korea-s-top-court-acquits-former-president-in-funding-case": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "South Korea’s top court acquits former president in funding case | FMT"
+  },
+  "https://www.manilatimes.net/2026/12/24/business/foreign-business/new-us-chip-bill-to-affect-tech-firms/2497123": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "New US chip bill to affect tech firms | The Manila Times"
+  },
+  "http://www.kenyastar.com/news/279521943/trump-hails-six-month-extension-of-busan-trade-agreement-with-china-credits-strong-relationship-with-xi": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump hails six-month extension of Busan trade agreement with China, credits \"strong relationship\" with Xi"
+  },
+  "https://www.hani.co.kr/arti/area/honam/1293506.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "‘섬에 먹을 게 있어야 더 놀러오지!’…군산에선 갑오징어 밥상 개발"
+  },
+  "https://www.koreaherald.com/article/10979384": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -53,721 +219,80 @@
     "v5": "040",
     "conf": "high"
    },
-   "mentions": 12,
-   "title": "Opcon : Séoul et Washington s’accordent sur l’année cible du transfert"
-  },
-  "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump says U.S. and China agreed to trade truce 6-month extension - CBS News"
-  },
-  "https://www.carsguide.com.au/car-news/hyundai-cant-compete-with-chinese-brands-on-price-but-new-ioniq-evs-will-take-fight-to": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Hyundai can't compete with Chinese brands on price, but new Ioniq EVs will take fight to 2027 BYD Sealion 7, Zeekr 7X | Opinion"
-  },
-  "https://www.hngn.com/articles/274223/20261223/kim-vows-bigger-nuclear-force-adopts-undisclosed-new-measures.htm": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Kim Vows Bigger Nuclear Force, Adopts Undisclosed New Measures"
-  },
-  "https://www.itechpost.com/articles/238085/20261223/android-tap-share-expands-more-phones-supported-models-how-it-works.htm": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Android Tap to Share Expands to More Phones: Supported Models and How It Works"
-  },
-  "https://www.koreaherald.com/article/10978883": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "050",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald"
-  },
-  "https://www.cnews.ru/news/line/2026-12-23_eleksnet_zapustil_esim_dlya": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "«Элекснет» запустил eSIM для поездок за границу более чем по 150 направлениям - CNews"
-  },
-  "https://www.slashgear.com/2348380/mainstream-car-brands-better-ratings-than-toyota/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "4 Mainstream Car Brands With Better Ratings Than Toyota"
-  },
-  "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders-part-1/article71840274.ece": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders - The Hindu"
-  },
-  "https://www.anewsa.com/detail.php?number=3231310": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "충북도, 2026년 공예명인·우수공예인 선정"
-  },
-  "https://www.fnnews.com/news/202612231648586571": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "서울중앙지법 \"대법원장 탄핵 깊은 우려·유감\"...거세지는 일선 법원 반발 - 파이낸셜뉴스"
-  },
-  "https://www.cravenherald.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samsung users lose access to free app used by millions"
-  },
-  "https://www.braintreeandwithamtimes.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samsung users lose access to free app used by millions"
-  },
-  "https://www.clactonandfrintongazette.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samsung users lose access to free app used by millions"
-  },
-  "https://www.harwichandmanningtreestandard.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samsung users lose access to free app used by millions"
-  },
-  "https://www.maldonandburnhamstandard.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Samsung users lose access to free app used by millions"
-  },
-  "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500021": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "한국 에스테틱 스킨케어 브랜드 수디(SUDEE), 중국 월마트 공식 입점 | 서울신문"
-  },
-  "https://www.heraldk.com/article/2026122303410269141": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "“외국인 대체 왜 이래?” 코스피 팔아도 이 정도일 줄…무려 ‘13거래일’ 연속 순매도 ‘충격’ [투자360] - 헤럴드경제 미주판"
-  },
-  "https://www.etoday.co.kr/news/view/2664710": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "연말 증시 주도하는 자동차株⋯로봇·자율주행 기대에 부품주 ‘질주’ - 이투데이"
-  },
-  "https://www.prnewswire.com/news-releases/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas-302974051.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas"
-  },
-  "https://www.edaily.co.kr/News/Read?newsId=02279606645681800&mediaCodeNo=257": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "“신약개발 격차 더 벌어질 수도”…AI 실패가 더 중요한 이유"
-  },
-  "https://www.manilatimes.net/2026/12/24/world/asia-oceania/nkorea-threatens-to-target-japan-over-army-buildup/2496555": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "NKorea threatens to target Japan over army buildup | The Manila Times"
-  },
-  "https://www.travelwires.com/korean-air-adds-daily-seoul-kitakyushu-flights/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Korean Air Adds Daily Seoul-Kitakyushu Flights - TravelWires"
-  },
-  "https://unn.ua/ru/news/kndr-prigrozila-vzyat-na-pritsel-vsyu-yaponiyu-iz-za-masshtabnogo-perevooruzheniya-strani": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "КНДР пригрозила взять на прицел всю Японию из-за масштабного перевооружения страны | УНН"
-  },
-  "https://www.fnnews.com/news/202612230531303018": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "번호판 없는 차 75대, 야밤에 北으로…中, 제재 어기고 차량 수출 정황 - 파이낸셜뉴스"
-  },
-  "https://www.koreaherald.com/article/10978218": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "BOK set for Sejong relocation, FSS to remain in Seoul - The Korea Herald"
-  },
-  "https://www.dailynews.co.th/news/6459743/": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 8,
-   "title": "Just a moment..."
-  },
-  "http://eng.chinamil.com.cn/2025xb/O_251451/16507589.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "South Korea and US revisit wartime OPCON transfer: What is each side seeking? - China Military"
-  },
-  "https://www.hani.co.kr/arti/area/yeongnam/1293334.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "대구·경북, 새마을금고·마사회 등 공공기관 20곳 이전에 “환영”"
-  },
-  "https://www.politika.rs/scc/clanak/813803/belousov-otvorio-spomenik-rusko-korejskom-vojnom-bratstvu-u-kursku": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Белоусов отворио споменик руско-корејском војном братству у Курску"
-  },
-  "https://www.koreaherald.com/article/10978315": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "It takes a robot to know a robotaxi - The Korea Herald"
-  },
-  "https://observer.com/2026/12/jensen-huang-nvidia-nemotron-older-chips/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Why Jensen Huang’s New Nvidia Model Runs on Older Chips | Observer"
-  },
-  "https://www.fnnews.com/news/202612231053565705": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "방송·미디어기관 세종 이전에 직원들 '안도 반 우려 반' - 파이낸셜뉴스"
-  },
-  "https://www.koreaherald.com/article/10978840": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "[Wang Son-taek] Hidden paradoxes of US troop presence in Korea - The Korea Herald"
-  },
-  "https://www.ipsnews.net/2026/12/international-criminal-court-in-the-firing-line/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "International Criminal Court in the Firing Line | Inter Press Service"
-  },
-  "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "New US chip Bill threatens to widen tech war pain to suppliers, allies - CNA"
-  },
-  "https://www.moneycontrol.com/world/north-korea-threatens-to-target-japan-over-military-buildup-article-14109828.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "North Korea threatens to target Japan over military buildup"
-  },
-  "https://www.newspim.com/news/view/20261223000849": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "[기고] 트럼프의 주한미군 철수 압박, 사실과 국익으로 대응하라"
-  },
-  "https://www.hani.co.kr/arti/english_edition/e_northkorea/1293371.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Kim Jong-un vows ‘additional measures’ to bolster nuclear posture, sticking to hard line on US"
-  },
-  "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "US to impose 100% tariff on anthracite coal imports | Hellenic Shipping News Worldwide"
-  },
-  "https://www.openpr.com/news/4723278/global-magnetic-bearing-centrifugal-chillers-market-forecast": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Global Magnetic Bearing Centrifugal Chillers Market Forecast"
-  },
-  "https://www.asiaone.com:443/singapore/mers-cases-singapore-stepped-up-vigilance-cda": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "No MERS cases reported in Singapore: CDA, Singapore News - AsiaOne"
-  },
-  "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "China's MERS cases: Everything we know so far | RNZ"
-  },
-  "https://www.investor.bg/a/527-svyat/441376-sasht-sa-nalozhili-20-hil-sanktsii-na-protivnitsite-si-no-te-veche-ne-rabotyat": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "САЩ са наложили 20 хил. санкции на противниците си, но те вече не работят - Investor.bg"
-  },
-  "https://www.naftemporiki.gr/kosmos/2207129/i-aperiskepti-amyntiki-strofi-tis-iaponias-anisychei-ti-voreia-korea/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Η «απερίσκεπτη» αμυντική στροφή της Ιαπωνίας ανησυχεί τη Βόρεια Κορέα"
-  },
-  "https://www.lrt.lt/naujienos/pasaulyje/6/3153051/siaures-koreja-del-stiprinamos-kariuomenes-grasina-nusitaikyti-i-japonija": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Å iaurÄs KorÄja dÄl stiprinamos kariuomenÄs grasina nusitaikyti Ä¯ JaponijÄ - LRT"
-  },
-  "https://www.almontasaf.net/news155958.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "North Korea Threatens Japan Amid Escalating Regional Tensions | المنتصف نت"
-  },
-  "https://www.hankookilbo.com/news/article/A2026122310360004746": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "러시아 쿠르스크에 참전 북한군 기리는 첫 동상 섰다-정치ㅣ한국일보"
-  },
-  "https://www.newspim.com/news/view/20261223000897": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "[건설人터뷰] 정윤선 알스퀘어 본부장 \"인스타 명소만으론 한계…평당 효율이 중요\""
-  },
-  "https://timesofmalta.com/article/north-korea-threatens-target-japan-reckless-military-buildup.1138974": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "North Korea threatens  to target Japan over 'reckless' military buildup"
-  },
-  "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "What is MERS virus detected in China and is there cause for concern? - ABC News"
-  },
-  "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "US trade truce with China extended for 6 months, Trump says"
-  },
-  "https://www.asiaone.com:443/world/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "New US chip bill threatens to widen tech war pain to suppliers, allies, World News - AsiaOne"
-  },
-  "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "US chip Bill threatens suppliers and allies | The Straits Times"
-  },
-  "https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "North Korea’s missile tests surged in 2026 as military buildup continues | Stars and Stripes"
-  },
-  "https://www.rfa.org:443/english/korea/2026/12/23/north-korea-zainichi-japan-repatriation/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi   – Radio Free Asia"
-  },
-  "https://www.mvariety.com/business/business_news/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies/article_82f7244d-acfb-4270-9c56-53ba923d0159.html": {
-   "tags": {
-    "v1": "no"
-   },
    "mentions": 2,
-   "title": "New US chip bill threatens to widen tech war pain to suppliers, allies | Business News | mvariety.com"
+   "title": "Top diplomats of S. Korea, US reaffirm 'firm' commitment to alliance in 1st phone talks - The Korea Herald"
   },
-  "https://www.rfdtv.com/u-s-leads-global-cheese-production-growth-in-2027": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "U.S. Leads Global Cheese Production Growth in 2027 - RFD-TV"
-  },
-  "https://www.koreaherald.com/article/10978899": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "'Harry Potter: A Forbidden Forest Experience' turns Jeju woods into magical realm - The Korea Herald"
-  },
-  "https://www.bladna.nl/marokkaanse-tankbestelling-china-miljardencontract-opleveren-algerije,74742.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Marokkaanse tankbestelling kan China miljardencontract opleveren bij Algerije"
-  },
-  "https://www.insight.co.kr/news/587282": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "전북 전주시, ‘두꺼비 로드킬’ 막기 위해 안전한 이동길 만든다"
-  },
-  "https://www.rfa.org/english/korea/2026/12/23/north-korea-zainichi-japan-repatriation/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi   – Radio Free Asia"
-  },
-  "https://www.ibtimes.co.uk/north-korea-warns-japan-over-military-build-1840526": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "North Korea Warns Japan's 'Whole Archipelago' Could Become a Target Over Tokyo's Military Build-up Plans | IBTimes UK"
-  },
-  "https://www.eurasiareview.com/23122026-south-korea-u-s-reaffirm-nuclear-deterrence-commitment/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "military",
-    "v5": "050",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "South Korea, U.S. Reaffirm Nuclear Deterrence Commitment - Eurasia Review"
-  },
-  "https://wkjc.com/national/70d21e262a010dafdd0ea1e7ea7ce292": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "National - Carroll Broadcasting Inc."
-  },
-  "https://www.iefimerida.gr/politismos/klint-istgoynt-skliros-politiki-fantasiosi": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Κλιντ Ίστγουντ: Ο τελευταίος «σκληρός», η αυτοδικία και η πολιτική φαντασίωση της Αμερικής"
-  },
-  "https://www.bfm.ru/news/627791": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Правда ли, что американские дети бросились изучать «русскую» математику?"
-  },
-  "https://www.ksbw.com/article/salinas-man-arrested-in-castroville-cold-case-killing/74775970": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Man arrested in 2017 house party shooting death near Castroville - KSBW"
-  },
-  "https://english.hani.co.kr/arti/english_edition/e_northkorea/1293371.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Kim Jong-un vows ‘additional measures’ to bolster nuclear posture, sticking to hard line on US"
-  },
-  "https://thecolu.mn/6587/south-korea-swings-wants-to-protect-lgbtqi-people-against-discrimination/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "South Korea swings – wants to protect LGBTQI people against discrimination - TheColu.mn"
-  },
-  "https://www.koreaherald.com/article/10977469": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "[K-drama Wrap-up 2026] Biggest hits, surprises, misses - The Korea Herald"
-  },
-  "https://www.ddaily.co.kr:443/page/view/2026122309503602745": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "에코프로에이치엔, 마이크론에 차세대 허니컴 촉매 첫 공급 - 디지털데일리"
-  },
-  "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000": {
+  "https://www.jamestownpress.com/articles/island-history-563/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "China’s warming ties with North Korea - Taipei Times"
+   "title": "ISLAND HISTORY - Jamestown Press"
   },
-  "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says": {
+  "https://www.rte.ie/news/world/2026/1224/1603976-china-us-trade/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says | Euronews"
+   "title": "US, China agree to extend trade truce for six months"
   },
-  "https://www.koreaherald.com/article/10978215": {
+  "https://tribune.com.pk/story/2647195/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "FM Lim expresses hope to strengthen ties with Ukraine amid diplomatic row - The Korea Herald"
+   "title": "US, China agree to extend trade truce for six months despite chip tensions"
   },
-  "https://economictimes.indiatimes.com/news/international/world-news/camel-covid-how-one-mers-patient-triggered-south-koreas-2015-outbreak-that-rampaged-through-17-hospitals-killing-38/articleshow/136983627.cms": {
+  "https://www.asiaone.com/world/us-china-extend-trade-truce-six-months-despite-chip-tensions": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Camel COVID in China: How one MERS patient triggered South Korea's 2015 outbreak that rampaged through 17 hospitals, killing 38 - The Economic Times"
+   "title": "US, China to extend trade truce for six months despite chip tensions, World News - AsiaOne"
   },
-  "https://lufkindailynews.com/news_reuters/top_news/analysis-new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies/article_aff9fd8d-9f87-586d-a364-fb77171aaf5c.html": {
+  "https://www.yna.co.kr/view/AKR20261224133100083": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies | Top News | lufkindailynews.com"
+   "title": "[르포] 간송 떠난 석사자상…中베이징서 '한중 우호' 상징으로 | 연합뉴스"
   },
-  "https://www.rnz.co.nz/news/world/3320751/what-is-mers-virus-detected-in-china-and-is-there-cause-for-concern": {
+  "https://www.yna.co.kr/view/AKR20261224126500009": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "What is MERS virus detected in China and is there cause for concern? | RNZ"
+   "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261224025600073": {
+  "https://www.yna.co.kr/view/AKR20261224104500073": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "日언론, 韓대학생 대법원장 탄핵 반대 시위 주목 | 연합뉴스"
+   "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\" | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261224018500072": {
+  "https://www.yna.co.kr/view/AKR20261224081900073": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "美디지털경제 전문가 \"한국 '무료AI' 실험, 미국에 보내는 경고\" | 연합뉴스"
+   "title": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261224004700071": {
+  "https://www.yna.co.kr/view/AKR20261224152500504": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\" | 연합뉴스"
+   "title": "[북한단신] \"올해 국제경기서 金 180여개 등 340개 메달 획득\" | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261224001251071": {
+  "https://www.yna.co.kr/view/AKR20261224050300504": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "韓 전문직비자 신설·北위장취업 차단…美의회서 폐기수순(종합) | 연합뉴스"
+   "title": "홍익표, '이산가족 상봉에 역할' 스틸 美대사에 \"깊이 공감\" | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261224001200071": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "韓 전문직비자 신설·北위장취업 차단…美의회서 폐기수순 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223006700505": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "\"한국사 매개로 세계사 설명한 학자\"…日 나카무라 사토루 별세 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223112300051": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "두 아들 징집 피해 한국 온 러시아 가장에 치료비 온정 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261224013100504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[북한날씨] 전 지역 오전부터 흐려져…함경도·평안북도 비·눈 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261224012100504": {
-   "tags": {
-    "v1": "yes",
-    "v2": "JPN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223163100504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[북한단신] 함남 신흥군서 경공업공장 준공식 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223159300504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "첫 일정으로 청년 만난 통일장관 \"남북 대학생 교류 꼭 있었으면\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223152600704": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "[영상] 전쟁터서 다진 '혈맹'…러, 쿠르스크에 북한군 참전 기념물 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223118500504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "'北 우라늄 폐수 서해 유입 우려' 4분기 조사도 \"이상 없음\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223102300504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "북한이탈주민 \"모친, 2년째 中에 임의 구금돼\" 유엔에 진정서 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223081100504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "\"북한이탈주민, 임금·근속기간 늘었지만 고용률은 떨어져\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223004851108": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "러, 쿠르스크에 북한군 참전 기념물…\"전략적 동맹 확인\"(종합) | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261224026100504": {
+  "https://www.yna.co.kr/view/AKR20261224026151504": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -777,21 +302,26 @@
     "conf": "high"
    },
    "mentions": 1,
-   "title": "임웅순, 美 루비오와 취임 후 첫 통화…다음 달 방미 | 연합뉴스"
+   "title": "임웅순, 美루비오와 첫 통화서 \"대미흑자, 불공정 무역 탓 아냐\"(종합) | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261223157200504": {
+  "https://www.yna.co.kr/view/AKR20261224086500704": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "\"30일 이상 美 체류중 주소변경시 꼭 신고하세요\"…외교부 당부 | 연합뉴스"
+   "title": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공 | 연합뉴스"
   },
-  "https://www.yna.co.kr/view/AKR20261223112000053": {
+  "https://www.yna.co.kr/view/AKR20261224080200504": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
    },
    "mentions": 1,
-   "title": "승용차 안에서 여성 때리고 목 조른 주한미군 집행유예 | 연합뉴스"
+   "title": "日 '독도 억지' 나흘 만에…軍, 독도 방어훈련 실시 | 연합뉴스"
   }
  }
 }
