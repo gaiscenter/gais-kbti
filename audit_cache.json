@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "prompt_version": 3,
-  "saved_at": "2026-12-23T18:12:35.342166",
+  "saved_at": "2026-12-24T00:46:11.129627",
   "entries": {
     "https://wkjc.com/national/70d21e262a010dafdd0ea1e7ea7ce292|046|pos": {
       "ok": false,
@@ -2927,6 +2927,216 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 예 — 기사는 북한이 일본의 새로운 안보전략에 대해 공개적으로 위협을 제기하고 일본을 군사적 타겟으로 지정하는 내용을 다루고 있으며, 이는 남한-북한 간 직접적인 안보 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 위협, 비난, 군사적 대립 에스컬레이션으로 명확히 부정적이지만, GDELT가 부여한 GoldsteinScale +7.0(협력적/긍정적)은 이와 완전히 불일치합"
+      }
+    },
+    "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/|032|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump says U.S. and China agreed to trade truce 6-month extension - CBS News",
+      "text_len": 1335,
+      "paragraph_1": "President Trump announced Wednesday that the U.S. and China have agreed to a six-month extension of the Busan Agreement, a trade truce that was originally signed in October 2025.",
+      "paragraph_2": "Mr. Trump said the extension would allow both sides to avoid \"further escalation — that means tariffs.\"",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-중국 간 무역 협정 연장을 다루고 있으며, 한국(부산)은 2025년 협정이 체결된 장소로만 언급될 뿐 한국-중국 양국 간의 직접적인 국가 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 무역 휴전 연장, 긴장 완화, 양국 지도자 간의 우호적 관계 강화 등 실제 협력적·긍정적 내용이 GoldsteinScale +4.5(협력/우호)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US trade truce with China extended for 6 months, Trump says",
+      "text_len": 2500,
+      "paragraph_1": "President Trump announced Wednesday that he is extending his trade truce with China for six months — despite US concerns over Chinese rare-earth export restrictions and pending American legislation to prevent artificial intelligence technology from reaching China.",
+      "paragraph_2": "“The United States has just agreed on a six-month extension of our Busan Agreement on trade,” Trump announced during an event at his Mar-a-Lago club in Palm Beach, Fla.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 무역 협상 연장이며, 한국은 미국과 중국이 한국에서 만난 장소(부산)로만 언급될 뿐 한국-중국 간의 직접적인 국가급 행위나 상호작용이 없습니다. 조건2: 예 — 기사의 실제 논조는 무역 휴전 연장, 경제협력 지속, 양국 지도자 간 우호적 평가 등 협력적이고 긍정적인 내용으로, +4.0의 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US to impose 100% tariff on anthracite coal imports | Hellenic Shipping News Worldwide",
+      "text_len": 1950,
+      "paragraph_1": "in Freight News 24/12/2026",
+      "paragraph_2": "The US will impose a 100% tariff on most anthracite coal imports as it looks to protect the domestic industry from economic and national security threats. US President Donald Trump proclaimed the new duty Dec. 21, citing findings and recommendations from a US Department of Commerce investigation into imports of anthracite and metallurgical coal.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 일방적 관세 정책 결정이며, 한국과 일본 간의 직접적인 양자 상호작용이나 한쪽이 다른 쪽을 겨냥한 행위가 아니라 미국이 제3국으로서 한국과 일본을 포함한 여러 국가에 동등하게 적용하는 조치일 뿐이다. 조건2: 아니오 — 기사의 실제 논조는 미국의 보호무역주의적 관세 부과로서 경제적 제재/갈등의 성격을 띠고 있으나, GoldsteinScale +6.4는 협력적"
+      }
+    },
+    "https://www.naftemporiki.gr/kosmos/2207129/i-aperiskepti-amyntiki-strofi-tis-iaponias-anisychei-ti-voreia-korea/|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Η «απερίσκεπτη» αμυντική στροφή της Ιαπωνίας ανησυχεί τη Βόρεια Κορέα",
+      "text_len": 2301,
+      "paragraph_1": "Παράλληλα, η Πιονγιάνγκ προειδοποίησε ότι η τα σχέδια της Ιαπωνίας για αύξηση των εξοπλισμών θα μπορούσαν να την καταστήσουν στόχο , όπως μετέδωσε την Τετάρτη το κρατικό ειδησεογραφικό πρακτορείο της χώρας.",
+      "paragraph_2": "Συγκεκριμένα, σε δήλωση που δόθηκε στη δημοσιότητα από το Κορεατικό Κεντρικό Πρακτορείο Ειδήσεων, εκπρόσωπος του υπουργείου Εξωτερικών ανέφερε ότι οι αναθεωρήσεις της Ιαπωνίας «εγγυώνται τη μετατροπή της σε κράτος πολέμου» και «διευρύνουν τις δυνατότητές της για την εξαπόλυση προληπτικού πλήγματος κατά γειτονικών χωρών».",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한과 일본 간의 사건을 다루고 있으며, 남한과 일본 간의 직접적인 국가급 행위나 상호작용을 포함하지 않습니다. 조건2: 예 — 기사의 논조는 북한의 위협·경고와 일본의 군사력 증강에 대한 비판으로 일관되어 있어 갈등적/부정적 방향과 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 남한-일본 간 사건이 아니므로 조건3을 평가할 대상이 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.carsguide.com.au/car-news/hyundai-cant-compete-with-chinese-brands-on-price-but-new-ioniq-evs-will-take-fight-to|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Hyundai can't compete with Chinese brands on price, but new Ioniq EVs will take fight to 2027 BYD Sealion 7, Zeekr 7X | Opinion",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 현대와 중국 자동차 브랜드 간의 상업적 경쟁을 다루고 있으며, 한국 정부와 중국 정부 사이의 국가급 행위나 안보 관련 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 기업 간 경쟁을 객관적으로 분석하는 것으로, \"갈등적/부정적\"이라는 평가와 맞지 않습니다. 조건3: 아니오 — 기사가 한국-중국 두 국가 간의 사건을 다루지 않으므로 이 조건을 검토할 대상이 "
+      }
+    },
+    "https://www.koreaherald.com/article/10978840|072|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "[Wang Son-taek] Hidden paradoxes of US troop presence in Korea - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미군 주둔의 전략적 역할과 역설을 분석하는 평론 형식이며, 한국과 미국 정부 간 구체적인 상호작용 사건(군사행동, 무력시위, 협력 프로젝트 등)을 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미군 주둔에 대한 비판적·회의적 분석(\"숨겨진 역설\")이며, 긍정적인 협력 내용이 아니라 군사주둔의 불필요성과 한국의 독립 방어 능력을 강조하고 있어서 Gol"
+      }
+    },
+    "https://www.braintreeandwithamtimes.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung users lose access to free app used by millions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 삼성과 구글 간의 상업적 서비스 종료 사건으로, 한국과 미국 두 국가(정부/국가급 행위자) 간의 사건이 아니라 기업 간의 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 삼성 뉴스 앱 종료로 사용자들이 서비스 접근을 잃게 된 부정적/손실적 상황이지만, GoldsteinScale +3.0은 협력적/긍정적으로 분류되어 있어 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders-part-1/article71840274.ece|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders - The Hindu",
+      "text_len": 2500,
+      "paragraph_1": "You don’t have any Active Subscription.",
+      "paragraph_2": "Subscribed with another email? Logout and Login with that one.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국(윤석열 전 대통령)의 국내 사건(계엄령 위반으로 법원 선고)만 다루며, 한국과 미국 간의 국가급 상호작용이나 한쪽이 다른 쪽을 겨냥한 행위를 전혀 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 전 대통령의 투옥 판결이라는 부정적/갈등적 사건이므로, GoldsteinScale +2.8(협력적/긍정적)이라는 코드와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://observer.com/2026/12/jensen-huang-nvidia-nemotron-older-chips/|084|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Why Jensen Huang’s New Nvidia Model Runs on Older Chips | Observer",
+      "text_len": 2500,
+      "paragraph_1": "Jensen Huang doesn’t have to look far to find a customer for Nvidia ’s open A.I. models. Nvidia uses them to test its own hardware.",
+      "paragraph_2": "Thank you for signing up!",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 NVIDIA의 AI 모델 개발 및 소프트웨어 플랫폼에 관한 내용으로, 한국과 미국 간의 국가급 행위자(정부) 사이의 사건을 다루지 않으며 한국이 직접 언급되지도 않습니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China’s warming ties with North Korea - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong-un made a state visit to China between Dec. 1 and Dec. 3, the first state visit by a North Korean leader in 44 years. The visit itself comes as no surprise to those who have been watching the trajectory of their bilateral ties. The key driver behind this deepening strategic partnership is noteworthy. Unlike the Russian factor, seen as the catalyst nudging China-North Korea strategic ties, Japan has emerged as a decisive factor that has pushed Beijing and Pyongyang to shed their concerns and hesitations and come together.",
+      "paragraph_2": "Japan’s growing military profile poses a direct security threat to North Korea and China, albeit for different reasons. For North Korea, a stronger Japan that acts independently of the US and is not shy of using offensive tactics directly threatens Kim’s regime. For China, a strong Japan becomes an obstacle to its long-pending goal of unifying Taiwan, by force if necessary. These distinct concerns make Japan a key factor in both countries’ strategic calculus. This development can be traced back to 2022, when the administration of then-Japanese prime minister Fumio Kishida introduced three security documents that Beijing condemned and Pyongyang called “extremely dangerous.”",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 중국-북한 관계 심화이며, 한국과 한국-중국 간의 직접적인 사건이나 상호작용을 다루고 있지 않습니다. 조건2: 예 — 기사는 중국-북한의 전략적 협력 강화, 방위장관 방문, 군사관계 재개 등 우호적이고 협력적인 내용을 다루고 있어 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hngn.com/articles/274223/20261223/kim-vows-bigger-nuclear-force-adopts-undisclosed-new-measures.htm|072|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Vows Bigger Nuclear Force, Adopts Undisclosed New Measures",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong Un said the ruling Workers' Party has adopted \"additional decisive measures\" to strengthen the country's nuclear posture, closing a four-day year-end party meeting with a pledge to keep expanding an arsenal that the head of the U.N. nuclear watchdog estimates is approaching 100 warheads.",
+      "paragraph_2": "The plenary meeting of the party's Central Committee ran from Friday to Monday in Pyongyang, and state media released Kim's remarks on Tuesday. Kim said the measures were adopted \"as a party decision\" but did not say what they involve. He described the country's nuclear response readiness as \"very satisfactory\" and said shifting geopolitical conditions made strengthening nuclear forces increasingly important.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 북한이 핵무기 능력 강화와 군사력 증강을 선언하는 것은 한국(및 미국)의 안보에 직접 영향을 주는 일방적 군사 행위로서 한국-북한 간 사건에 해당합니다. 조건2: 아니오 — 기사 내용은 북한의 핵무기 확대, 군사력 강화 선언, 적대 세력에 대한 경고 등 명백히 갈등적·위협적 성격이지만, GDELT가 이를 긍정적(+8.3)으로 코드화한 것은 실제 논조와 불일치합니다. 최종: 아"
+      }
+    },
+    "https://www.blic.rs/vesti/svet/tramp-zapretio-povlacenjem-americkih-trupa-iz-juzne-koreje-ako-ne-smanji-trgovinski/y8mx7dz|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Tramp zapretio povlačenjem američkih trupa iz Južne Koreje ako ne smanji trgovinski suficit - Blic",
+      "text_len": 1209,
+      "paragraph_1": "Tramp je rekao da nije pravedno da SAD drže 45.000 vojnika u Južnoj Koreji bez odgovarajuće nadoknade",
+      "paragraph_2": "On je budućnost američkih vojnika u Južnoj Koreji direktno povezao sa trgovinskim odnosima između dve zemlje",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국(트럼프)이 한국에 대해 미군 철수를 직접 위협하고 있으며, 이는 한국의 안보에 직접 영향을 주는 일방적 위협으로서 한국-미국 양국 간의 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 위협, 압박, 조건부 군사철수 위협 등 갈등적이고 부정적인 내용이지만, GDELT는 이를 협력적/긍정적(GoldsteinScale: +1.9)으로 분류하여 명백한 불일치입"
+      }
+    },
+    "https://article.wn.com/view/2026/12/19/Well_have_to_leave_Trump_threatens_to_withdraw_US_troops_fro/|0874|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "'We'll have to leave': Trump threatens to withdraw US troops from South Korea over trade deficit",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 트럼프 미국 대통령이 한국과의 무역협상 실패 시 한반도 주둔 미군 철수를 직접 위협하는 행위로, 한국-미국 두 국가 간의 직접적인 안보 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 일방적 위협과 갈등을 다루고 있으나, GoldsteinScale +10.0은 협력적/긍정적 상호작용을 의미하므로 명백한 불일치입니다. 최종: 아니오"
+      }
+    },
+    "https://www.hankookilbo.com/news/article/A2026112715490001925|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "美 압박에도 공정위 정면 반박... 쿠팡 '끼워팔기' 추가 제재 촉각-경제ㅣ한국일보",
+      "text_len": 1323,
+      "paragraph_1": "공정거래위원회가 쿠팡 과징금을 문제 삼은 미국 백악관에 정면 반박했다. 국내 기업과 외국 기업을 차별 제재하지 않는다는 것이다. 최근 공정위는 미 정부의 쿠팡 감싸기에도 강도 높은 제재를 내리고 있어, 재심사가 예정된 쿠팡의 끼워팔기 사건이 어떻게 결론 날지 주목된다.",
+      "paragraph_2": "공정위는 26일 쿠팡 과징금을 둘러싼 미 행정부의 비판에 대해 \"공정위는 조사·제재 등 모든 법집행에 있어 국적에 따라 기업을 차별하지 않는다\"며 \"미국 기업과 한국 기업, 제3국 기업들 모두 관련 법령과 적법 절차에 따라 동등한 대우를 받으며, 공정위는 이들에게 충분한 방어권을 보장하고 있다\"고 밝혔다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 한국 공정거래위원회와 미국 기업 쿠팡 간의 국내 경쟁법 집행 분쟁이며, 미국 정부의 압력은 외교적 항의 수준으로 한국-미국 양국 정부 간의 직접적인 국가 행위(군사행동, 영토침범, 공개 위협 등)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 한국이 미국 압박에도 불구하고 강경한 제재를 계속하는 갈등과 대립 상황이므로, 긍정적 코드(+3.0, Golds"
+      }
+    },
+    "https://www.investor.bg/a/527-svyat/441376-sasht-sa-nalozhili-20-hil-sanktsii-na-protivnitsite-si-no-te-veche-ne-rabotyat|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "САЩ са наложили 20 хил. санкции на противниците си, но те вече не работят - Investor.bg",
+      "text_len": 2500,
+      "paragraph_1": "Икономическите наказания сближиха Китай, Русия, Северна Корея и Иран, които все повече работят заедно за подкопаване на американския авторитет",
+      "paragraph_2": "Преди около 20 години Министерството на финансите на САЩ публикува на сайта си известие за малка банка в Макао, която според официални представители служела като канал за севернокорейски пари и можело да бъде откъсната от американската финансова система, пише The Wall Street Journal.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 대북·대러 제재 정책과 그 효과에 대한 일반적 논의이며, 한국과 러시아 간의 직접적 국가급 행위(군사행동, 위협, 제재 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 미국 제재가 \"더 이상 작동하지 않으며\" 오히려 중국·러시아·북한·이란을 결집시켰다는 부정적 평가로, 갈등적/비판적 성격을 띠고 있습니다. 조건3: 해당 없음 — 조건1에서 한-러"
       }
     }
   }

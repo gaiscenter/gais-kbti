@@ -1,20 +1,20 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T18:13:52.576463",
+ "generated_at": "2026-12-24T00:47:33.683849",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 84,
- "n_coded": 84,
- "n_relevant": 12,
+ "n_articles": 100,
+ "n_coded": 100,
+ "n_relevant": 15,
  "stats": {
-  "api_calls": 28,
+  "api_calls": 18,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 317574,
-  "input_uncached": 4460,
+  "cache_read": 199954,
+  "input_uncached": 2898,
   "folded": 0
  },
  "articles": {
@@ -55,6 +55,32 @@
    },
    "mentions": 12,
    "title": "Opcon : Séoul et Washington s’accordent sur l’année cible du transfert"
+  },
+  "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Trump says U.S. and China agreed to trade truce 6-month extension - CBS News"
+  },
+  "https://www.carsguide.com.au/car-news/hyundai-cant-compete-with-chinese-brands-on-price-but-new-ioniq-evs-will-take-fight-to": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Hyundai can't compete with Chinese brands on price, but new Ioniq EVs will take fight to 2027 BYD Sealion 7, Zeekr 7X | Opinion"
+  },
+  "https://www.hngn.com/articles/274223/20261223/kim-vows-bigger-nuclear-force-adopts-undisclosed-new-measures.htm": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Kim Vows Bigger Nuclear Force, Adopts Undisclosed New Measures"
   },
   "https://www.itechpost.com/articles/238085/20261223/android-tap-share-expands-more-phones-supported-models-how-it-works.htm": {
    "tags": {
@@ -117,6 +143,13 @@
    "mentions": 10,
    "title": "Samsung users lose access to free app used by millions"
   },
+  "https://www.braintreeandwithamtimes.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung users lose access to free app used by millions"
+  },
   "https://www.clactonandfrintongazette.co.uk/news/national/uk-today/26841941.samsung-users-lose-access-free-app-used-millions/": {
    "tags": {
     "v1": "no"
@@ -165,6 +198,13 @@
    },
    "mentions": 10,
    "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02279606645681800&mediaCodeNo=257": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "“신약개발 격차 더 벌어질 수도”…AI 실패가 더 중요한 이유"
   },
   "https://www.manilatimes.net/2026/12/24/world/asia-oceania/nkorea-threatens-to-target-japan-over-army-buildup/2496555": {
    "tags": {
@@ -246,12 +286,26 @@
    "mentions": 8,
    "title": "It takes a robot to know a robotaxi - The Korea Herald"
   },
+  "https://observer.com/2026/12/jensen-huang-nvidia-nemotron-older-chips/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Why Jensen Huang’s New Nvidia Model Runs on Older Chips | Observer"
+  },
   "https://www.fnnews.com/news/202612231053565705": {
    "tags": {
     "v1": "no"
    },
    "mentions": 7,
    "title": "방송·미디어기관 세종 이전에 직원들 '안도 반 우려 반' - 파이낸셜뉴스"
+  },
+  "https://www.koreaherald.com/article/10978840": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "[Wang Son-taek] Hidden paradoxes of US troop presence in Korea - The Korea Herald"
   },
   "https://www.ipsnews.net/2026/12/international-criminal-court-in-the-firing-line/": {
    "tags": {
@@ -297,6 +351,13 @@
    },
    "mentions": 6,
    "title": "Kim Jong-un vows ‘additional measures’ to bolster nuclear posture, sticking to hard line on US"
+  },
+  "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "US to impose 100% tariff on anthracite coal imports | Hellenic Shipping News Worldwide"
   },
   "https://www.openpr.com/news/4723278/global-magnetic-bearing-centrifugal-chillers-market-forecast": {
    "tags": {
@@ -385,6 +446,13 @@
    "mentions": 4,
    "title": "What is MERS virus detected in China and is there cause for concern? - ABC News"
   },
+  "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "US trade truce with China extended for 6 months, Trump says"
+  },
   "https://www.asiaone.com:443/world/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies": {
    "tags": {
     "v1": "no"
@@ -412,6 +480,13 @@
    },
    "mentions": 3,
    "title": "INTERVIEW: Unlike propaganda, ‘North Korea was not paradise on Earth’ for Zainichi   – Radio Free Asia"
+  },
+  "https://www.mvariety.com/business/business_news/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies/article_82f7244d-acfb-4270-9c56-53ba923d0159.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "New US chip bill threatens to widen tech war pain to suppliers, allies | Business News | mvariety.com"
   },
   "https://www.rfdtv.com/u-s-leads-global-cheese-production-growth-in-2027": {
    "tags": {
@@ -533,6 +608,13 @@
    "mentions": 2,
    "title": "에코프로에이치엔, 마이크론에 차세대 허니컴 촉매 첫 공급 - 디지털데일리"
   },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "China’s warming ties with North Korea - Taipei Times"
+  },
   "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says": {
    "tags": {
     "v1": "no"
@@ -568,6 +650,34 @@
    "mentions": 1,
    "title": "What is MERS virus detected in China and is there cause for concern? | RNZ"
   },
+  "https://www.yna.co.kr/view/AKR20261224025600073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "日언론, 韓대학생 대법원장 탄핵 반대 시위 주목 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261224018500072": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "美디지털경제 전문가 \"한국 '무료AI' 실험, 미국에 보내는 경고\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261224004700071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261224001251071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "韓 전문직비자 신설·北위장취업 차단…美의회서 폐기수순(종합) | 연합뉴스"
+  },
   "https://www.yna.co.kr/view/AKR20261224001200071": {
    "tags": {
     "v1": "no"
@@ -588,6 +698,25 @@
    },
    "mentions": 1,
    "title": "두 아들 징집 피해 한국 온 러시아 가장에 치료비 온정 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261224013100504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한날씨] 전 지역 오전부터 흐려져…함경도·평안북도 비·눈 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261224012100504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\" | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261223163100504": {
    "tags": {
@@ -638,6 +767,18 @@
    "mentions": 1,
    "title": "러, 쿠르스크에 북한군 참전 기념물…\"전략적 동맹 확인\"(종합) | 연합뉴스"
   },
+  "https://www.yna.co.kr/view/AKR20261224026100504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "임웅순, 美 루비오와 취임 후 첫 통화…다음 달 방미 | 연합뉴스"
+  },
   "https://www.yna.co.kr/view/AKR20261223157200504": {
    "tags": {
     "v1": "no"
@@ -651,20 +792,6 @@
    },
    "mentions": 1,
    "title": "승용차 안에서 여성 때리고 목 조른 주한미군 집행유예 | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223088900504": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "방사청 다이어리 스티커에 中·러 무기?…\"전량 회수·폐기\" | 연합뉴스"
-  },
-  "https://www.yna.co.kr/view/AKR20261223086500001": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "김민석 \"北 이탈주민 삶 풀어가는 노력 보강돼야 할 부분 많아\" | 연합뉴스"
   }
  }
 }
