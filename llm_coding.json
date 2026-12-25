@@ -1,20 +1,20 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T09:30:25.189603",
+ "generated_at": "2026-12-25T17:57:12.606791",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 26,
- "n_coded": 26,
- "n_relevant": 4,
+ "n_articles": 42,
+ "n_coded": 42,
+ "n_relevant": 6,
  "stats": {
-  "api_calls": 23,
+  "api_calls": 16,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 258764,
-  "input_uncached": 3855,
+  "cache_read": 176430,
+  "input_uncached": 3201,
   "folded": 0
  },
  "articles": {
@@ -25,19 +25,12 @@
    "mentions": 11,
    "title": "Gov. Green issues pardon to Army veteran who self-deported to South Korea | News | kitv.com"
   },
-  "https://www.m24.ru/news/25122026/980023": {
+  "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Перевозящие химикаты и нефтепродукты танкеры столкнулись у побережья Южной Кореи – Москва 24, 25.12.2026"
-  },
-  "https://biz.heraldcorp.com/article/10980211": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "경기도, 수원역 인근 간이쉼터 내년 1월 초부터 운영 - 헤럴드경제"
+   "title": "Android Tap to Share lets you send Google Photos by touching phones | Fox News"
   },
   "https://www.koreatimes.com/article/11636772": {
    "tags": {
@@ -53,12 +46,40 @@
    "mentions": 10,
    "title": "딱 12월까지만…'트립닷컴 호텔·항공권 할인코드' 즉시 받는 법 | 위키트리"
   },
-  "https://www.aol.com/articles/goldman-sachs-control-south-koreas-085145000.html": {
+  "https://www.m24.ru/news/25122026/980023": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Перевозящие химикаты и нефтепродукты танкеры столкнулись у побережья Южной Кореи – Москва 24, 25.12.2026"
+  },
+  "https://biz.cnews.ru/news/top/2026-12-25_vladeltsy_smartfonov_samsung": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Samsung включил 5G на своих смартфонах в России - CNews"
+  },
+  "http://inews24.com/view/9992091": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "WP가 본 韓 출산 반등…현금보다 기업"
+  },
+  "https://biz.heraldcorp.com/article/10980211": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "경기도, 수원역 인근 간이쉼터 내년 1월 초부터 운영 - 헤럴드경제"
+  },
+  "https://www.busan.com/view/busan/view.php?code=2026122517085206360": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Goldman Sachs Alternatives to take control of South Korea's TMAP Mobility in $449 million deal - AOL"
+   "title": "WHO 전문가 “중국 메르스, 카자흐스탄 낙타 바이러스와 유전적 유사” - 부산일보"
   },
   "https://bnonews.com/index.php/2026/12/trump-imposes-100-tariff-on-anthracite-coal-imports/": {
    "tags": {
@@ -67,6 +88,44 @@
    "mentions": 8,
    "title": "Trump imposes 100% tariff on anthracite coal imports - BNO News"
   },
+  "http://inews24.com/view/9992083": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "日, 주일미군 분담금 50% 넘게 증액…美 요구는 3조엔"
+  },
+  "https://sana.sy/en/international/2371568/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Rubio reaffirms U.S. commitment to South Korea amid trade tensions"
+  },
+  "https://www.newdelhitimes.com/us-china-extend-trade-truce-july-2027/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "US-China trade truce extended to July 2027"
+  },
+  "https://www.aol.com/articles/goldman-sachs-control-south-koreas-085145000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Goldman Sachs Alternatives to take control of South Korea's TMAP Mobility in $449 million deal - AOL"
+  },
   "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100647": {
    "tags": {
     "v1": "no"
@@ -74,12 +133,26 @@
    "mentions": 8,
    "title": "Seúl y Washington abordan alianza, desnuclearización desnuclearización y cooperación trilateral"
   },
-  "https://vz.ru/news/2026/12/25/1493725.html": {
+  "https://www.kwch.com/2026/12/25/kansas-man-suffers-critical-injuries-christmas-eve-crash-wyandotte-county/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Kansas man suffers critical injuries in Christmas Eve crash in Wyandotte County"
+  },
+  "https://www.unian.net/world/ukrainca-podozrevayut-v-otmyvanii-dohodov-ot-kiberatak-ego-ekstradirovali-v-yuzhnuyu-koreyu-13602669.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Атомные подлодки Японии разожгли подводную гонку в Северо-Восточной Азии ::  Новости дня  / ВЗГЛЯД"
+   "title": "Украинца подозревают в отмывании доходов от кибератак: его экстрадировали в Южную Корею"
+  },
+  "https://www.moneycontrol.com/world/make-our-coal-mines-boom-trump-announces-100-coal-import-tariff-on-anthracite-coal-imports-article-14111226.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "'Make our coal mines BOOM': Trump announces 100% tariff on anthracite coal imports"
   },
   "https://www.fnnews.com/news/202612250731003912": {
    "tags": {
@@ -87,6 +160,20 @@
    },
    "mentions": 6,
    "title": "\"굿바이 혼다車\" 22년 만에 국내 판매 종료…日·獨 거쳐 테슬라 시대 - 파이낸셜뉴스"
+  },
+  "https://www.cp24.com/news/world/2026/12/25/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "North Korea defectors risk all on perilous journey to South Korea"
+  },
+  "https://vz.ru/news/2026/12/25/1493725.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Атомные подлодки Японии разожгли подводную гонку в Северо-Восточной Азии ::  Новости дня  / ВЗГЛЯД"
   },
   "https://www.livemint.com/news/world/north-korea-s-arms-pipeline-to-russia-dries-up-11798158180664.html": {
    "tags": {
@@ -102,12 +189,12 @@
    "mentions": 6,
    "title": "Japan's Pacifism Dies As Tokyo Eyes Nuclear Subs And Missile Launchers | ZeroHedge"
   },
-  "https://www.moneycontrol.com/world/make-our-coal-mines-boom-trump-announces-100-coal-import-tariff-on-anthracite-coal-imports-article-14111226.html": {
+  "https://econotimes.com/Trump-Sets-100-Anthracite-Coal-Tariff-With-Lower-Rates-for-Allies-1789805": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "'Make our coal mines BOOM': Trump announces 100% tariff on anthracite coal imports"
+   "title": "Trump Sets 100% Anthracite Coal Tariff With Lower Rates for Allies | EconoTimes"
   },
   "https://www.asiaone.com/asia/north-koreans-risking-all-perilous-journey-reach-south-korea": {
    "tags": {
@@ -121,6 +208,20 @@
    "mentions": 5,
    "title": "The North Koreans risking all on the perilous journey to reach South Korea, Asia News - AsiaOne"
   },
+  "https://www.eurasiareview.com/24122026-congress-sends-chip-export-bill-to-trump-with-potential-south-korea-carve-out/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Congress Sends Chip Export Bill To Trump With Potential South Korea Carve-Out - Eurasia Review"
+  },
+  "http://en.people.cn/n3/2026/1225/c90000-20533182.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Coastal city in E China's ShandongÂ supplies 60Â pctÂ of the world's fishing rods - People's Daily Online"
+  },
   "https://www.prokerala.com/news/articles/a1853367.html": {
    "tags": {
     "v1": "yes",
@@ -132,13 +233,6 @@
    },
    "mentions": 4,
    "title": "Rubio reaffirms 'ironclad commitment' to alliance with South Korea in phone talks with Lim"
-  },
-  "https://www.eurasiareview.com/24122026-congress-sends-chip-export-bill-to-trump-with-potential-south-korea-carve-out/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Congress Sends Chip Export Bill To Trump With Potential South Korea Carve-Out - Eurasia Review"
   },
   "https://www.winnipegfreepress.com/arts-and-life/life/2026/12/24/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea": {
    "tags": {
@@ -152,12 +246,26 @@
    "mentions": 4,
    "title": "The North Koreans risking all on the perilous journey to reach South Korea – Winnipeg Free Press"
   },
+  "https://biz.heraldcorp.com/article/10977420": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "광화문 앞 ‘의정부’가 왜 경기도에 있을까?…태조·태종의 질긴 애증 [걷다보니 문화유산] - 헤럴드경제"
+  },
   "https://www.munhwa.com:443/article/11641221": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
    "title": "“산타가 서울 상공에 나타났다”…경복궁·남산타워 지나 평양으로 | 문화일보"
+  },
+  "https://www.techradar.com/televisions/i-asked-display-experts-whats-next-for-oled-tvs": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "I asked display experts what's next for OLED TVs — here's why 'emission, outcoupling and absorption' are the three big obstacles for OLED tech | TechRadar"
   },
   "https://www.prokerala.com/news/articles/a1853360.html": {
    "tags": {
@@ -172,6 +280,20 @@
    },
    "mentions": 2,
    "title": "The North Koreans risking all on the perilous journey to reach South Korea | World | the-messenger.com"
+  },
+  "https://dunyanews.tv/en/Technology/990157-south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers | Dunya News"
+  },
+  "https://www.teknoblog.com/samsung-galaxy-ring-oura-patent-davasi/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Samsung Galaxy Ring patent davasÄ± 2027âye kaldÄ±"
   },
   "https://www.latintimes.com/us-china-trade-truce-chip-export-limits-603411": {
    "tags": {
