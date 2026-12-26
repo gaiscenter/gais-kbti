@@ -1,23 +1,59 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T09:01:46.035533",
+ "generated_at": "2026-12-26T16:59:43.377710",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 20,
- "n_coded": 20,
- "n_relevant": 7,
+ "n_articles": 31,
+ "n_coded": 31,
+ "n_relevant": 11,
  "stats": {
-  "api_calls": 18,
+  "api_calls": 11,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 199954,
-  "input_uncached": 3163,
+  "cache_read": 117620,
+  "input_uncached": 1835,
   "folded": 0
  },
  "articles": {
+  "https://theindianawaaz.com/south-korea-to-build-first-nuclear-powered-submarine/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "South Korea to build first nuclear-powered submarine – The Indian Awaaz"
+  },
+  "https://pressorg24.com/news?id=856858": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Южная Корея начинает работу над атомной подводной лодкой - Последние новости сегодня"
+  },
+  "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "South Korea begins nuclear-powered submarine programme, seeks US fuel supply"
+  },
   "https://www.koreaherald.com/article/10980565": {
    "tags": {
     "v1": "yes",
@@ -42,6 +78,13 @@
    "mentions": 10,
    "title": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar | Internacional"
   },
+  "https://www.cnnindonesia.com/internasional/20261226131208-113-1443082/korsel-siap-produksi-kapal-selam-bertenaga-nuklir": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Korsel Siap Produksi Kapal Selam Bertenaga Nuklir"
+  },
   "https://biz.heraldcorp.com/article/10980484": {
    "tags": {
     "v1": "no"
@@ -49,12 +92,38 @@
    "mentions": 8,
    "title": "전남광주서남정치권 “수협중앙회, 목포 이전” 촉구 - 헤럴드경제"
   },
-  "https://fakti.bg/life/1114850-hari-truman-54-godini-ot-smartta-na-prezidenta": {
+  "https://aa.com.tr/en/asia-pacific/south-korea-begins-process-of-building-nuclear-powered-submarine-president/4171555": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "South Korea begins process of building nuclear-powered submarine: President"
+  },
+  "https://www.globaltimes.cn/page/202612/1376932.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "South Koreaâs nuclear-powered submarine push raises questions over military necessity, risks fueling regional arms race: experts - Global Times"
+  },
+  "https://www.columbian.com/news/2026/dec/26/kims-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Хари Труман: 54 години от смъртта му"
+   "title": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts - The Columbian"
+  },
+  "https://openthemagazine.com/world/explained-south-korea-can-build-a-nuclear-powered-submarine-why-does-it-need-america-to-fuel-it": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Why South Korea Needs US Support to Fuel Its Nuclear Submarine Ambitions"
   },
   "https://news.az/news/ai-driven-cyberattacks-put-banks-on-high-alert-report": {
    "tags": {
@@ -70,12 +139,12 @@
    "mentions": 6,
    "title": "Bryan Kohberger's sister exposes disturbing family secret in first interview after Idaho murders... and her chilling question: 'Was he just that f***ing curious?' | Daily Mail Online"
   },
-  "https://www.koreaherald.com/article/10979523": {
+  "https://fakti.bg/life/1114850-hari-truman-54-godini-ot-smartta-na-prezidenta": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 5,
-   "title": "[Visual History of Korea] In New York, three crowns bring Mahan back into view - The Korea Herald"
+   "mentions": 6,
+   "title": "Хари Труман: 54 години от смъртта му"
   },
   "https://www.straitstimes.com/asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel": {
    "tags": {
@@ -89,6 +158,13 @@
    "mentions": 5,
    "title": "South Korea to begin nuclear-powered submarine project | The Straits Times"
   },
+  "https://www.koreaherald.com/article/10979523": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "[Visual History of Korea] In New York, three crowns bring Mahan back into view - The Korea Herald"
+  },
   "https://www.etoday.co.kr/news/view/2665136": {
    "tags": {
     "v1": "no"
@@ -96,24 +172,19 @@
    "mentions": 4,
    "title": "[국내 5대 거래소] AI 거래 고도화 속 보안∙제도 공백 병존 - 이투데이"
   },
-  "https://dunyanews.tv/en/Technology/990281-south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers": {
+  "https://www.emaratalyoum.com/politics/news/RPNGPEBO35EMXEECCTMAIBGTFE/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 2,
-   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers | Dunya News"
+   "mentions": 4,
+   "title": "ابنة زعيم كوريا الشمالية تخطف الأنظار خلال افتتاح منتجع قرب الصين   – الإمارات اليوم"
   },
-  "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue": {
+  "https://www.aljazeera.net/ebusiness/2026/12/26/%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%83%D8%B3%D8%B1": {
    "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "military",
-    "v5": "030",
-    "conf": "high"
+    "v1": "no"
    },
-   "mentions": 2,
-   "title": "Lee says nuclear-powered submarine project underway, US fuel talks continue - The Korea Times"
+   "mentions": 3,
+   "title": "صراع الرقائق الإلكترونية.. معركة كسر عظم بين أمريكا والصين | اقتصاد | الجزيرة نت"
   },
   "https://www.sigmalive.com/news/international/1343298/notia-korea-ksekina-erghasies-ghia-tin-kataskefi-pirinokinitoy-ipovrikhioy": {
    "tags": {
@@ -147,6 +218,32 @@
    },
    "mentions": 2,
    "title": "Wind chill hits minus 20 degrees in Seoul - The Korea Herald"
+  },
+  "https://dunyanews.tv/en/Technology/990281-south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers | Dunya News"
+  },
+  "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Lee says nuclear-powered submarine project underway, US fuel talks continue - The Korea Times"
+  },
+  "https://www.yna.co.kr/view/AKR20261226049200504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "북한 의사들 러 대학병원서 연수…북러 의료분야 협력 가속 | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261226041300504": {
    "tags": {
