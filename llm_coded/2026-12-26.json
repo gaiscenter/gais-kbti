@@ -1,20 +1,20 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T16:59:43.377710",
+ "generated_at": "2026-12-26T21:04:47.462314",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 31,
- "n_coded": 31,
- "n_relevant": 11,
+ "n_articles": 38,
+ "n_coded": 38,
+ "n_relevant": 14,
  "stats": {
-  "api_calls": 11,
+  "api_calls": 7,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 117620,
-  "input_uncached": 1835,
+  "cache_read": 70572,
+  "input_uncached": 1065,
   "folded": 0
  },
  "articles": {
@@ -289,6 +289,70 @@
    },
    "mentions": 1,
    "title": "북한 의사들 러 대학병원서 연수…북러 의료분야 협력 가속 | 연합뉴스"
+  },
+  "https://www.azernews.az/region/269957.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 14,
+   "title": "South Korea begins building its first nuclear-powered submarine"
+  },
+  "https://www.explosion.com/228727/got-a-new-pixel-or-galaxy-do-these-7-things-first/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Got a New Pixel or Galaxy? Do These 7 Things First — Explosion"
+  },
+  "https://www.onalert.gr/eksoplismoi/notia-korea-ksekina-tis-ergasies-gia-tin-kataskeyi-pyrinokinitou-ypovryxiou/842388/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Νότια Κορέα: Ξεκινά τις εργασίες για την κατασκευή πυρηνοκίνητου υποβρυχίου"
+  },
+  "https://el-balad.com/17079659": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Submarine: South Korea starts work while US fuel talks continue"
+  },
+  "https://www.perthnow.com.au/lifestyle/health-fitness/mers-cases-in-china-unusual-but-not-alarming-experts-c-23335773": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "MERS cases in China unusual but not alarming: experts | PerthNow"
+  },
+  "https://unn.ua/ru/news/yuzhnaya-koreya-nachinaet-rabotu-nad-atomnoi-podvodnoi-lodkoi": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Южная Корея начинает работу над атомной подводной лодкой | УНН"
+  },
+  "https://www.hngn.com/articles/274248/20261226/us-holds-stakes-41-companies-intel-gains-shrink.htm": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "US Holds Stakes in 41 Companies as Intel Gains Shrink"
   }
  }
 }
