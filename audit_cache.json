@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "prompt_version": 3,
-  "saved_at": "2026-12-27T02:53:49.127876",
+  "saved_at": "2026-12-27T12:03:06.441875",
   "entries": {
     "http://www.thejakartapost.com/opinion/2026/12/27/the-benefits-of-offshoring-without-outsourcing|111|neg": {
       "ok": false,
@@ -1429,6 +1429,314 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 북한과 러시아 간의 군사 물자 거래를 다루고 있으며, 남한(한국)은 직접 행위자로 등장하지 않고 제3국으로서만 언급되어 있습니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 무기 공급 중단/감소, 러시아의 전쟁 지속 등 갈등 관련 내용이므로 긍정적(+8.3) 코드와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hankookilbo.com/news/article/A2026122717180000847|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "이 대통령 \"대북 방어, 한국군이 책임지라는 것이 미국의 요구\"-정치ㅣ한국일보",
+      "text_len": 1275,
+      "paragraph_1": "이재명 대통령이 24일 청와대에서 열린 수석보좌관회의에서 발언하고 있다.  민경석 기자",
+      "paragraph_2": "이재명 대통령이 27일 \"대북 방어는 한국이 스스로 책임지라는 것이 미국의 요구\"라고 밝혔다. 한미 간 전시작전통제권(전작권) 전환 협의가 막바지에 이른 가운데, 한국군이 대북 방어 주도권을 쥐게 되는 전작권 전환이 미국의 '동맹 현대화' 전략에도 부합한다는 취지로 풀이된다.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 한국과 미국 간의 전작권 전환, 대북 방어 역할 분담, 핵잠 연료 공급 등 양국 정부 간의 직접적인 안보·군사 협의와 합의를 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 미국이 한국에 대북 방어 주도 책임을 요구하고 있으며, 한미 간 핵잠 연료 협상이 6개월간 교착 상태에 있는 등 긴장과 부담 분담의 성격이 강하므로, GoldsteinScale +3.0(협"
+      }
+    },
+    "https://www.koreaherald.com/article/10981000|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Lee urges construction of nuclear submarines by mid-2030s - The Korea Herald",
+      "text_len": 533,
+      "paragraph_1": "Staff reporter at The Korea Herald’s National Desk, based in Seoul. Covers South Korea’s national security and foreign policy, with a focus on the Defense, Foreign and Unification Ministries, as well as the National Assembly. Before entering journalism, served as an Air Force officer. Experience includes providing translation and interpretation, as well as strategic input for planning efforts, at the ROK-US Combined Forces Command. During three years of military service, took part in six major South Korea-US combined exercises.",
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문은 기자의 경력 소개일 뿐 실제 미-한 간 구체적인 사건(핵잠수함 건조 계획이 미국과의 직접 상호작용을 의미하는지)을 다루고 있지 않습니다. 조건2: 아니오 — 핵잠수함 건조 계획은 군사력 강화로서 본질적으로 보수적/자위적 성격이며, GoldsteinScale +3.0의 \"협력적/긍정적\" 분류와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://news.az/news/which-wars-could-break-out-in-2027-six-global-flashpoints-that-could-reshape-the-world|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Which wars could break out in 2027? Six global flashpoints that could reshape the world  | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 2027년 가능성 있는 전쟁들을 광범위하게 다루는 일반적 분석이며, 한국-미국 간의 직접적인 사건이나 행위(위협, 무력시위, 훈련 등)를 구체적으로 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 \"갈등적/부정적\"이며, 전쟁 발발 가능성과 지정학적 긴장을 경고하는 내용으로 GoldsteinScale -2.0과 일치합니다. 조건3: 아니오 — 기사에 한국 관련 "
+      }
+    },
+    "https://everything-pr.com/starbucks-crisis-cases|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Starbucks Korea Tank Day Backlash Timeline",
+      "text_len": 850,
+      "paragraph_1": "The Starbucks Philadelphia arrests of April 12, 2018 became one of the most studied crisis responses of the decade. Starbucks apologized within two days, CEO Kevin Johnson traveled to Philadelphia, and the company closed more than 8,000 U.S. stores on the afternoon of May 29, 2018 so nearly 175,000 employees could take bias training. A later Starbucks crisis, the 2026 Korea Tank Day backlash, shows what happens when a local operator misses a review step. It has its own page in Starbucks Korea Tank Day: the campaign, the firing and the loss .",
+      "paragraph_2": "The Starbucks Philadelphia arrests happened on April 12, 2018, when police handcuffed Rashon Nelson and Donte Robinson at a Philadelphia store after a manager reported them for trespassing. The Associated Press reported that the two men were released after hours in jail and that no charges were filed.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2018년 필라델피아 스타벅스 체포 사건(미국 내 사건)과 2026년 한국 스타벅스 사건을 언급하지만, 한국과 한국-미국 두 국가 간의 정부/국가급 행위자 간 사건이 아니라 기업(스타벅스)의 위기 대응 사례를 다루고 있습니다. 조건2: 예 — 기사의 논조는 스타벅스의 실패와 위기 상황을 다루므로 부정적이며, 할당된 GoldsteinScale -2.0(부정적)과 일치"
+      }
+    },
+    "https://sana.sy/en/international/2371808/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "U.S., South Korea average 28% fewer drills in Trump’s second term",
+      "text_len": 2214,
+      "paragraph_1": "Seoul, Dec. 27 (SANA) South Korea and the United States averaged about 28% fewer major joint military exercises in 2025 and 2026 than in the two years before U.S. President Donald Trump returned to office, despite a rebound this year, official data showed on Sunday.",
+      "paragraph_2": "The allies averaged about 140 exercises a year at battalion level or above, down from 195 in 2023 and 2024, The Korea Herald reported, citing military data submitted to South Korean opposition lawmaker Yoo Yong-weon.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 미국과 한국 간 연합군사훈련 규모 감소는 두 나라 정부 간의 직접적인 안보 협력 행위(군사훈련 전력 조정)에 관한 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 훈련 감소, 규모 축소, 프로그램 취소 등 부정적이고 우려스러운 내용이지만, GDELT는 이를 협력적/긍정적(+7.0)으로 분류했으므로 논조와 코드가 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.newspim.com/news/view/20261227000195|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "달콤한 유혹 K-과일, 한국 단감 중국 상륙, aT 베이징서 판촉체험행사",
+      "text_len": 1936,
+      "paragraph_1": "기사입력 : 2026년12월27일 19:10",
+      "paragraph_2": "최종수정 : 2026년12월27일 19:13",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 농산물(단감)의 중국 시장 진출이라는 민간 경제활동(aT의 판촉행사)을 다루고 있으며, 한국-중국 두 국가 정부 간 직접적인 안보 관련 행위(군사행동, 위협, 영공/영해 침범 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 한중 정상회담의 농산물 검역 협력 성과, 한국 단감의 중국 시장 진출 성공, 소비자 호응, 향후 수출 확대 기대 등 명확"
+      }
+    },
+    "https://www.lankanewspapers.com/2026/12/27/chinese-hacker-used-ai-tools-to-steal-data-of-68-000-customers-across-nine-south-korean-banks|128|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese Hacker Used AI Tools to Steal Data of 68,000 Customers Across Nine South Korean Banks - Lanka Newspapers",
+      "text_len": 1001,
+      "paragraph_1": "A 26-year-old Chinese hacker breached the security systems of nine major South Korean banks in October, stealing personal and credit card information belonging to approximately 68,000 customers, according to a Financial Times report published on December 25.",
+      "paragraph_2": "The hacker used AI-powered coding and cybersecurity testing tools to carry out the intrusions. Adam Meyers, a senior official at US cybersecurity firm CrowdStrike, warned that artificial intelligence has made sophisticated cyberattacks accessible to individuals with limited technical knowledge.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 예 — 중국 해커가 한국의 9개 주요 은행을 겨냥하여 보안 시스템을 침해한 사건으로, 한국의 금융 안보에 직접 영향을 미치는 한-중 간 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국 해커의 불법 침입, 데이터 도용, 금융 시스템 위협 등 명백한 갈등적·부정적 내용이므로 GoldsteinScale -5.0과 일치합니다. 조건3: 아니오 — 기사의 부정적 논조가 한-중 간의 직접"
+      }
+    },
+    "https://www.koreaherald.com/article/10980941|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Amid OPCON transfer talks, war plan remains unsettled - The Korea Herald",
+      "text_len": 533,
+      "paragraph_1": "Staff reporter at The Korea Herald’s National Desk, based in Seoul. Covers South Korea’s national security and foreign policy, with a focus on the Defense, Foreign and Unification Ministries, as well as the National Assembly. Before entering journalism, served as an Air Force officer. Experience includes providing translation and interpretation, as well as strategic input for planning efforts, at the ROK-US Combined Forces Command. During three years of military service, took part in six major South Korea-US combined exercises.",
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문은 기자의 경력 소개일 뿐 중국-한국 간의 구체적인 국가 행위나 사건을 다루고 있지 않습니다. 조건2: 아니오 — 기사 본문에 실제 사건 내용이 없어 논조를 평가할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreaherald.com/article/10980937|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Korean giants step up humanoid robot race at CES - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 기업들(Samsung, LG, Hyundai)의 로봇 기술 경쟁을 다루고 있으며, 중국은 경쟁자로만 언급될 뿐 한국-중국 두 국가 간의 직접적인 국가급 행위나 안보 관련 사건을 다루지 않습니다. 조건2: 예 — 기사의 논조는 한국 기업들의 기술 혁신과 CES 전시를 긍정적으로 보도하고 있으며, GoldsteinScale +2.8의 협력적/긍정적 방향과 일치합니"
+      }
+    },
+    "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea begins nuclear-powered submarine programme, seeks US fuel supply",
+      "text_len": 2498,
+      "paragraph_1": "South Korea has begun work on its nuclear-powered submarine programme, President Lee Jae Myung said Saturday, adding talks were underway with ally the United States to secure fuel for the project.",
+      "paragraph_2": "South Korea has long sought to acquire nuclear-powered submarines to counter North Korea's growing military and nuclear threats.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 한국의 핵추진 잠수함 프로그램 개발과 미국으로부터의 농축 우라늄 연료 공급 협상이라는 미국과 한국 정부 간의 직접적인 양자 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 한국이 미국의 반복적인 동맹 비판과 주한미군 철수 위협 속에서 \"자립적 국방\"을 추구하려 한다는 맥락으로, 미국-한국 간의 긴장과 불신을 반영하고 있어 긍정적 협력보다는 갈등 및 불안"
+      }
+    },
+    "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-us-to-announce-target-year-for-opcon-transfer-in-early-2027|030|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Korea, US to announce target year for OPCON transfer in early 2027 - The Korea Times",
+      "text_len": 2500,
+      "paragraph_1": "Defense Minister Kang Shin-chul, left, shakes hands with U.S. Defense Secretary Pete Hegseth during a welcoming ceremony ahead of their meeting at the Pentagon in Washington, D.C., Dec. 15 (local time). Courtesy of  Ministry of National Defense",
+      "paragraph_2": "Korea and the United States will announce a target year for the transfer of wartime operational control (OPCON) from Washington to Seoul at their annual Security Consultative Meeting (SCM) in the U.S. early next year, a defense ministry official said Tuesday.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 한국과 미국 두 국가 간 OPCON 이전이라는 국방·안보 차원의 직접적인 양자 사건을 다루고 있습니다. 조건2: 예 — 방위장관 회담, OPCON 이전 일정 합의, 연합훈련 협력 등 실질적인 협력과 우호적 합의 내용으로 긍정적 코드와 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.moneycontrol.com/world/kim-jong-un-stresses-nuclear-red-line-after-trump-s-overture-article-14109022.html|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Jong Un stresses nuclear red line after Trump's overture",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong Un said he won’t tolerate any attempts to change his country’s nuclear status, state media reported, days after President Donald Trump renewed his desire to engage with the reclusive regime.",
+      "paragraph_2": "Speaking at a year-end plenary meeting of the ruling Workers’ Party, Kim said North Korea has taken steps to strengthen the country’s nuclear posture, and that its military capabilities have almost reached its “ultimate goal,” according to the official Korean Central News Agency on Tuesday.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 북한의 핵 능력 강화와 미사일 시험이 한국에 주둔한 미군과 한국의 안보에 직접 영향을 미치는 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 핵 능력 강화, 미사일 시험 증가, 군사 위협 강조로 명백히 부정적/갈등적인데, GDELT가 긍정적 코드(+1.9, 협력적)를 부여한 것은 심각한 불일치입니다. 최종: 아니오"
+      }
+    },
+    "https://astanatv.kz/ru/news/186767/|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "По склону в кожаном пальто: Ким Чен Ын с семьёй открыл элитный курорт у границы с Китаем",
+      "text_len": 1455,
+      "paragraph_1": "Лидер Северной Кореи Ким Чен Ын торжественно открыл новый горнолыжный комплекс в городе Самджиён недалеко от границы с Китаем. На церемонии его сопровождала дочь Чу Э, которую многие эксперты считают возможной преемницей главы КНДР: на опубликованных кадрах она уверенно спускается по трассе в необычной для горных лыж экипировке, передаёт Astana TV со ссылкой на Reuters .",
+      "paragraph_2": "Официальное информационное агентство Северной Кореи распространило серию снимков с открытия, которое состоялось 24 декабря. На одном из фото Ким Чен Ын в окружении высокопоставленных чиновников и дочери перерезает красную ленту.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 스키장 개장식을 다루고 있으며, 한국-중국 간의 직접적인 국가급 상호작용(외교, 군사, 안보 행위)을 다루고 있지 않습니다. 조건2: 예 — 스키장 개장은 평화로운 경제/관광 활동으로서 협력적/긍정적 논조와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://jamaica-gleaner.com/article/business/20261227/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "New US chip bill threatens to widen tech war pain to suppliers, allies | Business | Jamaica Gleaner",
+      "text_len": 2500,
+      "paragraph_1": "Tighter US chip export curbs threaten to widen the fallout from Washington’s tech war with Beijing beyond artificial intelligence (AI) chip designers to equipment suppliers and US allies that still rely on Chinese demand, analysts said.",
+      "paragraph_2": "Following allegations of illegal Nvidia chip diversions, Congress overwhelmingly backed broad restrictions on AI chip exports, tracking requirements and chipmaking gear sales to China.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 대중 칩 수출 규제 정책이 주요 내용이며, 한국-중국 간 직접적인 국가급 행위나 상호작용이 아니라 미국 정책이 한국 기업(삼성, SK하이닉스)에 미치는 간접적 영향만을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 칩 수출 규제로 인한 부정적 영향(주가 하락, 수익 감소, 경쟁 압력)을 다루고 있으나, GDELT가 부여한 GoldsteinS"
+      }
+    },
+    "https://www.heraldk.com/article/2026122300330291821|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "부산상의 “14곳 이전 환영…산은 제외 재검토해야” - 헤럴드경제 미주판",
+      "text_len": 813,
+      "paragraph_1": "[헤럴드경제(부산)=정형기 기자] 부산상공회의소가 정부의 제2차 공공기관 지방이전 계획에 따라 14개 공공기관이 부산으로 옮기게 된 것을 환영하면서도 한국산업은행 등 핵심 국책금융기관이 이전 대상에서 빠진 데 대해서는 큰 아쉬움을 나타냈다.",
+      "paragraph_2": "부산상의는 23일 발표한 부산경제계 입장문에서 결단을 내린 정부와 기관 유치에 힘써 온 부산시에 감사의 뜻을 전하면서 “이번 이전이 부산의 기존 산업 경쟁력을 강화하고 새로운 도시 기능을 확충하는 중요한 계기가 될 것”이라 평가했다.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 정부의 국내 공공기관 지방이전 정책에 관한 것으로, 미국이 행위자로 등장하지 않으며 한국-미국 양국 간의 직접적인 상호작용이 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않아 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://slguardian.org/south-korea-launches-nuclear-submarine-programme-amid-uncertainty-over-us-security-commitments/|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "South Korea Launches Nuclear Submarine Programme Amid Uncertainty Over US Security Commitments",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 한국의 핵잠수함 프로그램 추진을 다루고 있으나, 북한을 직접 대상으로 한 행위나 북한과의 직접적 상호작용이 아니라 미국과의 협상(핵연료 공급)을 주요 내용으로 하고 있습니다. 조건2: 예 — 기사의 논조는 한국이 미국의 안보 공약 불확실성 속에서 독자적 핵무력을 추진하는 것으로, 이는 갈등적/부정적 맥락에 부합합니다. 조건3: 아니오 — 해당 조건 평가 대상이 아닙"
+      }
+    },
+    "https://www.koreaherald.com/article/10980903|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "KFCC explores role of financial cooperatives in regional development - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국의 금융협동조합이 국제기구 및 제3국(독일, 스페인, 캐나다)과 진행하는 워크숍에 관한 것으로, 한국-북한 정부 간 직접적인 상호작용이나 북한을 겨냥한 행위가 아니라 북한 금융개혁에 대한 학술적 논의만 포함하고 있습니다. 조건2: 예 — 기사의 실제 내용은 국제협력, 금융포용, 지역개발 등 협력적이고 긍정적인 주제로 GoldsteinScale +1.0과 일치합니"
+      }
+    },
+    "https://zdnet.co.kr/view/?no=20261224225112|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수 - ZDNet korea",
+      "text_len": 2500,
+      "paragraph_1": "반도체·AI 데이터센터·피지컬 AI 연계…AI 연산 서비스·무인공장 수출 모색",
+      "paragraph_2": "컴퓨팅 입력 :2026/12/27 09:41    수정: 2026/12/27 17:24",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국의 국내 AI·반도체 정책과 메가프로젝트를 다루는 것이며, 한국과 일본(또는 부산) 간의 국가 간 상호작용이나 사건을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreaherald.com/article/10980902|150|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "S. Korea-US drills drop nearly 30% in Trump’s second term - The Korea Herald",
+      "text_len": 533,
+      "paragraph_1": "Staff reporter at The Korea Herald’s National Desk, based in Seoul. Covers South Korea’s national security and foreign policy, with a focus on the Defense, Foreign and Unification Ministries, as well as the National Assembly. Before entering journalism, served as an Air Force officer. Experience includes providing translation and interpretation, as well as strategic input for planning efforts, at the ROK-US Combined Forces Command. During three years of military service, took part in six major South Korea-US combined exercises.",
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문은 한국-미국 훈련 감소에 관한 것으로, 한국과 북한 간의 직접적인 행위나 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불가. 조건3: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불가. 최종: 아니오"
+      }
+    },
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/wind-chill-hits-minus-20-deg-c-in-seoul|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Wind chill hits minus 20 deg C in Seoul | The Star",
+      "text_len": 2500,
+      "paragraph_1": "SEOUL: Seoul experienced its coldest morning this winter on Dec 26, with temperatures dropping to minus 13 deg C and strong winds making it feel like minus 20 deg C.",
+      "paragraph_2": "The cold snap stemmed from an influx of cold air at around minus 30 deg C from the north into the upper atmosphere, coupled with cold north-westerly winds blowing at lower altitudes along the edge of a continental high-pressure system over northern China.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 자연재해(한파·폭설)에 대한 기상 뉴스일 뿐, 한국과 북한(또는 한국 간) 국가급 행위자 간의 정치·군사적 사건을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1 불충족으로 평가 대상 아님. 조건3: 해당 없음 — 조건1 불충족으로 평가 대상 아님. 최종: 아니오"
+      }
+    },
+    "http://www.jpost.com/american-politics/article-918711|035|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Donald Trump to press Gadi Eisenkot on Gaza, Lebanon, Syria, and Iran at Mar-a-Lago meeting | The Jerusalem Post",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-이스라엘 간 회담과 중동 문제를 다루고 있으며, 한국과 한국-미국 관계는 마지막 문장에서 \"남한 대통령과의 회담 시작\"으로만 간단히 언급되어 있고 실제 양국 간 사건을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 긍정적 협력(정상회담, 아이디어 협의, 무기거래 진행)으로 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.eurasiareview.com/24122026-congress-sends-chip-export-bill-to-trump-with-potential-south-korea-carve-out/|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Congress Sends Chip Export Bill To Trump With Potential South Korea Carve-Out - Eurasia Review",
+      "text_len": 2500,
+      "paragraph_1": "A close-up shows the architectural details of the U.S. Capitol dome in Washington D.C.   Photo: Mark Stebnicki / Pexels",
+      "paragraph_2": "The U.S. Congress has passed sweeping legislation tightening export controls on advanced Super Intelligence (also referred to as artificial intelligence or AI) chips and manufacturing gear to China, North Korea and other countries of concern, sending it to President Donald Trump with a possible carve-out for existing foreign-owned plants in China.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 의회의 중국·북한 대상 칩 수출 규제 법안이며, 한국은 \"기존 공장 면제 가능성\"과 \"향후 규제 대상이 될 수 있는\" 제3국으로만 언급되어 미국-한국 양국 간 직접적인 정부 대 정부 사건이 아닙니다. 조건2: 아니오 — 기사는 미국의 일방적 수출 규제 강화와 한국 기업에 대한 잠재적 규제 확대를 다루므로 한국 입장에서는 제약적·부정적 성격이며, +"
       }
     }
   }
