@@ -1,20 +1,20 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T12:03:58.626739",
+ "generated_at": "2026-12-27T19:07:37.144392",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 26,
- "n_coded": 26,
- "n_relevant": 6,
+ "n_articles": 30,
+ "n_coded": 30,
+ "n_relevant": 7,
  "stats": {
-  "api_calls": 20,
+  "api_calls": 4,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 223478,
-  "input_uncached": 3094,
+  "cache_read": 35286,
+  "input_uncached": 912,
   "folded": 0
  },
  "articles": {
@@ -229,6 +229,39 @@
    },
    "mentions": 1,
    "title": "[영상] 美 해상기지함·공중급유기 전진 배치…트럼프, 쿠바 공격할까 | 연합뉴스"
+  },
+  "https://www.hankookilbo.com/news/article/A2026122722240003051": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "동아대·한동대도 '대법원장 탄핵 규탄' 결의안 가결-사회ㅣ한국일보"
+  },
+  "http://www.ihalla.com/article.php?aid=1798358458794407036": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 8,
+   "title": "'ì ì£¼ ì¬ì í´ë³ ìëªë¬¸ íê·¹ê¸°' ìê°ë¦° íë¨  - íë¼ì¼ë³´"
+  },
+  "https://www.deccanchronicle.com/business/economics/trade-deficit-triples-in-a-decade-will-new-ftas-widen-the-gap-2017870": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trade Deficit Triples In A Decade: Will New FTAs Widen The Gap?"
+  },
+  "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Japan, South Korea and Europe push back against US chip export controls - Sunday World"
   }
  }
 }
