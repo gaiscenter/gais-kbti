@@ -1,29 +1,83 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T05:00:51.695362",
+ "generated_at": "2026-12-29T13:57:40.370555",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 24,
- "n_coded": 24,
- "n_relevant": 5,
+ "n_articles": 49,
+ "n_coded": 49,
+ "n_relevant": 10,
  "stats": {
-  "api_calls": 24,
+  "api_calls": 25,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 270526,
-  "input_uncached": 4196,
+  "cache_read": 282288,
+  "input_uncached": 5410,
   "folded": 0
  },
  "articles": {
+  "https://vietnamnet.vn/en/vietnam-emerges-as-a-key-player-in-the-global-semiconductor-value-chain-2589220.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Vietnam emerges as a key player in the global semiconductor value chain"
+  },
   "https://cunews.net/detail.php?number=175007&thread=22r04r03": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
    "title": "인천TP, 반도체 후공정 기업 27곳 수출 66.4% 증가…매출도 12.4% 성장 : 연합시민의소리"
+  },
+  "https://www.hani.co.kr/arti/area/capital/1294146.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "“사는 곳에 따라 돌봄 달라지지 않게”…경기도, 광역 통합돌봄 도입"
+  },
+  "https://www.kmib.co.kr/article/20261229500848": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "美 우라늄 들여와 ‘핵잠 연료봉’ 직접 제작⋯정부, 후속공정 국내 기술 수행 타진 - 국민일보"
+  },
+  "https://biz.heraldcorp.com/article/10983209": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "“절대 가지 마라” 홍대 라멘집 한국어 응대 거부하더니 본점 논란 재조명 ‘뭇매’ - 헤럴드경제"
+  },
+  "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88347": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Саммит лидеров РК и Японии может пройти в январе"
+  },
+  "https://www.kathimerini.gr/world/564681643/i-notia-korea-enekrine-naytiki-apostoli-plisiestera-sta-stena-toy-ormoyz/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Η Νότια Κορέα ενέκρινε ναυτική αποστολή πλησιέστερα στα Στενά του Ορμούζ | Η ΚΑΘΗΜΕΡΙΝΗ"
+  },
+  "https://www.thenews.com.pk/latest/1429492-south-korea-exposes-north-koreas-theft-of-93-trillion-won-assets": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "South Korea exposes North Korea’s theft of 9.3 trillion won assets"
   },
   "https://english.hani.co.kr/arti/english_edition/e_national/952615.html": {
    "tags": {
@@ -43,6 +97,25 @@
    },
    "mentions": 10,
    "title": "Южная Корея начала подготовку к строительству атомной подлодки | MIGnews"
+  },
+  "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "160",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington - The Korea Times"
+  },
+  "https://www.ibtimes.com.au/iphone-20-pro-quad-curved-display-leak-1882241": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "iPhone 20 Pro Leak Shows Glass Curving on All 4 Sides as Apple Plans Its Biggest Redesign Since iPhone X"
   },
   "https://www.wikitree.co.kr/articles/1187143": {
    "tags": {
@@ -64,6 +137,13 @@
    },
    "mentions": 8,
    "title": "바디프랜드, 대한민국 100대 브랜드 24위…전년比 3계단 상승 - 디지털데일리"
+  },
+  "https://www.antena3.ro/externe/record-de-turisti-in-shanghai-primul-oras-din-china-cu-peste-10-milioane-de-vizite-e-un-oras-foarte-bine-intretinut-si-foarte-sigur-816388.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Record de turiști în Shanghai, primul oraș din China cu peste 10 milioane de vizite pe an. „E foarte bine întreţinut şi foarte sigur” | Antena 3 CNN"
   },
   "https://www.koreaherald.com/article/10982415": {
    "tags": {
@@ -105,12 +185,26 @@
    "mentions": 6,
    "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities"
   },
+  "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump Won't Sign Chip Export Law; Samsung, SK hynix China Fab Licenses Expire Day Before It Starts"
+  },
   "https://www.fnnews.com/news/202612281451410258": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
    "title": "中 황산 수출 재개 움직임…'실적 효자' 둔 제련업계 긴장 - 파이낸셜뉴스"
+  },
+  "https://www.gizbot.com/how-to/tips-tricks/samsung-scam-detection-india-how-to-turn-on-galaxy-one-ui-9-130685.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Samsung Phones In India Can Now Warn You During Scam Calls: How To Check If Yours Has It -\n        Gizbot News"
   },
   "https://www.fox5dc.com/news/2-suspects-arrested-deadly-christmas-day-shooting-prince-georges-county": {
    "tags": {
@@ -133,6 +227,25 @@
    "mentions": 4,
    "title": "Kim-Trump may talk in 2027 as Seoul navigates alliance differences - The Korea Herald"
   },
+  "http://www.newstomato.com/ReadNews.aspx?no=1325693": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "(2026 외교 결산)미·중·러 첫 회담에 북 '핵무장'…한반도 '격변'"
+  },
+  "https://www.wikitree.co.kr/articles/1187454": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "‘나인 투 식스’ 결방 중에도 식지 않았다…전 세계 34개국 아마존 TOP 10 | 위키트리"
+  },
   "https://www.pressian.com/pages/articles/2026122909580213377": {
    "tags": {
     "v1": "no"
@@ -147,12 +260,59 @@
    "mentions": 2,
    "title": "Trump says he will not sign AI chip bills | West Hawaii Today"
   },
+  "https://article.wn.com/view/2026/12/29/KimTrump_may_talk_in_2027_as_Seoul_navigates_alliance_differ_p/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Kim-Trump may talk in 2027 as Seoul navigates alliance differences - Worldnews.com"
+  },
   "https://www.theepochtimes.com/world/us-military-strikes-on-cuba-what-to-know-6142120": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
    "title": "US Military Strikes on Cuba: What to Know | The Epoch Times"
+  },
+  "https://www.yna.co.kr/view/AKR20261229134900083": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "中관영지, 李대통령 대중정책 호평…\"中관광객 韓 늘고 日 줄어\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229092651001": {
+   "tags": {
+    "v1": "yes",
+    "v2": "JPN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "NHK \"한일정상, 내달 8∼9일 日후쿠이현 온천서 회담 전망\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229178700001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "與토론회서 나온 '헌법 3조' 개정론…문정인 \"北은 주권국가\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229172700504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "홍익표 \"남북교류, 당분간 민간이 앞장서야…정부는 후방지원\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229161200504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[북한단신] 노동당 전원회의 후속 새 선전화들 창작 | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261229013151504": {
    "tags": {
@@ -186,6 +346,46 @@
    },
    "mentions": 1,
    "title": "北, 中서 엑스레이·혈압계 수입 급증…의료장비 확보 속도 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229112052504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[美 쿠바 공격] 주한쿠바대사 \"국제사회, 美 군사공격 규탄하길 기대\"(종합2보) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229112051504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[美 쿠바 공격] 주한쿠바대사 \"국제사회, 美 군사공격 규탄하길 기대\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229147600504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[美 쿠바 공격] 외교부 \"출국 희망 교민 없다\"…美 공습 평가엔 신중 기조 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229098451504": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합) | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261229112000504": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "[美 쿠바 공격] 주한 쿠바대사 \"국제사회, 美 군사공격 규탄 기대\" | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261229098400504": {
    "tags": {
