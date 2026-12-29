@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T13:55:06.899197",
+  "generated_at": "2026-12-29T21:30:27.666068",
   "query_date": "2026-12-29",
-  "total_rows": 294,
+  "total_rows": 296,
   "dates": [
     "11-29",
     "11-30",
@@ -298,7 +298,7 @@
       -1.3032,
       -2.2353,
       -1.1974,
-      -0.8727
+      -0.3532
     ],
     "USA_response": [
       -0.0922,
@@ -331,7 +331,7 @@
       -2.1089,
       -1.7911,
       -3.025,
-      -0.4329
+      0.3609
     ],
     "RUS_threat": [
       -1.3567,
@@ -364,7 +364,7 @@
       -1.6661,
       -2.358,
       -1.8331,
-      -1.2539
+      -0.9165
     ],
     "RUS_response": [
       0.1415,
@@ -397,7 +397,7 @@
       -0.3431,
       -2.1699,
       -1.6586,
-      -1.1316
+      -0.8293
     ]
   },
   "current": {
@@ -407,10 +407,10 @@
     "JPN_response": -0.175,
     "CHN_threat": -0.6637,
     "CHN_response": -0.6919,
-    "USA_threat": -0.8727,
-    "USA_response": -0.4329,
-    "RUS_threat": -1.2539,
-    "RUS_response": -1.1316
+    "USA_threat": -0.3532,
+    "USA_response": 0.3609,
+    "RUS_threat": -0.9165,
+    "RUS_response": -0.8293
   },
   "level": {
     "PRK_threat": "mod",
@@ -656,7 +656,7 @@
           -1.3032,
           -2.2353,
           -1.1974,
-          -0.8727
+          -0.3532
         ],
         "USA_response": [
           -0.0922,
@@ -689,7 +689,7 @@
           -2.1089,
           -1.7911,
           -3.025,
-          -0.4329
+          0.3609
         ],
         "RUS_threat": [
           -1.3567,
@@ -722,7 +722,7 @@
           -1.6661,
           -2.358,
           -1.8331,
-          -1.2539
+          -0.9165
         ],
         "RUS_response": [
           0.1415,
@@ -755,7 +755,7 @@
           -0.3431,
           -2.1699,
           -1.6586,
-          -1.1316
+          -0.8293
         ]
       },
       "current": {
@@ -765,10 +765,10 @@
         "JPN_response": -0.175,
         "CHN_threat": -0.6637,
         "CHN_response": -0.6919,
-        "USA_threat": -0.8727,
-        "USA_response": -0.4329,
-        "RUS_threat": -1.2539,
-        "RUS_response": -1.1316
+        "USA_threat": -0.3532,
+        "USA_response": 0.3609,
+        "RUS_threat": -0.9165,
+        "RUS_response": -0.8293
       },
       "level": {
         "PRK_threat": "mod",
@@ -1179,7 +1179,7 @@
           2.0848,
           1.1083,
           -0.3167,
-          -0.7143
+          -1.1475
         ],
         "JPN_threat": [
           0.1796,
@@ -1278,7 +1278,7 @@
           0.4333,
           -1.2192,
           -1.3274,
-          -0.8701
+          -1.6552
         ],
         "CHN_response": [
           -1.4872,
@@ -1344,7 +1344,7 @@
           -4.4706,
           -1.5011,
           -1.4321,
-          -0.9005
+          -0.5327
         ],
         "USA_response": [
           -1.5409,
@@ -1377,7 +1377,7 @@
           -3.5822,
           -2.3714,
           0.9971,
-          -1.4065
+          -1.0999
         ],
         "RUS_threat": [
           -1.9091,
@@ -1410,7 +1410,7 @@
           -2.27,
           -2.358,
           -1.8331,
-          -1.2539
+          -1.0022
         ],
         "RUS_response": [
           -2.0,
@@ -1443,13 +1443,15 @@
           -3.4635,
           -2.1699,
           -1.6586,
-          -1.1316
+          0.3333
         ]
       },
       "carried_forward": {
+        "PRK_response": true,
         "CHN_threat": true,
         "CHN_response": true,
-        "PRK_response": true
+        "RUS_threat": true,
+        "RUS_response": true
       }
     },
     "military": {
@@ -1683,7 +1685,7 @@
           -0.111,
           -0.0491,
           -0.1776,
-          -0.0124
+          -0.2192
         ],
         "USA_response": [
           -0.0173,
@@ -1716,7 +1718,7 @@
           -0.199,
           0.0123,
           -0.1412,
-          0.0031
+          -0.0903
         ],
         "RUS_threat": [
           0.3129,
@@ -1792,8 +1794,8 @@
         "JPN_response": -0.0341,
         "CHN_threat": -0.25,
         "CHN_response": 0.0,
-        "USA_threat": -0.0124,
-        "USA_response": 0.0031,
+        "USA_threat": -0.2192,
+        "USA_response": -0.0903,
         "RUS_threat": 0.0345,
         "RUS_response": -0.1976
       },
@@ -2475,9 +2477,11 @@
       },
       "carried_forward": {
         "JPN_response": true,
+        "USA_response": true,
+        "CHN_threat": true,
+        "USA_threat": true,
         "PRK_response": true,
         "PRK_threat": true,
-        "CHN_threat": true,
         "RUS_response": true,
         "RUS_threat": true
       }
@@ -3335,7 +3339,7 @@
           -1.8286,
           -1.0667,
           -3.6301,
-          -1.0667
+          -2.4
         ],
         "CHN_response": [
           -2.1143,
@@ -3504,12 +3508,12 @@
         ]
       },
       "carried_forward": {
-        "JPN_response": true,
-        "JPN_threat": true,
+        "PRK_threat": true,
         "CHN_threat": true,
+        "JPN_response": true,
         "CHN_response": true,
-        "USA_response": true,
-        "PRK_threat": true
+        "JPN_threat": true,
+        "USA_response": true
       }
     },
     "diplomatic": {
@@ -3743,7 +3747,7 @@
           -0.404,
           -0.474,
           -0.0727,
-          -1.2963
+          -1.2933
         ],
         "USA_response": [
           -0.0833,
@@ -3776,7 +3780,7 @@
           -0.3913,
           -0.4131,
           -1.4295,
-          -1.9261
+          -1.9348
         ],
         "RUS_threat": [
           0.081,
@@ -3852,8 +3856,8 @@
         "JPN_response": -0.0,
         "CHN_threat": -0.0314,
         "CHN_response": -0.0265,
-        "USA_threat": -1.2963,
-        "USA_response": -1.9261,
+        "USA_threat": -1.2933,
+        "USA_response": -1.9348,
         "RUS_threat": -0.165,
         "RUS_response": -0.0324
       },
@@ -4497,7 +4501,7 @@
           -0.9714,
           -0.6021,
           -0.3299,
-          -0.1619
+          0.3175
         ],
         "RUS_response": [
           0.0,
@@ -4530,7 +4534,7 @@
           -0.2456,
           -0.1272,
           -0.0648,
-          -0.0211
+          0.3333
         ]
       },
       "carried_forward": {
@@ -4889,17 +4893,17 @@
     "window_days": 30,
     "run_date": "2026-12-29",
     "events": {
-      "total_events_matched": 8268,
-      "total_mentions_matched": 33226,
+      "total_events_matched": 8292,
+      "total_mentions_matched": 33303,
       "military_events": 281,
       "military_mentions": 1459,
-      "supply_events": 202,
-      "supply_mentions": 913,
-      "diplomatic_events": 912,
-      "diplomatic_mentions": 3545,
+      "supply_events": 204,
+      "supply_mentions": 923,
+      "diplomatic_events": 917,
+      "diplomatic_mentions": 3561,
       "by_partner": {
         "PRK": {
-          "events_all": 1776,
+          "events_all": 1778,
           "events_military": 164,
           "events_supply": 4,
           "events_diplomatic": 107
@@ -4911,22 +4915,22 @@
           "events_diplomatic": 64
         },
         "CHN": {
-          "events_all": 2106,
+          "events_all": 2108,
           "events_military": 5,
-          "events_supply": 84,
+          "events_supply": 86,
           "events_diplomatic": 311
         },
         "USA": {
-          "events_all": 2970,
+          "events_all": 2981,
           "events_military": 67,
           "events_supply": 50,
           "events_diplomatic": 384
         },
         "RUS": {
-          "events_all": 458,
+          "events_all": 467,
           "events_military": 10,
           "events_supply": 1,
-          "events_diplomatic": 46
+          "events_diplomatic": 51
         }
       }
     },
@@ -4943,132 +4947,139 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-29",
-      "checked": 122,
-      "flagged": 110,
+      "checked": 127,
+      "flagged": 117,
       "flagged_urls": [
-        "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
-        "https://japantoday.com/category/politics/update1-japan-protests-to-s.-korea-over-military-drill-near-disputed-islets",
-        "https://www.etoday.co.kr/news/view/2665136",
-        "https://www.asiaone.com:443/singapore/mers-cases-singapore-stepped-up-vigilance-cda",
-        "https://www.news24.com/business/markets/commodities/us-imposes-100-tariff-on-import-of-anthracite-coal-on-national-security-grounds-20261222/",
-        "https://www.newspim.com/news/view/20261227000195",
-        "https://whbl.com/2026/12/21/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/",
-        "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
-        "https://maritime-executive.com/article/south-korea-puts-commercial-limits-on-alaska-lng-investment",
-        "https://www.pressian.com/pages/articles/2026122909580213377",
-        "https://www.koreaherald.com/article/10981000",
-        "https://www.antena3.ro/externe/record-de-turisti-in-shanghai-primul-oras-din-china-cu-peste-10-milioane-de-vizite-e-un-oras-foarte-bine-intretinut-si-foarte-sigur-816388.html",
-        "https://www.koreaherald.com/article/10979501",
-        "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
-        "https://www.kmib.co.kr/article/20261224501438",
-        "https://www.ibtimes.com.au/south-korean-stocks-fall-us-chip-export-curbs-1881415",
-        "https://www.deccanchronicle.com/business/economics/trade-deficit-triples-in-a-decade-will-new-ftas-widen-the-gap-2017870",
-        "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-        "https://24tv.ua/ru/impichment-trampa-raskol-sredi-respublikancev-ugroza-dlja-nato_n3230499",
-        "https://www.m24.ru/news/25122026/980023",
-        "https://www.semana.com/mundo/articulo/estados-unidos-y-china-definieron-si-sigue-la-tregua-comercial-tras-la-reunion-entre-trump-y-xi-jinping/202655/",
-        "https://www.rnz.co.nz/news/world/3320751/what-is-mers-virus-detected-in-china-and-is-there-cause-for-concern",
-        "https://www.donga.com/news/Inter/article/all/20261228/135279850/1",
-        "https://www.aljazeera.net/ebusiness/2026/12/26/%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%83%D8%B3%D8%B1",
-        "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm",
-        "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
-        "https://www.insight.co.kr/news/587282",
-        "https://www.koreaherald.com/article/10978840",
-        "https://www.globaltimes.cn/page/202612/1376932.shtml",
-        "https://www.financial-news.co.uk/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
-        "https://www.cp24.com/news/world/2026/12/25/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea/",
-        "https://www.hngn.com/articles/274223/20261223/kim-vows-bigger-nuclear-force-adopts-undisclosed-new-measures.htm",
-        "https://www.kmib.co.kr/article/20261229500848",
-        "https://www.dw.com/uk/ssa-i-kitaj-prodovzili-torgovelnu-ugodu-na-piv-roku/a-80291650",
-        "https://www.etoday.co.kr/news/view/2665879",
-        "https://aa.com.tr/en/americas/trump-imposes-100-tariff-on-anthracite-coal-imports-citing-national-security/4166678",
-        "https://asianews.network/japans-revised-national-security-strategy-draws-praise-from-us-britain-condemnation-from-china-russia-north-korea/",
-        "https://mignews.com/news/politic/bloomberg-postavki-severokorejskogo-oruzhiya-v-rf-prakticheski-prekratilis.html",
-        "https://glavcom.ua/world/world-politics/pivnichna-koreja-praktichno-pripinila-postachati-rosiji-bojepripasi-pislja-zustrichi-kima-iz-si-tszinpinom-bloomberg-1164480.html",
-        "https://www.kathimerini.gr/world/564681643/i-notia-korea-enekrine-naytiki-apostoli-plisiestera-sta-stena-toy-ormoyz/",
-        "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington",
-        "https://wadk.com/national-news/a0a5dc6ed2ef7ecd47bdf1783beab405",
-        "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/trump-says-he-will-not-sign-ai-chip-bills/",
-        "https://www.ibtimes.com.au/iphone-20-pro-quad-curved-display-leak-1882241",
-        "https://www.sbctv.gr/2026/12/%CE%B4%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%B7-%CE%B5%CE%BD%CE%BF%CF%84%CE%B7%CF%84%CE%B1/",
-        "https://www.business-standard.com/world-news/trump-sets-100-tariff-on-anthracite-coal-imports-citing-steel-security-126122200405_1.html",
-        "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/",
-        "https://www.14ymedio.com/internacional/trump-anuncia-reunion-lider-norcoreano_1_1134689.html",
-        "https://www.dailykos.com/stories/2026/12/23/800146134/community/the-return-of-mers/",
-        "https://www.glas-javnosti.rs/vesti/svet/-zaharova-zahvalna-narodu-severne-koreje-evo-i-zasto",
-        "https://www.rfdtv.com/u-s-leads-global-cheese-production-growth-in-2027",
-        "https://www.koreaherald.com/article/10982415",
-        "https://cunews.net/detail.php?number=175007&thread=22r04r03",
-        "https://www.iefimerida.gr/politismos/klint-istgoynt-skliros-politiki-fantasiosi",
-        "https://www.koreaherald.com/article/10982442",
-        "https://internationalviewpoint.org/Dialogue-Prospects-and-the-Nuclear-Armed-State-Policy-DPRK-Diplomacy-and",
-        "https://www.wikitree.co.kr/articles/1187143",
-        "https://www.koreaherald.com/article/10981678",
-        "http://en.people.cn/n3/2026/1229/c90000-20534101.html",
-        "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-estados-unidos-donald-trump-anuncia-encuentro-con-el-lider-de-corea-del-norte-kim-jong-un-el-proximo-ano-3611055",
-        "https://bnonews.com/index.php/2026/12/trump-imposes-100-tariff-on-anthracite-coal-imports/",
-        "https://vietnamnet.vn/en/vietnam-emerges-as-a-key-player-in-the-global-semiconductor-value-chain-2589220.html",
         "https://www.edaily.co.kr/News/Read?newsId=02860166645681144&mediaCodeNo=257",
-        "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/",
-        "https://memeburn.com/china-response-us-chip-export-ban/",
-        "https://www.moneycontrol.com/world/make-our-coal-mines-boom-trump-announces-100-coal-import-tariff-on-anthracite-coal-imports-article-14111226.html",
-        "https://www.dailymaverick.co.za/article/2026-12-22-china-reports-three-unusual-mers-cases-but-experts-play-down-spread-risk/",
-        "https://economictimes.indiatimes.com/news/international/world-news/camel-covid-how-one-mers-patient-triggered-south-koreas-2015-outbreak-that-rampaged-through-17-hospitals-killing-38/articleshow/136983627.cms",
-        "https://www.koreaherald.com/article/10977465",
-        "https://www.ibtimes.co.uk/north-korea-warns-japan-over-military-build-1840526",
-        "https://www.fnnews.com/news/202612281451410258",
-        "https://article.wn.com/view/2026/12/29/KimTrump_may_talk_in_2027_as_Seoul_navigates_alliance_differ_p/",
-        "https://mignews.com/news/politic/yuzhnaya-koreya-nachala-podgotovku-k-stroitelstvu-atomnoj-podlodki.html",
-        "https://english.hani.co.kr/arti/english_edition/e_national/952615.html",
-        "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000",
-        "https://www.businesstimes.com.sg/international/can-pax-silica-survive-loss-its-architect-jacob-helberg",
-        "https://www.hani.co.kr/arti/english_edition/e_national/1293112.html",
-        "https://hotnews.ro/imaginile-surprinse-din-satelit-cu-un-port-din-coreea-de-nord-arata-cum-s-au-schimbat-nevoile-rusiei-pe-frontul-din-ucraina-2441434",
-        "https://www.koreaherald.com/article/10980941",
-        "https://www.voakorea.com/a/un-humanitarian-sanctions-exemption/8240048.html",
-        "https://www.vesti.bg/sviat/smyrten-sluchaj-ot-opasen-koronavirus-v-kitaj-szo-razsledva-tri-infekcii-s-mers-6279749",
-        "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html",
-        "https://mymixfm.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
-        "https://www.moneycontrol.com/world/kim-jong-un-stresses-nuclear-red-line-after-trump-s-overture-article-14109022.html",
-        "https://www.albayan.ae/opinions/articles/1573547",
-        "https://www.hani.co.kr/arti/area/capital/1294146.html",
-        "https://www.theepochtimes.com/world/us-military-strikes-on-cuba-what-to-know-6142120",
-        "https://www.gizbot.com/how-to/tips-tricks/samsung-scam-detection-india-how-to-turn-on-galaxy-one-ui-9-130685.html",
-        "https://econotimes.com/Trump-Sets-100-Anthracite-Coal-Tariff-With-Lower-Rates-for-Allies-1789805",
-        "https://www.northweststar.com.au/story/9413682/mers-cases-in-china-unusual-but-not-alarming-experts/",
-        "https://www.latintimes.com/us-china-trade-truce-chip-export-limits-603411",
-        "https://www.fox7austin.com/news/samsung-austin-fab-ramp-up-production-computer-chips-new-3-3m-grant",
-        "https://kelo.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
-        "https://www.ddaily.co.kr:443/page/view/2026122909261040174",
-        "https://wkjc.com/national/70d21e262a010dafdd0ea1e7ea7ce292",
-        "https://www.perthnow.com.au/lifestyle/health-fitness/mers-cases-in-china-unusual-but-not-alarming-experts-c-23335773",
-        "https://www.eurasiareview.com/24122026-congress-sends-chip-export-bill-to-trump-with-potential-south-korea-carve-out/",
-        "https://www.ibtimes.com.au/china-reports-mers-cases-xinjiang-one-death-1881537",
-        "https://www.kmib.co.kr/article/20261222500212",
-        "https://www.mining.com/web/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
+        "https://wadk.com/national-news/a0a5dc6ed2ef7ecd47bdf1783beab405",
         "https://www.insight.co.kr/news/587765",
-        "https://www.straitstimes.com/asia/east-asia/mers-cases-in-china-unusual-but-not-alarming-say-experts",
-        "https://www.koreaherald.com:443/article/10980941",
-        "https://www.thenews.com.pk/latest/1429492-south-korea-exposes-north-koreas-theft-of-93-trillion-won-assets",
-        "https://www.kpopstarz.com/articles/323725/20261228/illit-first-tour-japan-encore-moka-returns.htm",
-        "https://www.wsws.org/en/articles/2026/12/22/zqsq-d22.html",
+        "https://www.kmib.co.kr/article/20261224501438",
+        "https://www.dw.com/uk/ssa-i-kitaj-prodovzili-torgovelnu-ugodu-na-piv-roku/a-80291650",
+        "https://www.pressian.com/pages/articles/2026122909580213377",
+        "http://en.people.cn/n3/2026/1229/c90000-20534101.html",
+        "https://www.iefimerida.gr/politismos/klint-istgoynt-skliros-politiki-fantasiosi",
+        "https://www.hngn.com/articles/274223/20261223/kim-vows-bigger-nuclear-force-adopts-undisclosed-new-measures.htm",
         "https://www.hani.co.kr/arti/english_edition/e_national/1293113.html",
+        "https://www.munhwa.com:443/article/11642102",
+        "https://www.news24.com/business/markets/commodities/us-imposes-100-tariff-on-import-of-anthracite-coal-on-national-security-grounds-20261222/",
+        "https://www.14ymedio.com/internacional/trump-anuncia-reunion-lider-norcoreano_1_1134689.html",
+        "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
+        "https://www.northweststar.com.au/story/9413682/mers-cases-in-china-unusual-but-not-alarming-experts/",
+        "https://www.kpopstarz.com/articles/323725/20261228/illit-first-tour-japan-encore-moka-returns.htm",
+        "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
         "https://www.newdelhitimes.com/us-china-extend-trade-truce-july-2027/",
+        "https://internationalviewpoint.org/Dialogue-Prospects-and-the-Nuclear-Armed-State-Policy-DPRK-Diplomacy-and",
+        "https://www.koreaherald.com/article/10981678",
+        "https://www.koreaherald.com/article/10982415",
+        "https://econotimes.com/Trump-Sets-100-Anthracite-Coal-Tariff-With-Lower-Rates-for-Allies-1789805",
+        "https://www.asiaone.com:443/singapore/mers-cases-singapore-stepped-up-vigilance-cda",
+        "https://wkjc.com/national/70d21e262a010dafdd0ea1e7ea7ce292",
+        "https://whbl.com/2026/12/21/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/",
+        "https://bnonews.com/index.php/2026/12/trump-imposes-100-tariff-on-anthracite-coal-imports/",
+        "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html",
+        "https://www.insight.co.kr/news/587282",
+        "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington",
+        "https://www.wikitree.co.kr/articles/1187143",
+        "https://www.globaltimes.cn/page/202612/1376932.shtml",
+        "https://www.cp24.com/news/world/2026/12/25/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea/",
+        "https://www.albayan.ae/opinions/articles/1573547",
+        "https://www.koreaherald.com/article/10977465",
+        "https://www.m24.ru/news/25122026/980023",
+        "https://www.moneycontrol.com/world/make-our-coal-mines-boom-trump-announces-100-coal-import-tariff-on-anthracite-coal-imports-article-14111226.html",
+        "https://www.glas-javnosti.rs/vesti/svet/-zaharova-zahvalna-narodu-severne-koreje-evo-i-zasto",
+        "https://vietnamnet.vn/en/vietnam-emerges-as-a-key-player-in-the-global-semiconductor-value-chain-2589220.html",
+        "https://www.ibtimes.com.au/china-reports-mers-cases-xinjiang-one-death-1881537",
+        "https://www.koreaherald.com/article/10981000",
+        "https://www.mining.com/web/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
+        "https://www.perthnow.com.au/lifestyle/health-fitness/mers-cases-in-china-unusual-but-not-alarming-experts-c-23335773",
+        "https://www.rfdtv.com/u-s-leads-global-cheese-production-growth-in-2027",
+        "https://www.dailykos.com/stories/2026/12/23/800146134/community/the-return-of-mers/",
+        "https://www.deccanchronicle.com/business/economics/trade-deficit-triples-in-a-decade-will-new-ftas-widen-the-gap-2017870",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000",
+        "https://www.fox7austin.com/news/samsung-austin-fab-ramp-up-production-computer-chips-new-3-3m-grant",
+        "https://www.kmib.co.kr/article/20261229500848",
+        "https://www.hellenicshippingnews.com/u-s-keeps-further-strikes-on-table-as-cuba-cuts-ties-with-washington/",
+        "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+        "https://article.wn.com/view/2026/12/29/KimTrump_may_talk_in_2027_as_Seoul_navigates_alliance_differ_p/",
+        "https://www.etoday.co.kr/news/view/2665136",
+        "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/trump-says-he-will-not-sign-ai-chip-bills/",
+        "https://www.semana.com/mundo/articulo/estados-unidos-y-china-definieron-si-sigue-la-tregua-comercial-tras-la-reunion-entre-trump-y-xi-jinping/202655/",
+        "https://www.donga.com/news/Inter/article/all/20261228/135279850/1",
+        "https://mignews.com/news/politic/yuzhnaya-koreya-nachala-podgotovku-k-stroitelstvu-atomnoj-podlodki.html",
+        "https://mignews.com/news/politic/bloomberg-postavki-severokorejskogo-oruzhiya-v-rf-prakticheski-prekratilis.html",
+        "https://www.ibtimes.co.uk/north-korea-warns-japan-over-military-build-1840526",
+        "https://www.koreaherald.com:443/article/10980941",
+        "https://english.hani.co.kr/arti/english_edition/e_northkorea/864286.html",
+        "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
+        "https://www.koreaherald.com/article/10978840",
+        "https://www.wsws.org/en/articles/2026/12/22/zqsq-d22.html",
+        "https://www.aljazeera.net/ebusiness/2026/12/26/%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%83%D8%B3%D8%B1",
+        "https://www.gizbot.com/how-to/tips-tricks/samsung-scam-detection-india-how-to-turn-on-galaxy-one-ui-9-130685.html",
+        "https://www.businesstimes.com.sg/international/can-pax-silica-survive-loss-its-architect-jacob-helberg",
+        "https://asianews.network/japans-revised-national-security-strategy-draws-praise-from-us-britain-condemnation-from-china-russia-north-korea/",
+        "https://mymixfm.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
+        "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm",
+        "https://aa.com.tr/en/americas/trump-imposes-100-tariff-on-anthracite-coal-imports-citing-national-security/4166678",
+        "https://www.vesti.bg/sviat/smyrten-sluchaj-ot-opasen-koronavirus-v-kitaj-szo-razsledva-tri-infekcii-s-mers-6279749",
+        "https://www.ibtimes.com.au/south-korean-stocks-fall-us-chip-export-curbs-1881415",
+        "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-us-to-announce-target-year-for-opcon-transfer-in-early-2027",
+        "https://glavcom.ua/world/world-politics/pivnichna-koreja-praktichno-pripinila-postachati-rosiji-bojepripasi-pislja-zustrichi-kima-iz-si-tszinpinom-bloomberg-1164480.html",
+        "https://www.ddaily.co.kr:443/page/view/2026122915072402230",
+        "https://www.etoday.co.kr/news/view/2665879",
+        "https://www.straitstimes.com/asia/east-asia/mers-cases-in-china-unusual-but-not-alarming-say-experts",
+        "https://www.kathimerini.gr/world/564681643/i-notia-korea-enekrine-naytiki-apostoli-plisiestera-sta-stena-toy-ormoyz/",
         "https://www.willmarradio.com/news/national/trump-administrations-deal-to-sell-red-cross-hq-to-presidents-library-for-25m-sparks-backlash/article_a51702a0-8b69-5a77-a401-6ac8927094d9.html",
-        "https://theasian.asia/archives/205880"
+        "https://www.latintimes.com/us-china-trade-truce-chip-export-limits-603411",
+        "https://memeburn.com/china-response-us-chip-export-ban/",
+        "https://japantoday.com/category/politics/update1-japan-protests-to-s.-korea-over-military-drill-near-disputed-islets",
+        "https://www.koreaherald.com/article/10979501",
+        "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/",
+        "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/",
+        "https://www.koreaherald.com/article/10980941",
+        "https://24tv.ua/ru/impichment-trampa-raskol-sredi-respublikancev-ugroza-dlja-nato_n3230499",
+        "https://www.newspim.com/news/view/20261227000195",
+        "https://theasian.asia/archives/205880",
+        "https://www.kmib.co.kr/article/20261222500212",
+        "https://www.eurasiareview.com/24122026-congress-sends-chip-export-bill-to-trump-with-potential-south-korea-carve-out/",
+        "https://www.sbctv.gr/2026/12/%CE%B4%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%B7-%CE%B5%CE%BD%CE%BF%CF%84%CE%B7%CF%84%CE%B1/",
+        "https://www.financial-news.co.uk/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
+        "https://www.ddaily.co.kr:443/page/view/2026122909261040174",
+        "https://www.manilatimes.net/2026/12/30/opinion/columns/the-most-warlike-nation-on-earth-wages-war-again/2498780",
+        "https://www.dailymaverick.co.za/article/2026-12-22-china-reports-three-unusual-mers-cases-but-experts-play-down-spread-risk/",
+        "https://www.business-standard.com/world-news/trump-sets-100-tariff-on-anthracite-coal-imports-citing-steel-security-126122200405_1.html",
+        "https://www.thenews.com.pk/latest/1429492-south-korea-exposes-north-koreas-theft-of-93-trillion-won-assets",
+        "https://www.theepochtimes.com/world/us-military-strikes-on-cuba-what-to-know-6142120",
+        "https://cunews.net/detail.php?number=175007&thread=22r04r03",
+        "https://economictimes.indiatimes.com/news/international/world-news/camel-covid-how-one-mers-patient-triggered-south-koreas-2015-outbreak-that-rampaged-through-17-hospitals-killing-38/articleshow/136983627.cms",
+        "https://www.hani.co.kr/arti/english_edition/e_national/1293112.html",
+        "https://www.fnnews.com/news/202612281451410258",
+        "https://english.hani.co.kr/arti/english_edition/e_national/952615.html",
+        "https://www.ibtimes.com.au/iphone-20-pro-quad-curved-display-leak-1882241",
+        "https://kelo.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
+        "https://www.antena3.ro/externe/record-de-turisti-in-shanghai-primul-oras-din-china-cu-peste-10-milioane-de-vizite-e-un-oras-foarte-bine-intretinut-si-foarte-sigur-816388.html",
+        "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-estados-unidos-donald-trump-anuncia-encuentro-con-el-lider-de-corea-del-norte-kim-jong-un-el-proximo-ano-3611055",
+        "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
+        "https://hotnews.ro/imaginile-surprinse-din-satelit-cu-un-port-din-coreea-de-nord-arata-cum-s-au-schimbat-nevoile-rusiei-pe-frontul-din-ucraina-2441434",
+        "https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html",
+        "https://www.hani.co.kr/arti/area/capital/1294146.html",
+        "https://www.voakorea.com/a/un-humanitarian-sanctions-exemption/8240048.html",
+        "https://maritime-executive.com/article/south-korea-puts-commercial-limits-on-alaska-lng-investment",
+        "https://www.moneycontrol.com/world/kim-jong-un-stresses-nuclear-red-line-after-trump-s-overture-article-14109022.html",
+        "https://www.rnz.co.nz/news/world/3320751/what-is-mers-virus-detected-in-china-and-is-there-cause-for-concern",
+        "https://www.koreaherald.com/article/10982442"
       ],
-      "corrections_applied": 32,
+      "corrections_applied": 34,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 15,
+      "api_calls": 11,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 30784,
-        "output_tokens": 3435,
+        "input_tokens": 23598,
+        "output_tokens": 2598,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 102,
+      "cache_hits": 112,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.JPN_response",
@@ -5082,9 +5093,13 @@
         "military.PRK_threat",
         "military.RUS_response",
         "military.RUS_threat",
+        "military.USA_response",
+        "military.USA_threat",
         "overall.CHN_response",
         "overall.CHN_threat",
         "overall.PRK_response",
+        "overall.RUS_response",
+        "overall.RUS_threat",
         "supply.CHN_response",
         "supply.CHN_threat",
         "supply.JPN_response",
@@ -5092,7 +5107,7 @@
         "supply.PRK_threat",
         "supply.USA_response"
       ],
-      "carried_forward_count": 20
+      "carried_forward_count": 24
     }
   },
   "partner_names": {
@@ -5105,37 +5120,48 @@
   "note": "KBTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
-      "JPN_threat": [
+      "USA_threat": [
         {
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298179&PAGE_CD=N0002&CMPT_CD=M0112",
-          "goldstein": 1.9,
-          "mentions": 4,
-          "actor1": "TOKYO",
-          "actor2": "SOUTH KOREA",
-          "event_code": "042",
-          "title": "한일정상, 장생탄광에서 평화의 미래 열자 - 오마이뉴스",
-          "days_ago": 0
-        }
-      ],
-      "JPN_response": [
-        {
-          "url": "https://biz.heraldcorp.com/article/10983209",
-          "goldstein": -4.0,
-          "mentions": 10,
-          "actor1": "SEOUL",
-          "actor2": "JAPANESE",
-          "event_code": "120",
-          "title": "“절대 가지 마라” 홍대 라멘집 한국어 응대 거부하더니 본점 논란 재조명 ‘뭇매’ - 헤럴드경제",
+          "url": "https://vietnamnews.vn/world/1807002/south-korean-president-lee-us-counterpart-trump-summit-renewed-momentum-competing-priorities.html",
+          "goldstein": 7.0,
+          "mentions": 2,
+          "actor1": "UNITED STATES",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "046",
+          "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities",
           "days_ago": 0
         },
         {
-          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88347",
-          "goldstein": 4.0,
-          "mentions": 10,
-          "actor1": "SEOUL",
-          "actor2": "TOKYO",
-          "event_code": "036",
-          "title": "Саммит лидеров РК и Японии может пройти в январе",
+          "url": "https://www.tomsguide.com/phones/android-phones/2026-was-the-year-i-seriously-started-considering-mid-range-phones-as-flagship-alternatives",
+          "goldstein": 0.0,
+          "mentions": 5,
+          "actor1": "GOOGLE",
+          "actor2": "SAMSUNG",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "PRK_response": [],
+      "USA_response": [
+        {
+          "url": "https://biz.heraldcorp.com/article/10983476",
+          "goldstein": -2.0,
+          "mentions": 8,
+          "actor1": "SOUTH KOREA",
+          "actor2": "UNITED STATES",
+          "event_code": "111",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://vietnamnews.vn/world/1807002/south-korean-president-lee-us-counterpart-trump-summit-renewed-momentum-competing-priorities.html",
+          "goldstein": 7.0,
+          "mentions": 2,
+          "actor1": "SOUTH KOREAN",
+          "actor2": "UNITED STATES",
+          "event_code": "046",
+          "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities",
           "days_ago": 0
         }
       ],
@@ -5153,59 +5179,47 @@
           "days_ago": 0
         }
       ],
-      "USA_response": [
+      "JPN_response": [
         {
-          "url": "https://www.ddaily.co.kr:443/page/view/2026122915072402230",
-          "goldstein": 1.9,
+          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88347",
+          "goldstein": 4.0,
           "mentions": 10,
           "actor1": "SEOUL",
-          "actor2": "NVIDIA",
-          "event_code": "042",
-          "title": null,
+          "actor2": "TOKYO",
+          "event_code": "036",
+          "title": "Саммит лидеров РК и Японии может пройти в январе",
           "days_ago": 0
         },
         {
-          "url": "https://vietnamnews.vn/world/1807002/south-korean-president-lee-us-counterpart-trump-summit-renewed-momentum-competing-priorities.html",
-          "goldstein": 7.0,
-          "mentions": 2,
-          "actor1": "SOUTH KOREAN",
-          "actor2": "UNITED STATES",
-          "event_code": "046",
-          "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities",
-          "days_ago": 0
-        }
-      ],
-      "USA_threat": [
-        {
-          "url": "https://www.ddaily.co.kr:443/page/view/2026122915072402230",
-          "goldstein": 2.8,
+          "url": "https://biz.heraldcorp.com/article/10983209",
+          "goldstein": -4.0,
           "mentions": 10,
-          "actor1": "NVIDIA",
-          "actor2": "SEOUL",
-          "event_code": "043",
-          "title": null,
-          "days_ago": 0
-        },
-        {
-          "url": "https://vietnamnews.vn/world/1807002/south-korean-president-lee-us-counterpart-trump-summit-renewed-momentum-competing-priorities.html",
-          "goldstein": 7.0,
-          "mentions": 2,
-          "actor1": "UNITED STATES",
-          "actor2": "SOUTH KOREAN",
-          "event_code": "046",
-          "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities",
+          "actor1": "SEOUL",
+          "actor2": "JAPANESE",
+          "event_code": "120",
+          "title": "“절대 가지 마라” 홍대 라멘집 한국어 응대 거부하더니 본점 논란 재조명 ‘뭇매’ - 헤럴드경제",
           "days_ago": 0
         }
       ],
-      "PRK_response": []
+      "JPN_threat": [
+        {
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298179&PAGE_CD=N0002&CMPT_CD=M0112",
+          "goldstein": 1.9,
+          "mentions": 4,
+          "actor1": "TOKYO",
+          "actor2": "SOUTH KOREA",
+          "event_code": "042",
+          "title": "한일정상, 장생탄광에서 평화의 미래 열자 - 오마이뉴스",
+          "days_ago": 0
+        }
+      ],
+      "RUS_threat": [],
+      "RUS_response": []
     },
     "supply": {
-      "JPN_response": [],
-      "JPN_threat": [],
-      "CHN_threat": [],
-      "CHN_response": [],
-      "USA_response": [],
       "PRK_threat": [],
+      "CHN_threat": [],
+      "JPN_response": [],
       "USA_threat": [
         {
           "url": "https://openthemagazine.com/world/explained-south-korea-can-build-a-nuclear-powered-submarine-why-does-it-need-america-to-fuel-it",
@@ -5227,29 +5241,38 @@
           "title": "Top diplomats of S. Korea, US reaffirm 'firm' commitment to alliance in 1st phone talks - The Korea Herald",
           "days_ago": 5
         }
-      ]
+      ],
+      "CHN_response": [],
+      "JPN_threat": [],
+      "USA_response": []
     },
     "diplomatic": {
-      "USA_threat": [
+      "RUS_threat": [],
+      "RUS_response": [],
+      "JPN_response": [],
+      "JPN_threat": [],
+      "CHN_response": [
         {
-          "url": "https://vietnamnews.vn/world/1807002/south-korean-president-lee-us-counterpart-trump-summit-renewed-momentum-competing-priorities.html",
-          "goldstein": 7.0,
-          "mentions": 2,
-          "actor1": "UNITED STATES",
-          "actor2": "SOUTH KOREAN",
-          "event_code": "046",
-          "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities",
-          "days_ago": 0
-        },
+          "url": "https://www.koreaherald.com/article/10978883",
+          "goldstein": 2.8,
+          "mentions": 4,
+          "actor1": "SOUTH KOREA",
+          "actor2": "CHINA",
+          "event_code": "043",
+          "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald",
+          "days_ago": 6
+        }
+      ],
+      "CHN_threat": [
         {
-          "url": "https://kenya-today.com/report-mp-osoro-threatens-libel-action-against-former-deputy-president-gachagua-over-miru-tender-claims-48383/",
-          "goldstein": 1.0,
-          "mentions": 1,
-          "actor1": "UNITED STATES",
+          "url": "https://www.koreaherald.com/article/10978883",
+          "goldstein": 2.8,
+          "mentions": 4,
+          "actor1": "BEIJING",
           "actor2": "SOUTH KOREA",
-          "event_code": "040",
-          "title": null,
-          "days_ago": 1
+          "event_code": "043",
+          "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald",
+          "days_ago": 6
         }
       ],
       "USA_response": [
@@ -5274,65 +5297,37 @@
           "days_ago": 1
         }
       ],
-      "RUS_threat": [],
-      "RUS_response": [],
-      "JPN_response": [],
-      "JPN_threat": [],
-      "CHN_threat": [
+      "USA_threat": [
         {
-          "url": "https://www.koreaherald.com/article/10978883",
-          "goldstein": 2.8,
-          "mentions": 4,
-          "actor1": "BEIJING",
+          "url": "https://vietnamnews.vn/world/1807002/south-korean-president-lee-us-counterpart-trump-summit-renewed-momentum-competing-priorities.html",
+          "goldstein": 7.0,
+          "mentions": 2,
+          "actor1": "UNITED STATES",
+          "actor2": "SOUTH KOREAN",
+          "event_code": "046",
+          "title": "South Korean President Lee–US counterpart Trump summit: Renewed momentum, competing priorities",
+          "days_ago": 0
+        },
+        {
+          "url": "https://kenya-today.com/report-mp-osoro-threatens-libel-action-against-former-deputy-president-gachagua-over-miru-tender-claims-48383/",
+          "goldstein": 1.0,
+          "mentions": 1,
+          "actor1": "UNITED STATES",
           "actor2": "SOUTH KOREA",
-          "event_code": "043",
-          "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald",
-          "days_ago": 6
-        }
-      ],
-      "CHN_response": [
-        {
-          "url": "https://www.koreaherald.com/article/10978883",
-          "goldstein": 2.8,
-          "mentions": 4,
-          "actor1": "SOUTH KOREA",
-          "actor2": "CHINA",
-          "event_code": "043",
-          "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald",
-          "days_ago": 6
+          "event_code": "040",
+          "title": null,
+          "days_ago": 1
         }
       ],
       "PRK_threat": []
     },
     "military": {
       "JPN_response": [],
-      "USA_response": [
-        {
-          "url": "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-us-to-announce-target-year-for-opcon-transfer-in-early-2027",
-          "goldstein": -7.0,
-          "mentions": 2,
-          "actor1": "SOUTH KOREA",
-          "actor2": "UNITED STATES",
-          "event_code": "164",
-          "title": "Korea, US to announce target year for OPCON transfer in early 2027 - The Korea Times",
-          "days_ago": 7
-        }
-      ],
+      "USA_response": [],
+      "CHN_threat": [],
+      "USA_threat": [],
       "PRK_response": [],
       "PRK_threat": [],
-      "USA_threat": [
-        {
-          "url": "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-us-to-announce-target-year-for-opcon-transfer-in-early-2027",
-          "goldstein": 4.0,
-          "mentions": 2,
-          "actor1": "UNITED STATES",
-          "actor2": "SOUTH KOREA",
-          "event_code": "030",
-          "title": "Korea, US to announce target year for OPCON transfer in early 2027 - The Korea Times",
-          "days_ago": 7
-        }
-      ],
-      "CHN_threat": [],
       "RUS_response": [],
       "RUS_threat": []
     }
@@ -5828,50 +5823,14 @@
     }
   },
   "commentary": {
-    "ko": "한국-미국 관계에서 한국 → 미국 방향의 공급망 채널이 오늘 +0.67로 긴장 쪽으로 움직였다. 서울의 강화된 독점금지 추진이 워싱턴과의 마찰 위험을 높인 것으로 보인다. 같은 방향 미국 → 한국은 어제 대비 +1.05 상승하여 -0.44에 이르렀는데, 이는 핵추진 잠수함 연료 협력 논의와 루비오 국무장관의 한미동맹 재확인 발언이 전날의 군사 채널 긴장을 완화한 결과다. 한국-일본 관계는 외교 채널에서 -0.29로 협력 쪽으로 움직였으나, 북한의 일본 겨냥 위협과 도쿄 열도 주변 한국 해군 훈련 보도가 있었던 가운데 이전 보도된 움직임의 영향이 지속되고 있다. 한국-북한, 한국-중국, 한국-러시아 관계는 오늘 새로운 증거가 없어 판단을 보류하거나 보합 상태를 유지하고 있다.",
-    "en": "In Korea-US relations, the Korea → US supply chain channel moved to +0.67 today, reflecting heightened tensions. Seoul's tougher antitrust push creates friction risk with Washington. The opposite direction (US → Korea) rose +1.05 to -0.44, as nuclear submarine fuel cooperation talks and Secretary of State Rubio's reaffirmation of the US commitment eased previous military-channel tensions. In Korea-Japan relations, the diplomatic channel moved to -0.29 toward cooperation, though North Korea's threat to Japan and reports of Korean naval exercises near Japanese islands provide context to earlier reported developments. Korea-North Korea, Korea-China, and Korea-Russia relations remain on hold or unchanged today due to lack of new evidence.",
+    "ko": "한국-미국 관계에서 공급망 채널이 오늘 +0.67로 긴장 쪽으로 움직였다. 서울의 강화된 독점금지 추진이 워싱턴과의 마찰 위험을 높인 것으로 측정되었다. 한국-일본 관계의 외교 채널은 -0.29로 협력 쪽으로 내려왔으며, 일본 -> 한국 방향에서도 같은 폭으로 하락했다. 미국 -> 한국의 군사 채널은 어제 대비 +1.43 상승하여 -0.29에 도달했으나, 한국 -> 미국의 외교 채널과 일본 -> 한국의 외교 채널은 각각 -0.29로 협력 신호를 유지하고 있다. 북한 -> 한국의 외교 채널은 -0.17로 협력 측으로, 한국 -> 북한의 외교 채널도 -0.17로 협력 측으로 측정되었다. 한국-중국, 한국-러시아 관계는 오늘 측정 증거가 없다.",
+    "en": "South Korea-US supply chain tensions rose by +0.67 today as Seoul's stricter antitrust enforcement poses risks of tit-for-tat friction with Washington. South Korea-Japan diplomatic channels improved to -0.29 in both directions. The US-to-Korea military channel rose +1.43 from yesterday to -0.29, while Korea-to-US and Japan-to-Korea diplomatic channels held cooperative signals at -0.29. North Korea-to-Korea diplomatic engagement measured -0.17 on the cooperative side, as did Korea-to-North Korea at -0.17. No measurement evidence arrived today for South Korea-China and South Korea-Russia relations.",
     "sources": [
-      {
-        "url": "https://www.koreaherald.com/article/10980565",
-        "title": "S. Korea to begin work on nuclear-powered submarine, seeks US fuel - The Korea Herald",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
-      {
-        "url": "https://pressorg24.com/news?id=856858",
-        "title": "Южная Корея начинает работу над атомной подводной лодкой - Последние новости сегодня",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
-      {
-        "url": "http://inews24.com/view/9992083",
-        "title": "日, 주일미군 분담금 50% 넘게 증액…美 요구는 3조엔",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
       {
         "url": "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington",
         "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington - The Korea Times",
         "actor1": "한국",
         "actor2": "미국"
-      },
-      {
-        "url": "https://el-balad.com/17079659",
-        "title": "Submarine: South Korea starts work while US fuel talks continue",
-        "actor1": "미국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://sana.sy/en/international/2371568/",
-        "title": "Rubio reaffirms U.S. commitment to South Korea amid trade tensions",
-        "actor1": "한국",
-        "actor2": "미국"
-      },
-      {
-        "url": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
-        "title": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar | Internacional",
-        "actor1": "북한",
-        "actor2": "한국"
       },
       {
         "url": "https://vz.ru/news/2026/12/24/1493216.html",
@@ -5886,6 +5845,12 @@
         "actor2": "한국"
       },
       {
+        "url": "https://sana.sy/en/international/2371568/",
+        "title": "Rubio reaffirms U.S. commitment to South Korea amid trade tensions",
+        "actor1": "한국",
+        "actor2": "미국"
+      },
+      {
         "url": "https://www.koreaherald.com/article/10978384",
         "title": "China's Great Wall Motor inches closer to Korean market entry - The Korea Herald",
         "actor1": "한국",
@@ -5896,10 +5861,22 @@
         "title": "Lion statues returned by Seoul museum disclosed to public in Beijing - The Korea Herald",
         "actor1": "한국",
         "actor2": "중국"
+      },
+      {
+        "url": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
+        "title": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar | Internacional",
+        "actor1": "북한",
+        "actor2": "한국"
+      },
+      {
+        "url": "https://www.asiaone.com/asia/north-koreans-risking-all-perilous-journey-reach-south-korea",
+        "title": "The North Koreans risking all on the perilous journey to reach South Korea, Asia News - AsiaOne",
+        "actor1": "북한",
+        "actor2": "한국"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-29T13:57:46.920435",
+    "generated_at": "2026-12-29T21:32:11.191128",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
