@@ -1,23 +1,35 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T13:12:39.124613",
+ "generated_at": "2026-12-30T20:56:16.507730",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 111,
- "n_coded": 110,
- "n_relevant": 31,
+ "n_articles": 142,
+ "n_coded": 141,
+ "n_relevant": 35,
  "stats": {
-  "api_calls": 73,
+  "api_calls": 32,
   "api_failures": 0,
   "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 846864,
-  "input_uncached": 16335,
+  "cache_read": 364622,
+  "input_uncached": 7096,
   "folded": 0
  },
  "articles": {
+  "https://www.tv2.no/nyheter/kim-fordommer-usa-sa-svarer-han-om-folelsene-for-trump/19573389/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 16,
+   "title": "Kim fordømmer USA – så svarer han om følelsene for Trump"
+  },
   "http://www.goskagit.com/news/world/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article_57563691-66c1-51d0-9ded-b2b2eee54314.html": {
    "tags": {
     "v1": "yes",
@@ -42,33 +54,38 @@
    "mentions": 12,
    "title": "Ким Чен Ын назвал наиболее враждебные по отношению к КНДР страны - РИА Новости, 30.12.2026"
   },
-  "https://www.stripes.com/theaters/asia_pacific/2026-12-30/sae-joon-park-ice-south-korea-pardon-23901343.html": {
+  "https://donanimgunlugu.com/samsung-galaxy-xcover8in-tanitim-gors-443793": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Purple Heart veteran deported to South Korea is pardoned in Hawaii  | Stars and Stripes"
+   "title": "Samsung Galaxy XCover8’in Tanıtım Görselleri Sızdırıldı: Yenilenen Tasarım ve 8 Yıllık Güncelleme Desteği Geliyor"
   },
-  "https://news.bg/int-politics/kim-osadi-udara-po-kuba-ima-dobri-chuvstva-kam-tramp-no-sasht-sa-darzhava-prestapnik.html": {
+  "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
    },
    "mentions": 10,
-   "title": "Ким осъди удара по Куба: Има \"добри чувства към Тръмп\", но САЩ са \"държава престъпник\" - News.bg"
+   "title": "Nordkoreas Machthaber Kim lobt Trump - Südkorea \"Feindstaat\" - SN.at"
   },
-  "https://alquds.com/ar/posts/534376-north-korea-hackers-crypto-theft-billions": {
+  "https://www.insight.co.kr/news/587949": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "كوريا الجنوبية تتهم قراصنة كوريا الشمالية بسرقة سبعة مليارات دولار من العملات المشفرة | جريدة القدس"
+   "title": "“노 스피크 코리안”... 한국인데 일본어로 주문 요구한 홍대 라멘집, 온라인서 갑론을박"
   },
-  "https://www.glassrpske.com/cir/zabava/zanimljivosti/ko-prvi-a-ko-posljednji-ulazi-u-2027-godinu-izmedju-dva-novogodisnja-doceka-proci-ce-cak-26-sati/669145": {
+  "https://www.bt.dk/udland/nordkorea-anklages-for-kryptotyverier-for-rekordbeloeb-i-2026": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Ко први, а ко посљедњи улази у 2027. годину: Између два новогодишња дочека проћи ће чак 26 сати - Glas Srpske"
+   "title": "Nordkorea anklages for kryptotyverier for rekordbeløb i 2026 | Udland | Nyheder | B.T."
   },
   "https://www.tt.com/artikel/30950120/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat": {
    "tags": {
@@ -101,31 +118,26 @@
    "mentions": 10,
    "title": "Κιμ Γιονγκ Ουν: «Βάρβαρη» η επίθεση των ΗΠΑ στην Κούβα, αλλά διατηρώ εξαιρετική σχέση με τον Τραμπ - kim giongk oun: «varvari» i epithesi ton ipa stin kouva, alla diatiro exairetiki schesi me ton trab"
   },
-  "https://www.bt.dk/udland/nordkorea-anklages-for-kryptotyverier-for-rekordbeloeb-i-2026": {
+  "https://www.aol.com/articles/north-koreas-kim-says-good-223031000.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Nordkorea anklages for kryptotyverier for rekordbeløb i 2026 | Udland | Nyheder | B.T."
+   "title": "North Korea's Kim calls US Cuba strike 'barbaric' but flags 'good feelings' for Trump - AOL"
   },
-  "https://www.insight.co.kr/news/587949": {
+  "https://www.nknews.org/2026/12/north-korea-airs-trailer-for-explosive-new-action-movie-first-in-a-year/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "“노 스피크 코리안”... 한국인데 일본어로 주문 요구한 홍대 라멘집, 온라인서 갑론을박"
+   "title": "North Korea airs trailer for explosive new action movie, first in a year | NK News"
   },
-  "https://www.kmib.co.kr/article/20261230501841": {
+  "https://alquds.com/ar/posts/534376-north-korea-hackers-crypto-theft-billions": {
    "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
+    "v1": "no"
    },
    "mentions": 10,
-   "title": "金 “韓 추악한 실체 불가역적 소거” 철벽⋯ 美엔 대화 여지 - 국민일보"
+   "title": "كوريا الجنوبية تتهم قراصنة كوريا الشمالية بسرقة سبعة مليارات دولار من العملات المشفرة | جريدة القدس"
   },
   "https://www.kmib.co.kr/article/20261230501460": {
    "tags": {
@@ -146,19 +158,19 @@
    "mentions": 10,
    "title": "क्युबामाथि अमेरिकी आक्रमणलाई उत्तर कोरियाली नेता किमले भने ‘बर्बर’ |\n         Nepal's first 24-hour updated news portal - Ratopati"
   },
-  "https://www.nknews.org/2026/12/north-korea-airs-trailer-for-explosive-new-action-movie-first-in-a-year/": {
+  "https://news.bg/int-politics/kim-osadi-udara-po-kuba-ima-dobri-chuvstva-kam-tramp-no-sasht-sa-darzhava-prestapnik.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "North Korea airs trailer for explosive new action movie, first in a year | NK News"
+   "title": "Ким осъди удара по Куба: Има \"добри чувства към Тръмп\", но САЩ са \"държава престъпник\" - News.bg"
   },
-  "https://www.aol.com/articles/north-koreas-kim-says-good-223031000.html": {
+  "https://www.stripes.com/theaters/asia_pacific/2026-12-30/sae-joon-park-ice-south-korea-pardon-23901343.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "North Korea's Kim calls US Cuba strike 'barbaric' but flags 'good feelings' for Trump - AOL"
+   "title": "Purple Heart veteran deported to South Korea is pardoned in Hawaii  | Stars and Stripes"
   },
   "https://www.insight.co.kr/news/587960": {
    "tags": {
@@ -167,31 +179,87 @@
    "mentions": 10,
    "title": "조희대 탄핵소추 규탄 결의안 전국 65개 대학서 가결... 오늘(30일) 30개 대학 총회 예정"
   },
-  "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698": {
+  "https://www.cubaheadlines.com/articles/349632": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Kim Jong-un Condemns U.S. Attack on Cuba as \"Aggressive Violation of Sovereignty\" and Reaches Out to Trump"
+  },
+  "https://www.glassrpske.com/cir/zabava/zanimljivosti/ko-prvi-a-ko-posljednji-ulazi-u-2027-godinu-izmedju-dva-novogodisnja-doceka-proci-ce-cak-26-sati/669145": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Ко први, а ко посљедњи улази у 2027. годину: Између два новогодишња дочека проћи ће чак 26 сати - Glas Srpske"
+  },
+  "https://www.openpr.com/news/4726254/kairun-offers-five-submersible-axial-flow-pump-installation": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Kairun Offers Five Submersible Axial Flow Pump Installation"
+  },
+  "https://www.kmib.co.kr/article/20261230501841": {
    "tags": {
     "v1": "yes",
-    "v2": "USA",
+    "v2": "PRK",
     "v3": "threat",
     "v4": "diplomatic",
-    "v5": "030",
+    "v5": "110",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "Nordkoreas Machthaber Kim lobt Trump - Südkorea \"Feindstaat\" - SN.at"
+   "title": "金 “韓 추악한 실체 불가역적 소거” 철벽⋯ 美엔 대화 여지 - 국민일보"
   },
-  "https://www.fnnews.com/news/202612301810572683": {
+  "https://www.kcrg.com/2026/12/30/more-than-700-iowans-will-get-part-hyundai-kia-settlement/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "More than 700 Iowans will get a part of Hyundai, Kia settlement"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870387": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "韓 '제조 내공' 입힌 로봇, 美中 패권 흔든다 [미리보는 CES 2027] - 파이낸셜뉴스"
+   "title": "US official reassures no change in Taiwan policy - Taipei Times"
   },
-  "https://gr.euronews.com/2026/12/30/h-seoyl-kataggellei-oti-h-boreia-korea-eklepse-65-dis-se-kryptonomismata-to-2026": {
+  "https://2paragraphs.com/2026/12/josh-rogin-says-trump-told-him-u-s-was-too-far-away-to-defend-taiwan-mark-levin-this-then-is-serious-trouble/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Η Σεούλ καταγγέλλει ότι η Βόρεια Κορέα έκλεψε 6,5 δισ. € σε κρυπτονομίσματα το 2026 | Euronews"
+   "title": "Josh Rogin Says Trump Told Him U.S. Was “Too Far Away” to Defend Taiwan — Mark Levin: “This Then Is Serious Trouble”"
+  },
+  "https://www.unian.net/world/kim-chen-yn-vystupil-s-zayavleniem-o-voyne-v-ukraine-i-pomoshchi-rossii-13607838.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Ким Чен Ын выступил с заявлением о войне в Украине и помощи России"
+  },
+  "https://www.etoday.co.kr/news/view/2666396": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "[단독] ‘제니 레깅스’ 알로, 지방으로 영토 확장…대구신세계 낙점 - 이투데이"
+  },
+  "https://arynews.tv/north-korea-condemns-us-violation-of-cuba-sovereignty": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "North Korea condemns US 'violation' of Cuba sovereignty"
+  },
+  "https://www.echoroukonline.com/%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "ماذا قال كيم جونغ أون عن الهجوم الأمريكي على كوبا؟   – الشروق أونلاين"
   },
   "https://www.antaranews.com/berita/5942435/intip-negara-pertama-yang-sambut-tahun-baru-2027-sebelum-indonesia": {
    "tags": {
@@ -200,12 +268,12 @@
    "mentions": 8,
    "title": "Intip negara pertama yang sambut Tahun Baru 2027 sebelum Indonesia - ANTARA News"
   },
-  "https://www.etoday.co.kr/news/view/2667004": {
+  "https://www.donga.com/news/Society/article/all/20261230/135291643/2": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "李대통령, 첫 검찰총장에 이정현 지명⋯“공소청 정착 적임자”(종합) - 이투데이"
+   "title": "“노 스피크 코리안”…일본어로 주문 요구한 홍대 라멘집｜동아일보"
   },
   "https://www.insight.co.kr/news/587989": {
    "tags": {
@@ -226,26 +294,12 @@
    "mentions": 8,
    "title": "Kim Jong-un raser mot USAs Cuba-angrep – lover å utvide atomarsenalet"
   },
-  "https://zdnet.co.kr/view/?no=20261230111854": {
+  "https://gr.euronews.com/2026/12/30/h-seoyl-kataggellei-oti-h-boreia-korea-eklepse-65-dis-se-kryptonomismata-to-2026": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "AI 시대 '제2의 포스코' 키운다…정부가 프론티어 AI에 4.6조 건 이유 - ZDNet korea"
-  },
-  "https://arynews.tv/north-korea-condemns-us-violation-of-cuba-sovereignty": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "North Korea condemns US 'violation' of Cuba sovereignty"
-  },
-  "https://www.donga.com/news/Society/article/all/20261230/135291643/2": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "“노 스피크 코리안”…일본어로 주문 요구한 홍대 라멘집｜동아일보"
+   "title": "Η Σεούλ καταγγέλλει ότι η Βόρεια Κορέα έκλεψε 6,5 δισ. € σε κρυπτονομίσματα το 2026 | Euronews"
   },
   "https://aif.ru/politics/kim-chen-yn-rasskazal-ot-kogo-ishodit-glavnaya-opasnost-dlya-kndr": {
    "tags": {
@@ -259,18 +313,6 @@
    "mentions": 8,
    "title": "Ким Чен Ын рассказал, от кого исходит главная опасность для КНДР | Аргументы и Факты"
   },
-  "https://www.presstv.co.uk/Detail/2026/12/29/784407/iran-condemns-south-koreas-expanded-naval-mission-near-hormuz-as-complicity-in-us-aggression": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "military",
-    "v5": "160",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Iran condemns South Korea’s expanded naval mission near Hormuz as complicity in US aggression"
-  },
   "https://www.sbctv.gr/2026/12/%CE%B4%CE%B9%CE%BC%CE%B5%CF%81%CE%B5%CE%B9%CF%82-%CF%83%CF%87%CE%B5%CF%83%CE%B5%CE%B9%CF%82-10/": {
    "tags": {
     "v1": "yes",
@@ -283,19 +325,24 @@
    "mentions": 8,
    "title": "Βόρεια Κορέα: Ο Κιμ εκφράζει θετικά αισθήματα για τον Τραμπ"
   },
-  "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally": {
+  "https://www.ibtimes.co.uk/north-korea-new-icbm-units-combat-alert-january-1841839": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
    },
    "mentions": 8,
-   "title": "Citibank Korea paves way for Hyundai Mobis to use its China-based funds globally - The Korea Times"
+   "title": "Kim Says Two North Korean Missile Units Will Enter Combat Alert in January After Condemning US Strikes on Cuba | IBTimes UK"
   },
-  "https://www.etoday.co.kr/news/view/2666396": {
+  "https://war.obozrevatel.com/section-war/news-skilky-zbroyi-kndr-nadala-rosiyi-i-skilky-svoyikh-soldat-vtratyla-na-viyni-u-minoborony-rozkryly-tsyfry-30-12-2026.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "[단독] ‘제니 레깅스’ 알로, 지방으로 영토 확장…대구신세계 낙점 - 이투데이"
+   "title": "Сколько оружия КНДР предоставила России и сколько своих солдат потеряла на войне – данные Минобороны | OBOZ.UA"
   },
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298574&PAGE_CD=N0002&CMPT_CD=M0112": {
    "tags": {
@@ -309,6 +356,13 @@
    "mentions": 8,
    "title": "김정은 \"아직 트럼프에 좋은 감정... 한국은 배척 대상\" - 오마이뉴스"
   },
+  "https://zdnet.co.kr/view/?no=20261230111854": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "AI 시대 '제2의 포스코' 키운다…정부가 프론티어 AI에 4.6조 건 이유 - ZDNet korea"
+  },
   "https://biz.heraldcorp.com/article/10983987": {
    "tags": {
     "v1": "no"
@@ -316,12 +370,52 @@
    "mentions": 8,
    "title": "CDMO만으로 연 매출 5조 신기원…존 림의 ‘4E·3S’ 리더십 - 헤럴드경제"
   },
-  "https://albeu.com/english/kim-jong-un-calls-u-s-attack-on-cuba-barbaric-but-leaves-door-open-to-closer-ties-with-trump/1159631/": {
+  "https://www.fnnews.com/news/202612301810572683": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 7,
-   "title": "Kim Jong Un calls U.S. attack on Cuba “barbaric” but leaves door open to closer ties with Trump - Albeu.com"
+   "mentions": 8,
+   "title": "韓 '제조 내공' 입힌 로봇, 美中 패권 흔든다 [미리보는 CES 2027] - 파이낸셜뉴스"
+  },
+  "https://www.presstv.co.uk/Detail/2026/12/29/784407/iran-condemns-south-koreas-expanded-naval-mission-near-hormuz-as-complicity-in-us-aggression": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "160",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Iran condemns South Korea’s expanded naval mission near Hormuz as complicity in US aggression"
+  },
+  "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Citibank Korea paves way for Hyundai Mobis to use its China-based funds globally - The Korea Times"
+  },
+  "https://www.etoday.co.kr/news/view/2667004": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "李대통령, 첫 검찰총장에 이정현 지명⋯“공소청 정착 적임자”(종합) - 이투데이"
+  },
+  "https://www.aol.com/articles/stellantis-wants-more-financial-flexibility-143015000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Stellantis Wants More Financial Flexibility — Another EV Battery Venture Is on the Way Out - AOL"
+  },
+  "https://www.aol.com/articles/stellantis-sell-stake-indiana-battery-141957000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Stellantis to sell stake in Indiana battery factory to Samsung SDI - AOL"
   },
   "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation": {
    "tags": {
@@ -330,26 +424,33 @@
    "mentions": 7,
    "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation | Euronews"
   },
+  "https://albeu.com/english/kim-jong-un-calls-u-s-attack-on-cuba-barbaric-but-leaves-door-open-to-closer-ties-with-trump/1159631/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Kim Jong Un calls U.S. attack on Cuba “barbaric” but leaves door open to closer ties with Trump - Albeu.com"
+  },
+  "https://kazpravda.kz/n/arman-kyrykbaev-obsudil-s-poslom-knr-razvitie-kulturno-gumanitarnogo-sotrudnichestva/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Арман Кырыкбаев обсудил с послом КНР развитие культурно-гуманитарного сотрудничества"
+  },
+  "https://www.thestar.com.my/news/world/2026/12/30/n-korea039s-kim-condemns-us-attack-on-cuba-as-039gravest-form-of-violation-of-sovereignty039": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "N. Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty' | The Star"
+  },
   "https://www.bjreview.com/Opinion/Voice/202612/t20261228_800454830.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
    "title": "2026: A landmark year for China's diplomacy-- Beijing Review"
-  },
-  "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/north-korea-s-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "North Korea’s Kim calls US Cuba strike ‘barbaric’ despite ‘good feelings’ for Trump - Internazionale"
-  },
-  "https://life.ru/p/phenyan-ne-izmenit-kurs-kim-chen-yn-zaveril-v-prodolzhenii-podderzhki-rossii": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Ким Чен Ын заявил о продолжении поддержки России со стороны КНДР"
   },
   "https://world.kbs.co.kr/service/news_view.htm?lang=r&Seq_Code=88359": {
    "tags": {
@@ -358,40 +459,19 @@
    "mentions": 6,
    "title": "CRS: Отношения РК и США в 2026 году были напряжёнными l KBS WORLD Russian"
   },
-  "https://lactualite.com/actualites/le-dirigeant-nord-coreen-condamne-les-etats-unis-au-sujet-de-cuba/": {
+  "https://www1.korea.com/articles/detail.php?slug=when-did-korea-gain-independence-from-japan-august-15-1945": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Le dirigeant nord-coréen condamne les États-Unis au sujet de Cuba | L’actualité"
+   "title": "When Did Korea Gain Independence from Japan? (August 15, 1945)"
   },
-  "https://koran-jakarta.com/2026-12-30/saat-jakarta-belum-tahun-baru-kiribati-sudah-2027-ini-perjalanan-pergantian-tahun-di-dunia": {
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/north-korea-s-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Saat Jakarta Belum Tahun Baru, Kiribati Sudah 2027! Ini Perjalanan Pergantian Tahun di Dunia"
-  },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298789&PAGE_CD=ET001&BLCK_NO=1&CMPT_CD=T0016": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "'첫 공소청 수장' 후보 이정현, 전두환 기소하고 쌍방울 수사 비판한 공안통 - 오마이뉴스"
-  },
-  "https://www.rp.pl/polityka/art45698291-kim-dzong-un-potepia-atak-na-kube-usa-sa-panstwem-zbojeckim": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Kim Dzong Un: nasza planeta stoi w obliczu największego kryzysu od II wojny światowej - rp.pl"
-  },
-  "https://www.hankookilbo.com/news/article/A2026123014410004945": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "이 대통령, 공소청 이끌 검찰총장 후보자에 이정현 공소청 차장 지명-정치ㅣ한국일보"
+   "title": "North Korea’s Kim calls US Cuba strike ‘barbaric’ despite ‘good feelings’ for Trump - Internazionale"
   },
   "https://www.in.gr/2026/12/30/world/kim-giongk-oun-gia-ipa-kouva-trefo-thetika-synaisthimata-pros-ton-tramp-alla-oi-ipa-kseperasan-ta-oria/": {
    "tags": {
@@ -405,6 +485,27 @@
    "mentions": 6,
    "title": "Κιμ Γιονγκ Ουν για ΗΠΑ - Κούβα: Τρέφω «θετικά συναισθήματα» προς τον Τραμπ, αλλά οι ΗΠΑ ξεπέρασαν τα όρια | in.gr"
   },
+  "https://www.rp.pl/polityka/art45698291-kim-dzong-un-potepia-atak-na-kube-usa-sa-panstwem-zbojeckim": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Kim Dzong Un: nasza planeta stoi w obliczu największego kryzysu od II wojny światowej - rp.pl"
+  },
+  "https://lactualite.com/actualites/le-dirigeant-nord-coreen-condamne-les-etats-unis-au-sujet-de-cuba/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Le dirigeant nord-coréen condamne les États-Unis au sujet de Cuba | L’actualité"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298789&PAGE_CD=ET001&BLCK_NO=1&CMPT_CD=T0016": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "'첫 공소청 수장' 후보 이정현, 전두환 기소하고 쌍방울 수사 비판한 공안통 - 오마이뉴스"
+  },
   "https://www.rnz.co.nz/news/world/3383344/kim-jong-un-says-he-still-has-good-feelings-for-trump": {
    "tags": {
     "v1": "yes",
@@ -417,19 +518,19 @@
    "mentions": 6,
    "title": "Kim Jong Un says he still has ‘good feelings’ for Trump | RNZ"
   },
-  "https://www1.korea.com/articles/detail.php?slug=when-did-korea-gain-independence-from-japan-august-15-1945": {
+  "https://www.hankookilbo.com/news/article/A2026123014410004945": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "When Did Korea Gain Independence from Japan? (August 15, 1945)"
+   "title": "이 대통령, 공소청 이끌 검찰총장 후보자에 이정현 공소청 차장 지명-정치ㅣ한국일보"
   },
-  "https://www.thestar.com.my/news/world/2026/12/30/n-korea039s-kim-condemns-us-attack-on-cuba-as-039gravest-form-of-violation-of-sovereignty039": {
+  "https://life.ru/p/phenyan-ne-izmenit-kurs-kim-chen-yn-zaveril-v-prodolzhenii-podderzhki-rossii": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "N. Korea's Kim condemns US attack on Cuba as 'gravest form of violation of sovereignty' | The Star"
+   "title": "Ким Чен Ын заявил о продолжении поддержки России со стороны КНДР"
   },
   "https://3yonnews.com/%D8%A7%D9%84%D8%AA%D8%B1%D8%B3%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%84%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9/": {
    "tags": {
@@ -437,6 +538,13 @@
    },
    "mentions": 6,
    "title": "الترسانة النووية لكوريا الشمالية: كيم يتعهد بالتوسيع ووحدتان جديدتان"
+  },
+  "https://koran-jakarta.com/2026-12-30/saat-jakarta-belum-tahun-baru-kiribati-sudah-2027-ini-perjalanan-pergantian-tahun-di-dunia": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Saat Jakarta Belum Tahun Baru, Kiribati Sudah 2027! Ini Perjalanan Pergantian Tahun di Dunia"
   },
   "https://www.koreatimes.co.kr/business/companies/20261230/chinese-milk-tea-giant-auntea-jenny-joins-peers-global-push-with-experiments": {
    "tags": {
@@ -452,6 +560,20 @@
    "mentions": 5,
    "title": "North Korea stole record $7bn in cryptocurrency in 2026: Seoul"
   },
+  "https://www.voakorea.com/a/ukraine-nk-troops-casualties/8241851.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "우크라 \"북한군 ‘사상자 7천 명’ 넘어…러시아 파병 누적 2만5천 명”"
+  },
+  "https://www.blic.rs/vesti/svet/kim-dzong-un-otkrio-sta-ocekuje-od-donalda-trampa-i-odnosa-sa-sad/8w5sc6d": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim Džong Un otkrio šta očekuje od Donalda Trampa i odnosa sa SAD - Blic"
+  },
   "https://www.segye.com:443/newsView/20261230514938": {
    "tags": {
     "v1": "no"
@@ -459,26 +581,12 @@
    "mentions": 4,
    "title": "사이버 공격 넘어 인지전·무인전까지… 北 ‘AI 전선’ 넓힌다 [심층기획-AI 무장 본격화하는 북한] | 세계일보"
   },
-  "https://dailypioneer.com/world/kim-jong-un-condemns-us-strikes-cuba-good-feelings-trump": {
+  "https://globalnews.ca/news/12209885/canada-lng-exports-october/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Kim Jong Un Criticizes US Strikes on Cuba but Praises Personal Ties with Trump"
-  },
-  "https://vz.ru/news/2026/12/30/1495652.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Ким Чен Ын заявил о хороших чувствах к Трампу ::  Новости дня  / ВЗГЛЯД"
-  },
-  "https://news.mail.ru/politics/73666372/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Ким Чен Ын обвинил Запад в крупнейшем мировом кризисе со времен Второй мировой - Новости Mail"
+   "title": "Canadian LNG exports to non-U.S. countries increased 75%, says StatCan - National | Globalnews.ca"
   },
   "https://en.shafaqna.com/503679/north-korea-crypto-theft-2026/": {
    "tags": {
@@ -487,12 +595,26 @@
    "mentions": 4,
    "title": "S. Korea accuses North of record $7 billion crypto theft in 2026 - Shafaqna English | International Shia News & Fatwas"
   },
-  "https://www.blic.rs/vesti/svet/kim-dzong-un-otkrio-sta-ocekuje-od-donalda-trampa-i-odnosa-sa-sad/8w5sc6d": {
+  "https://www.monitoruldegalati.ro/mapamond/coreea-de-nord-a-atins-un-record-istoric-de-furturi-de-criptomonede-in-2026-potrivit-rapoartelor-internationale.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Kim Džong Un otkrio šta očekuje od Donalda Trampa i odnosa sa SAD - Blic"
+   "title": "Coreea de Nord a atins un record istoric de furturi de criptomonede în 2026, potrivit rapoartelor internaționale - Monitorul de Galati"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298571&PAGE_CD=N0002&CMPT_CD=M0112": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "한파 뚫은 밤샘 총회...29일 충청권 대학가 '조희대 탄핵 규탄' 3곳 가결 - 오마이뉴스"
+  },
+  "https://news.mail.ru/politics/73666372/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Ким Чен Ын обвинил Запад в крупнейшем мировом кризисе со времен Второй мировой - Новости Mail"
   },
   "https://www.dailyliberal.com.au/story/9415211/n-koreas-kim-vows-nuclear-expansion-upbeat-on-trump/": {
    "tags": {
@@ -506,12 +628,19 @@
    "mentions": 4,
    "title": "N Korea's Kim vows nuclear expansion, upbeat on Trump | Daily Liberal | Dubbo, NSW"
   },
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298571&PAGE_CD=N0002&CMPT_CD=M0112": {
+  "https://vz.ru/news/2026/12/30/1495652.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "한파 뚫은 밤샘 총회...29일 충청권 대학가 '조희대 탄핵 규탄' 3곳 가결 - 오마이뉴스"
+   "title": "Ким Чен Ын заявил о хороших чувствах к Трампу ::  Новости дня  / ВЗГЛЯД"
+  },
+  "https://dailypioneer.com/world/kim-jong-un-condemns-us-strikes-cuba-good-feelings-trump": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim Jong Un Criticizes US Strikes on Cuba but Praises Personal Ties with Trump"
   },
   "https://www.ewn.co.za/north-korea-condemns-us-violation-of-cuba-sovereignty/": {
    "tags": {
@@ -520,12 +649,109 @@
    "mentions": 3,
    "title": "North Korea condemns US 'violation' of Cuba sovereignty"
   },
-  "https://www.segye.com:443/newsView/20261230515449": {
+  "https://www.islamicinvitationturkey.com/world-news/asia-pacific/korea/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 3,
+   "title": "Korea | Islamic Invitation Turkey"
+  },
+  "https://www.ibtimes.co.uk/kim-jong-un-north-korea-nuclear-forces-icbm-units-1842019": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un Brands US a 'Rogue State' and Vows to Expand North Korea's Nuclear Arsenal After Trump's Cuba Strikes | IBTimes UK"
+  },
+  "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un vows to expand nuclear arsenal after Trump strikes on Cuba | Fox News"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5688466": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "20조 금융플랫폼 제동에 “혁신 위축”… 가상자산 업계 ‘당혹’ [뉴스 투데이] | 세계일보"
+   "title": "《TAIPEI TIMES》 US official reassures no change in Taiwan policy - 焦點 - 自由時報電子報"
+  },
+  "https://www.segye.com:443/newsView/20261230515460": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "[사설] ‘핵보유국 인정’ 걸고 美에 손짓한 北… ‘코리아 패싱’ 경계해야 | 세계일보"
+  },
+  "https://biz.heraldcorp.com/article/10983836": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "삼성물산, 전남 광주에 첫 래미안 짓는다…2조원 신가동 재개발 수주 - 헤럴드경제"
+  },
+  "https://world.kbs.co.kr/service/news_view.htm?lang=a&Seq_Code=88817": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "زعيم كوريا الشمالية يؤكد مجدداً مشاعره الطيبة تجاه ترامب"
+  },
+  "https://www.arabnews.com/world/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump-3018231": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "North Korea’s Kim calls US strike on Cuba ‘barbaric’ but he has ‘good feelings’ toward Trump"
+  },
+  "https://kohajone.com/teknologji/vjedhje-rekord-prej-7-miliarde-dollaresh-ne-kriptomonedha-lidhet-me-korene-e-veriut/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Vjedhje rekord prej 7 miliardë dollarësh në kriptomonedha lidhet me Korenë e Veriut — KOHA JONË"
+  },
+  "https://tibet.net/tibetan-community-in-south-korea-hosts-5th-peace-seminar-to-mark-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Tibetan Community in South Korea Hosts 5th Peace Seminar to Mark 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize – Central Tibetan Administration"
+  },
+  "https://veja.abril.com.br/mundo/a-reacao-de-kim-jong-un-ao-ataque-dos-eua-a-cuba-violacao-barbara/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "A reação de Kim Jong-un ao ataque dos EUA a Cuba: ‘Violação bárbara’ | VEJA"
+  },
+  "https://www.independent.co.uk/news/world/americas/us-politics/kim-jong-un-trump-cuba-us-strikes-b3109933.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un blasts ‘barbaric’ US strike on Cuba as he puts nuclear missile units on combat alert for January | The Independent"
   },
   "https://www.eurasiareview.com/30122026-us-strikes-on-cuba-dim-prospects-for-talks-with-north-korea-analysis/": {
    "tags": {
@@ -534,31 +760,29 @@
    "mentions": 2,
    "title": "US Strikes On Cuba Dim Prospects For Talks With North Korea - Analysis - Eurasia Review"
   },
-  "https://cyprus-mail.com/2026/12/30/kim-condemns-us-strikes-on-cuba-but-keeps-door-open-to-trump": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Kim condemns US Cuba strikes but remains open to Trump talks"
-  },
-  "https://www.prokerala.com/news/articles/a1855206.html": {
+  "https://www.thecourier.com.au/story/9415211/n-koreas-kim-vows-nuclear-expansion-upbeat-on-trump/": {
    "tags": {
     "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "030",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "010",
     "conf": "high"
    },
    "mentions": 2,
-   "title": "South Korea says will continue efforts to establish peace, facilitate US-North Korea dialogue"
+   "title": "N Korea's Kim vows nuclear expansion, upbeat on Trump | The Courier | Ballarat, VIC"
   },
-  "https://www.thestar.com.my/tech/tech-news/2026/12/30/south-korea-blocks-naver039s-11-billion-takeover-of-crypto-exchange-operator": {
+  "https://www.durangoherald.com/articles/associated-press/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "110",
+    "conf": "high"
    },
    "mentions": 2,
-   "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator | The Star"
+   "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country"
   },
   "https://www.thestar.com.my/news/world/2026/12/30/north-korea039s-kim-calls-us-cuba-strike-039barbaric039-but-flags-039good-feelings039-for-trump": {
    "tags": {
@@ -586,43 +810,19 @@
    "mentions": 2,
    "title": "China’s battery shakeout gives Korea breathing room - The Korea Herald"
   },
-  "https://www.durangoherald.com/articles/associated-press/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country"
-  },
-  "https://www.koreaherald.com/article/10984583": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "060",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Samsung SDI to buy Stellantis' stake in US battery venture for W1tr - The Korea Herald"
-  },
-  "https://kohajone.com/teknologji/vjedhje-rekord-prej-7-miliarde-dollaresh-ne-kriptomonedha-lidhet-me-korene-e-veriut/": {
+  "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Vjedhje rekord prej 7 miliardë dollarësh në kriptomonedha lidhet me Korenë e Veriut — KOHA JONË"
+   "title": "Iran warns South Korea over decision to expand naval mission near Hormuz | Middle East Eye"
   },
-  "https://albeu.com/lajme/bota/kim-jong-un-e-quan-barbar-sulmin-amerikan-ndaj-kubes-por-le-te-hapur-afrimin-me-trump/1159602/": {
+  "https://cyprus-mail.com/2026/12/30/kim-condemns-us-strikes-on-cuba-but-keeps-door-open-to-trump": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Kim Jong Un e quan “barbar” sulmin amerikan ndaj Kubës, por lë të hapur afrimin me Trump - Albeu.com"
+   "title": "Kim condemns US Cuba strikes but remains open to Trump talks"
   },
   "https://www.digi24.ro/stiri/externe/kim-jong-un-isi-anunta-planurile-pentru-2027-cum-vede-relatia-cu-trump-si-ce-le-promite-aliatilor-sai-4099647": {
    "tags": {
@@ -636,19 +836,80 @@
    "mentions": 2,
    "title": "Kim Jong Un își anunță planurile pentru 2027. Cum vede relația cu Trump și ce le promite aliaților săi | Digi24"
   },
-  "https://www.arabnews.com/world/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump-3018231": {
+  "https://www.thestar.com.my/tech/tech-news/2026/12/30/south-korea-blocks-naver039s-11-billion-takeover-of-crypto-exchange-operator": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator | The Star"
+  },
+  "https://www.staradvertiser.com/2026/12/30/breaking-news/kim-condemns-cuba-strike-but-says-he-has-good-feelings-for-trump/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Kim condemns Cuba strike but says he has ‘good feelings’ for Trump | Honolulu Star-Advertiser"
+  },
+  "https://www.segye.com:443/newsView/20261230515449": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "20조 금융플랫폼 제동에 “혁신 위축”… 가상자산 업계 ‘당혹’ [뉴스 투데이] | 세계일보"
+  },
+  "https://albeu.com/lajme/bota/kim-jong-un-e-quan-barbar-sulmin-amerikan-ndaj-kubes-por-le-te-hapur-afrimin-me-trump/1159602/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Kim Jong Un e quan “barbar” sulmin amerikan ndaj Kubës, por lë të hapur afrimin me Trump - Albeu.com"
+  },
+  "https://www.prokerala.com/news/articles/a1855206.html": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
-    "v3": "threat",
+    "v3": "response",
     "v4": "diplomatic",
-    "v5": "010",
+    "v5": "030",
     "conf": "high"
    },
    "mentions": 2,
-   "title": "North Korea’s Kim calls US strike on Cuba ‘barbaric’ but he has ‘good feelings’ toward Trump"
+   "title": "South Korea says will continue efforts to establish peace, facilitate US-North Korea dialogue"
   },
-  "https://www.thecourier.com.au/story/9415211/n-koreas-kim-vows-nuclear-expansion-upbeat-on-trump/": {
+  "https://www.koreaherald.com/article/10984583": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Samsung SDI to buy Stellantis' stake in US battery venture for W1tr - The Korea Herald"
+  },
+  "https://www.insideindianabusiness.com/articles/stellantis-to-divest-ownership-stake-in-starplus-energy-joint-venture-in-kokomo": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Stellantis to divest ownership stake in StarPlus Energy joint venture in Kokomo – Inside INdiana Business"
+  },
+  "https://www.presstv.co.uk/Detail/2026/12/30/784415/press-tvs-news-headlines": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Press TV's news headlines"
+  },
+  "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Why Iran has warned South Korea over naval operations near Hormuz | US-Israel war on Iran News | Al Jazeera"
+  },
+  "https://www.siasat.com/kim-jong-un-vows-bigger-nuclear-arsenal-slams-us-strike-on-cuba-3610603/": {
    "tags": {
     "v1": "yes",
     "v2": "PRK",
@@ -657,48 +918,15 @@
     "v5": "010",
     "conf": "high"
    },
-   "mentions": 2,
-   "title": "N Korea's Kim vows nuclear expansion, upbeat on Trump | The Courier | Ballarat, VIC"
+   "mentions": 1,
+   "title": "Kim Jong Un vows bigger nuclear arsenal, slams US strike on Cuba"
   },
-  "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Iran warns South Korea over decision to expand naval mission near Hormuz | Middle East Eye"
-  },
-  "https://biz.heraldcorp.com/article/10983836": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "삼성물산, 전남 광주에 첫 래미안 짓는다…2조원 신가동 재개발 수주 - 헤럴드경제"
-  },
-  "https://world.kbs.co.kr/service/news_view.htm?lang=a&Seq_Code=88817": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "زعيم كوريا الشمالية يؤكد مجدداً مشاعره الطيبة تجاه ترامب"
-  },
-  "https://www.independent.co.uk/news/world/americas/us-politics/kim-jong-un-trump-cuba-us-strikes-b3109933.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Kim Jong Un blasts ‘barbaric’ US strike on Cuba as he puts nuclear missile units on combat alert for January | The Independent"
-  },
-  "https://www.presstv.co.uk/Detail/2026/12/30/784415/press-tvs-news-headlines": {
+  "https://vietnamnews.vn/politics-laws/1807601/congratulations-sent-to-leader-of-dprk-supreme-people-s-assembly-its-standing-committee.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Press TV's news headlines"
+   "title": "Congratulations sent to leader of DPRK Supreme People's Assembly, its Standing Committee"
   },
   "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261230/kim-jong-un-keeps-door-open-to-trump-but-shuts-out-disarmament": {
    "tags": {
@@ -714,17 +942,26 @@
    "mentions": 1,
    "title": "Kim calls US Cuba strike ‘barbaric’, retains goodwill towards Trump – Pajhwok Afghan News"
   },
-  "https://www.siasat.com/kim-jong-un-vows-bigger-nuclear-arsenal-slams-us-strike-on-cuba-3610603/": {
+  "https://www.yna.co.kr/view/AKR20261231003400072": {
    "tags": {
-    "v1": "yes",
-    "v2": "PRK",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "010",
-    "conf": "high"
+    "v1": "no"
    },
    "mentions": 1,
-   "title": "Kim Jong Un vows bigger nuclear arsenal, slams US strike on Cuba"
+   "title": "한국계 앤디 김, 美상원 외교위 합류…한미동맹 목소리 내나 | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261231002900071": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "\"한미훈련축소는 대북유화책…한미일각 비핵화보다 군비통제론\" | 연합뉴스"
+  },
+  "https://www.yna.co.kr/view/AKR20261230167851009": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "美국방부 \"中, 서해에 핵잠 기지 구축…미국 본토 표적지 늘어\"(종합) | 연합뉴스"
   },
   "https://www.yna.co.kr/view/AKR20261230074400009": {
    "tags": {

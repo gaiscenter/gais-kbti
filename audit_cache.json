@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "prompt_version": 3,
-  "saved_at": "2026-12-30T13:08:36.604672",
+  "saved_at": "2026-12-30T20:53:52.992835",
   "entries": {
     "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698|051|pos": {
       "ok": false,
@@ -1793,6 +1793,314 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 의회의 중국·북한 등을 겨냥한 칩 수출규제 법안이며, 한국은 Samsung과 SK Hynix의 중국 공장 면제 가능성과 향후 규제 적용 대상으로만 언급되어 있어 한미 양국 간 직접적 상호작용이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 미국이 한국 기업을 포함한 반도체 수출규제를 강화하는 것으로, 한국에는 제약적이고 부정적인 조치이므로 긍정"
+      }
+    },
+    "https://www.tv2.no/nyheter/kim-fordommer-usa-sa-svarer-han-om-folelsene-for-trump/19573389/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim fordømmer USA – så svarer han om følelsene for Trump",
+      "text_len": 2500,
+      "paragraph_1": "Kun dager før den årlige nyttårstalen, snakker Kim Jong-un foran fullsatt sal i Den øverste folkeforsamlingen. Der svarer han om Donald Trump.",
+      "paragraph_2": "– USA er en skurkete stat, slår Kim Jong-un fast foran Den øverste folkeforsamlingen.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 북한의 미국 비판과 쿠바 공격 규탄을 다루고 있으며, 남한과의 직접적인 국가 간 행위(위협, 군사행동, 영토침범 등)를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 북한의 미국 강경 비판, 원자력 프로그램 강화 약속, 대미 군사 위협으로 명백히 대립적/부정적이므로, +2.8의 \"협력적/긍정적\" 코드와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.voakorea.com/a/ukraine-nk-troops-casualties/8241851.html|194|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "우크라 \"북한군 ‘사상자 7천 명’ 넘어…러시아 파병 누적 2만5천 명”",
+      "text_len": 1585,
+      "paragraph_1": "우크라이나 전쟁에 투입된 북한군의 누적 사상자가 7천 명을 넘어섰다는 우크라이나 군사정보당국의 추산이 나왔습니다. 우크라이나는 러시아에 파병된 북한군이 지금까지 약 2만5천 명에 달하며, 북한은 러시아에 탄약 700만 발 이상도 제공한 것으로 집계했습니다. 조진우 기자가 보도합니다.",
+      "paragraph_2": "러시아 군을 지원해 쿠르스크 지역에 투입된 북한군의 사상자가 7천 명을 넘어선 것으로 우크라이나 군사정보당국이 추산했습니다.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한-러시아 간 군사협력(우크라이나 전쟁에서의 북한군 파병 및 무기 지원)을 다루고 있으며, 한국-북한 직접 행위가 아니라 북한이 제3국(러시아)을 대상으로 한 행위입니다. 조건2: 예 — 기사의 논조는 북한의 군사지원과 전투 참여, 사상자 발생, 미사일 사용 등을 보도하고 있으며, 이는 명백히 부정적(갈등적) 내용입니다. 조건3: 해당 없음 — 조건1에서 이미 한"
+      }
+    },
+    "https://www.islamicinvitationturkey.com/world-news/asia-pacific/korea/|194|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Korea | Islamic Invitation Turkey",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사에서 \"North Korea Launches Over 10 Short-Range Missiles, Reports Seoul\"이라는 제목으로 북한의 미사일 발사를 남한이 보도한 사건이 포함되어 있으며, 이는 북한에서 남한을 겨냥한 군사행위(미사일 시험)입니다. 조건2: 아니오 — 기사의 주요 내용은 이란-남한 간의 외교적 담론(미국과의 전쟁 불참 선언)이며, 북한 미사일 발"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870387|075|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US official reassures no change in Taiwan policy - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Outgoing US Representative Young Kim on Tuesday assured the Taiwanese public that US policy toward Taiwan has not changed despite US President Donald Trump’s remarks suggesting Taiwan is part of China.",
+      "paragraph_2": "“Administrations come and go. Members of Congress come and go. But again, we are bound by the Taiwan Relations Act [TRA], the ‘six assurances’ and the Three Joint Communiques,” Kim said in an interview.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-대만 관계에 관한 것이며, 한국과 한국-미국 관계를 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.aol.com/articles/stellantis-sell-stake-indiana-battery-141957000.html|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Stellantis to sell stake in Indiana battery factory to Samsung SDI - AOL",
+      "text_len": 2500,
+      "paragraph_1": "Stellantis NV is getting out of the battery business in North America with an agreement to sell its stake in StarPlus Energy and a sprawling factory in Kokomo, Indiana, to partner Samsung SDI for $812 million.",
+      "paragraph_2": "The deal announced Wednesday, Dec. 30, comes as the struggling transatlantic automaker seeks to streamline its operations and raise cash to fund its turnaround plan. It is emblematic of Stellantis' larger pivot away from its expensive electric vehicle strategy in the United States.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 인디애나주와 한국 기업 Samsung SDI 간의 민간 기업 거래(지분 매각)를 다루고 있으며, 한국과 미국 정부/국가급 행위자 사이의 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 기업 간 협력적 거래(지분 매각, 전략적 파트너십 유지)로서 긍정적 코드(GoldsteinScale +6.4)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.echoroukonline.com/%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "ماذا قال كيم جونغ أون عن الهجوم الأمريكي على كوبا؟   – الشروق أونلاين",
+      "text_len": 1711,
+      "paragraph_1": "أدان زعيم كوريا الشمالية، كيم جونغ أون، الهجوم العسكري الأمريكي على كوبا، معربا في الوقت ذاته عن استمرار تقديره للرئيس الأمريكي دونالد ترامب، ومؤكدا احتفاظه بمشاعر إيجابية تجاهه.",
+      "paragraph_2": "وجاءت تصريحات كيم خلال كلمة ألقاها، أمس الثلاثاء، في ختام اجتماع البرلمان الكوري الشمالي الذي استمر يومين، وفق ما أوردته وكالة الأنباء الكورية الجنوبية “يونهاب “، نقلا عن وكالة الأنباء المركزية الكورية الشمالية.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 김정은의 쿠바 미국 공격 비판이며, 북한-미국 간 직접적인 안보 행위(미사일 발사, 무력시위, 영공침범 등)가 아니라 제3국(쿠바) 사건에 대한 평가와 의견 표현일 뿐입니다. 조건2: 아니오 — 기사의 실제 논조는 북한이 미국의 쿠바 공격을 \"비난\"하고 \"국제법 위반\"이라 지적하는 것으로, 갈등적·비판적 성격이 강하므로 GoldsteinScale +4."
+      }
+    },
+    "https://www.kcrg.com/2026/12/30/more-than-700-iowans-will-get-part-hyundai-kia-settlement/|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "More than 700 Iowans will get a part of Hyundai, Kia settlement",
+      "text_len": 766,
+      "paragraph_1": "DES MOINES, Iowa (KCRG) - Iowans will receive some of the $80 million settlement money with Hyundai and Kia over the sale of vehicles with engines that could fail and catch fire.",
+      "paragraph_2": "Attorney General Brenna Bird says 714 Iowans will split just under $69,000 as part of the settlement.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국-미국 양국 정부 간의 외교·안보 사건이 아니라, 미국 내 소비자 보호 소송에서 한국 기업(현대·기아)이 합의금을 지불하는 민사 사건입니다. 조건2: 예 — 기사의 실제 논조는 소비자 보호를 위한 합의 체결이라는 긍정적 내용이며, 긍정 코드(+7.4)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://donanimgunlugu.com/samsung-galaxy-xcover8in-tanitim-gors-443793|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung Galaxy XCover8’in Tanıtım Görselleri Sızdırıldı: Yenilenen Tasarım ve 8 Yıllık Güncelleme Desteği Geliyor",
+      "text_len": 2500,
+      "paragraph_1": "Yeni sızıntılar, Samsung’un XCover serisinin arka tasarımında önemli bir görsel değişikliğe gittiğini gösteriyor. Selefinde yer alan eğik oluklu siyah arka kapak yerini, artık tüm arka yüzeyi kaplamayan beş uzun dikey sırtlı gri bir panele bırakıyor. Üst kısımda tek arka kamerayı barındıran çıkıntılı bir kamera adası bulunurken, Samsung logosu da alt kısımdan bu alana taşınmış durumda. Ayrıca önceki nesilde gördüğümüz turuncu vurgular, hem kamera çevresinde hem de yan taraftaki programlanabilir tuşta yerini kırmızı detaylara bırakıyor.",
+      "paragraph_2": "Ön taraftan bakıldığında ise cihaz kalın çerçeveleri, küçük ekran çentiği ve darbelere karşı güçlendirilmiş köşeleriyle klasik XCover kimliğini koruyor. Ekran tarafında ise önemli bir iyileştirme söz konusu; XCover7’deki 60 Hz panelin aksine yeni model Full HD+ çözünürlük ve 120 Hz yenileme hızı sunan 6,6 inçlik bir ekranla geliyor ve uyumlu iş eldivenleriyle dokunmatik kullanımı destekliyor.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Samsung Galaxy XCover8 스마트폰의 하드웨어 사양(Qualcomm 프로세서 채택)에 대한 제품 소식일 뿐, 한국과 미국 정부·국가급 행위자 간의 국가안보 관련 사건(군사행동, 위협, 영토분쟁 등)을 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 Samsung의 제품 개선 및 업그레이드에 대한 긍정적 소개이며, Qualcomm 프로세서 채"
+      }
+    },
+    "https://www.aol.com/articles/stellantis-wants-more-financial-flexibility-143015000.html|0311|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Stellantis Wants More Financial Flexibility — Another EV Battery Venture Is on the Way Out - AOL",
+      "text_len": 2500,
+      "paragraph_1": "Stellantis N.V. (NYSE: STLA ) , the parent company of Chrysler, Fiat and other big car brands, shares rose in premarket trading on Wednesday after the automaker announced an agreement to sell its entire 49% stake in battery manufacturing joint venture StarPlus Energy to Samsung SDI .",
+      "paragraph_2": "The transaction would give Samsung SDI full ownership of StarPlus Energy, subject to U.S. Department of Energy approval and customary closing conditions.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 기반 자동차 회사(Stellantis)와 한국 기업(Samsung SDI) 간의 민간 비즈니스 거래이며, 한국 정부와 미국 정부 간의 국가급 행위자 간 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 긍정적인 경제 협력(지분 매각 계약, 전략적 파트너십 유지)으로 GoldsteinScale의 협력적/긍정적 분류와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://kazpravda.kz/n/arman-kyrykbaev-obsudil-s-poslom-knr-razvitie-kulturno-gumanitarnogo-sotrudnichestva/|054|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Арман Кырыкбаев обсудил с послом КНР развитие культурно-гуманитарного сотрудничества",
+      "text_len": 2464,
+      "paragraph_1": "Отдельное внимание стороны уделили расширению гастрольных обменов, музейному сотрудничеству и сохранению историко-культурного наследия",
+      "paragraph_2": "Министр культуры и информации Арман Кырыкбаев провел встречу с Чрезвычайным и Полномочным Послом Китайской Народной Республики в Казахстане Хань Чуньлинем, сообщает Kazpravda.kz",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 카자흐스탄 문화정보부 장관과 중국 대사 사이의 문화협력 회담으로, 한국과 중국 간의 직접적인 사건이 아니라 제3국(카자흐스탄)이 개입된 사건입니다. 조건2: 예 — 기사의 실제 논조는 문화·인도적 협력, 전시·교류, 공동 프로젝트 등 우호적이고 협력적인 내용으로, GoldsteinScale +6.0(협력적/긍정적)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://globalnews.ca/news/12209885/canada-lng-exports-october/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Canadian LNG exports to non-U.S. countries increased 75%, says StatCan - National | Globalnews.ca",
+      "text_len": 1833,
+      "paragraph_1": "Canadian natural gas exports increased nearly three per cent in October, according to the latest data, with shipments of liquefied natural gas (LNG) to countries other than the U.S. surging.",
+      "paragraph_2": "Statistics Canada said Wednesday that Canada shipped 305.9 million gigajoules of natural gas abroad in October, up 2.7 per cent year-over-year.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 캐나다의 LNG 수출 증가를 다루며, 한국과 중국은 수출 대상국으로만 언급될 뿐 한국-중국 간의 직접적인 국가 행위나 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://war.obozrevatel.com/section-war/news-skilky-zbroyi-kndr-nadala-rosiyi-i-skilky-svoyikh-soldat-vtratyla-na-viyni-u-minoborony-rozkryly-tsyfry-30-12-2026.html|072|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Сколько оружия КНДР предоставила России и сколько своих солдат потеряла на войне – данные Минобороны | OBOZ.UA",
+      "text_len": 2500,
+      "paragraph_1": "Северная Корея стала одним из важных поставщиков вооружения для российской армии и отправила своих военных на войну против Украины. Ее контингент понес значительные потери во время боев в Курской области, однако часть северокорейских солдат до сих пор остается там.",
+      "paragraph_2": "Пхеньян также передал Москве миллионы боеприпасов, артиллерийские системы и баллистические ракеты , которые россияне применяют против украинских городов. В то же время привлечение войск КНДР повлияло на решение партнеров разрешить Украине использовать дальнобойное оружие для ударов по целям на территории России, сообщают в Министерстве обороны Украины.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 북한과 러시아 간의 군사협력이며, 한국(남한)은 제3국으로서 우크라이나 전쟁 맥락에서만 곁가지로 언급되고 있다. 조건2: 아니오 — 기사의 실제 논조는 북한의 무기 공급, 북한군 파병, 그로 인한 대규모 피해 등 군사적 개입을 비판적으로 다루고 있으나, GoldsteinScale +8.3은 이를 협력적/긍정적으로 코딩하여 명백한 불일치를 보인다. 최종:"
+      }
+    },
+    "https://www.unian.net/world/kim-chen-yn-vystupil-s-zayavleniem-o-voyne-v-ukraine-i-pomoshchi-rossii-13607838.html|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Ким Чен Ын выступил с заявлением о войне в Украине и помощи России",
+      "text_len": 1667,
+      "paragraph_1": "Он пообещал, что Северная Корея и впредь будет оказывать России полную политическую и военную поддержку в войне против Украины.",
+      "paragraph_2": "Лидер Северной Кореи Ким Чен Ын в своей речи по итогам года упомянул о войне в Украине и пообещал продолжать оказывать военную поддержку России, пишет Reuters .",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한-러시아 간 군사지원 관계를 다루고 있으며, 한국-러시아 간의 직접적인 국가 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사 내용(북한의 러시아 군사지원 약속)은 양국 간 협력을 긍정적으로 묘사하고 있어 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japan, South Korea and Europe push back against US chip export controls - Sunday World",
+      "text_len": 2500,
+      "paragraph_1": "Japan, South Korea and the European Union have voiced concerns over recent US legislation tightening semiconductor export controls on China, warning that its provisions could undermine their policy autonomy, disrupt global supply chains and hurt their own chip industries.",
+      "paragraph_2": "The US Congress has passed the Export Controls Modernisation Act of 2026 , a package of measures aimed at restricting China’s access to advanced semiconductors and related technologies. A key provision, the Match Act, seeks to bring US allies’ export controls on semiconductor manufacturing equipment into line with Washington’s restrictions. Under the legislation, Washington will assess whether their controls meet US requirements within 150 days and could impose its own restrictions if they do not.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 반도체 수출 규제에 대한 일본, 한국, EU의 우려를 다루고 있으며, 한국-중국 간의 직접적인 국가급 행위(위협, 무력시위, 영공침범 등)가 아니라 제3국(미국)의 정책에 대한 간접적 영향을 언급하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국 규제로 인한 산업 피해, 공급망 교란, 주권 침해에 대한 우려와 반발이며, 이는 갈등적/부정적 내용이므로"
+      }
+    },
+    "https://biz.heraldcorp.com/article/10982459|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "‘순수 CDMO’로 연매출 5조 앞둔 존 림 삼성바이오로직스 대표…K-바이오 새 역사 - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 삼성바이오로직스의 CDMO 사업 성장에 관한 국내 기업 뉴스일 뿐, 미국-한국 두 국가 간의 정부급 행위나 안보에 직접 영향을 주는 사건을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 한국 바이오 기업의 성장과 발전을 긍정적으로 다루고 있어 협력적/긍정적 방향과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.cubaheadlines.com/articles/349632|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Jong-un Condemns U.S. Attack on Cuba as \"Aggressive Violation of Sovereignty\" and Reaches Out to Trump",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong-un has condemned the United States' military strike against Cuba, labeling it an \"aggressive and barbaric violation of sovereignty.\" Despite this strong stance, he left open the possibility of resuming dialogue with President Donald Trump.",
+      "paragraph_2": "These remarks were made on Tuesday during a session of the Supreme People's Assembly in Pyongyang and were reported by the North Korean state agency KCNA on Wednesday, as noted by Reuters .",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한-미국 간 사건(쿠바 공격에 대한 북한의 입장)이며, 한국과 한국-미국 간의 직접적인 국가급 행위나 상호작용을 다루고 있지 않습니다. 조건2: 아니오 — 기사 내용은 북한의 미국 비난, 핵무기 확대 의지 표현, 군사력 강화 계획 등 대체로 대립적·위협적 성격이 강하므로, +0.4의 긍정적 코드와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://memeburn.com/china-response-us-chip-export-ban/|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US Chip Export Ban: 8 Ways China Could Hit Back in 2027 - Memeburn",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 중국 반도체 수출 금지와 중국의 보복 가능성을 다루고 있으며, 한국은 제3국으로서 곁가지로만 언급되거나 언급되지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국-중국 간 기술 패권 갈등, 수출 제한, 보복 위협 등 명백히 대립적이고 부정적인 내용이므로 긍정적 코드(GoldsteinScale: +1.9)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China’s warming ties with North Korea - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong-un made a state visit to China between Dec. 1 and Dec. 3, the first state visit by a North Korean leader in 44 years. The visit itself comes as no surprise to those who have been watching the trajectory of their bilateral ties. The key driver behind this deepening strategic partnership is noteworthy. Unlike the Russian factor, seen as the catalyst nudging China-North Korea strategic ties, Japan has emerged as a decisive factor that has pushed Beijing and Pyongyang to shed their concerns and hesitations and come together.",
+      "paragraph_2": "Japan’s growing military profile poses a direct security threat to North Korea and China, albeit for different reasons. For North Korea, a stronger Japan that acts independently of the US and is not shy of using offensive tactics directly threatens Kim’s regime. For China, a strong Japan becomes an obstacle to its long-pending goal of unifying Taiwan, by force if necessary. These distinct concerns make Japan a key factor in both countries’ strategic calculus. This development can be traced back to 2022, when the administration of then-Japanese prime minister Fumio Kishida introduced three security documents that Beijing condemned and Pyongyang called “extremely dangerous.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 중국-북한 관계와 일본의 군사화에 관한 것으로, 한국-중국 간의 직접적인 국가급 행위나 상호작용(군사행동, 위협, 협력 등)을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 중국-북한의 군사적 재무장과 일본 견제를 다루는 것으로, 긍정적 협력보다는 전략적 군사 동맹 강화와 대일 견제라는 대립적/갈등적 맥락입니다. 최종: 아니오"
+      }
+    },
+    "https://www.monitoruldegalati.ro/mapamond/coreea-de-nord-a-atins-un-record-istoric-de-furturi-de-criptomonede-in-2026-potrivit-rapoartelor-internationale.html|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Coreea de Nord a atins un record istoric de furturi de criptomonede în 2026, potrivit rapoartelor internaționale - Monitorul de Galati",
+      "text_len": 2226,
+      "paragraph_1": "Paul Gabriel Rogojină Mapamond 30.12.2026",
+      "paragraph_2": "Un bilanț îngrijorător publicat la finalul lunii decembrie 2026 arată că regimul de la Phenian a stabilit un nou record negativ în domeniul criminalității cibernetice. Potrivit rapoartelor elaborate de Serviciul Național de Informații din Coreea de Sud (NIS) și de companiile de analiză blockchain Chainalysis și TRM Labs, Coreea de Nord a sustras în cursul anului 2026 aproximativ 7 miliarde de dolari în active virtuale și criptomonede de la firme internaționale, unele evaluări ridicând totalul până la 7,4–8 miliarde de dolari.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 국제 암호화폐 도난 행위를 다루고 있으나, 이는 남한을 직접 겨냥하거나 남한의 안보에 직접 영향을 주는 행위가 아니라 제3의 국제 기업들을 대상으로 한 사이버범죄이므로 한국-북한 양국 간의 사건이 아닙니다. 조건2: 예 — 기사의 논조는 북한의 암호화폐 도난을 \"역사적 부정기록\", \"우려스러운 균형\", \"부정적인 새로운 기록\" 등으로 표현하여 명백히 부정적이"
+      }
+    },
+    "https://tibet.net/tibetan-community-in-south-korea-hosts-5th-peace-seminar-to-mark-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize/|017|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Tibetan Community in South Korea Hosts 5th Peace Seminar to Mark 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize – Central Tibetan Administration",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국 내 티베트 공동체가 개최한 행사에 관한 것으로, 한국 정부와 일본 정부 간의 직접적인 국가 행위(군사행동, 외교적 조치, 안보 관련 행동 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 평화 세미나, 종교 간 조화, 문화 교류 등의 내용은 실제로 협력적이고 우호적인 성격입니다. 최종: 아니오"
+      }
+    },
+    "https://veja.abril.com.br/mundo/a-reacao-de-kim-jong-un-ao-ataque-dos-eua-a-cuba-violacao-barbara/|100|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "A reação de Kim Jong-un ao ataque dos EUA a Cuba: ‘Violação bárbara’ | VEJA",
+      "text_len": 2500,
+      "paragraph_1": "O líder da Coreia do Norte , Kim Jong-un , condenou nesta terça-feira, 29, os ataques militares dos Estados Unidos contra Cuba , que classificou como uma violação “bárbara” da soberania do país. Apesar das críticas à ofensiva americana, o ditador afirmou que ainda tem “bons sentimentos” pelo presidente Donald Trump e que não descarta uma aproximação entre os dois governos, desde que Washington abandone sua política de hostilidade contra Pyongyang.",
+      "paragraph_2": "As declarações foram feitas durante um discurso à Assembleia Popular Suprema, o Parlamento norte-coreano, e divulgadas nesta quarta-feira, 30, pela agência estatal KCNA. Na ocasião, Kim acusou os Estados Unidos de ultrapassar os limites das relações internacionais e afirmou que o uso da força contra outros países não pode ser justificado.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 실제 주제는 북한의 미국-쿠바 군사작전에 대한 비판이며, 한국과 북한 간의 직접적인 행위나 상호작용이 아니라 북한이 제3국(미국, 쿠바)의 사건에 대해 논평하는 내용입니다. 조건2: 예 — 북한의 \"바르바로운 위반\" 등의 비난과 미국에 대한 비판적 톤이 부정적 논조와 일치합니다. 조건3: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.openpr.com/news/4726254/kairun-offers-five-submersible-axial-flow-pump-installation|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kairun Offers Five Submersible Axial Flow Pump Installation",
+      "text_len": 2500,
+      "paragraph_1": "Tianjin Kairun Pump Industry Co., Ltd.",
+      "paragraph_2": "Kairun supplies customized Submersible Axial Flow Pump solutions with five installation options, large-scale hydraulic testing, and OEM manufacturing for municipal drainage and flood control projects.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국 기업의 펌프 제품 소개일 뿐 러시아와 한국 간의 국가급 행위나 안보 관련 사건을 다루지 않습니다. 조건2: 예 — 기사의 논조는 상품 홍보로 중립적이며, 협력적/긍정적 성격과 일치합니다. 최종: 아니오"
       }
     }
   }
