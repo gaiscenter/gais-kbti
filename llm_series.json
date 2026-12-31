@@ -5961,7 +5961,7 @@
   "generated_at": "2026-11-23T05:12:36"
  },
  "_meta": {
-  "updated_at": "2026-12-31T03:55:35.983387",
+  "updated_at": "2026-12-31T13:29:53.835612",
   "note": "날짜별 LLM 코딩 지수. llm_index.json 은 그날치만 담고 매 실행 덮이므로, 전환 후 그래프가 쓸 과거는 이 파일에만 있다. 날짜마다 codebook_fingerprint 를 적어 방법론 전환일을 남긴다."
  },
  "2026-11-20": {
@@ -9315,6 +9315,24 @@
  },
  "2026-12-31": {
   "cells": {
+   "CHN_response": {
+    "value": -1.0,
+    "raw": -6.0,
+    "e": 1,
+    "mentions": 8
+   },
+   "CHN_threat": {
+    "value": -1.0,
+    "raw": -6.0,
+    "e": 1,
+    "mentions": 8
+   },
+   "PRK_threat": {
+    "value": 1.6875,
+    "raw": 4.5,
+    "e": 3,
+    "mentions": 8
+   },
    "RUS_threat": {
     "value": -0.6667,
     "raw": -4.0,
@@ -9323,6 +9341,14 @@
    }
   },
   "channels": {
+   "military": {
+    "PRK_threat": {
+     "value": 1.6875,
+     "raw": 4.5,
+     "e": 3,
+     "mentions": 8
+    }
+   },
    "diplomatic": {
     "RUS_threat": {
      "value": -0.6667,
@@ -9330,14 +9356,28 @@
      "e": 1,
      "mentions": 4
     }
+   },
+   "economic": {
+    "CHN_response": {
+     "value": -1.0,
+     "raw": -6.0,
+     "e": 1,
+     "mentions": 8
+    },
+    "CHN_threat": {
+     "value": -1.0,
+     "raw": -6.0,
+     "e": 1,
+     "mentions": 8
+    }
    }
   },
-  "n_articles": 11,
-  "n_coded": 11,
-  "n_relevant": 1,
+  "n_articles": 44,
+  "n_coded": 44,
+  "n_relevant": 5,
   "codebook_fingerprint": "97aafd3a77dd1321",
   "model": "claude-haiku-4-5-20251001",
   "mode": "shadow",
-  "generated_at": "2026-12-31T03:55:35.981531"
+  "generated_at": "2026-12-31T13:29:53.832689"
  }
 }
