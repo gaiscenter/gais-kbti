@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "prompt_version": 3,
-  "saved_at": "2027-01-01T04:02:59.056284",
+  "saved_at": "2027-01-01T13:56:34.773421",
   "entries": {
     "https://www.koreaherald.com/article/10985923|043|pos": {
       "ok": false,
@@ -1051,6 +1051,300 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 중국 기업의 펌프 제품 소개일 뿐 러시아와 한국 간의 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 논조는 상품 홍보로 중립적이며, 협력적/긍정적 분류와 모순되지 않습니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/china-russia-fuel-north-koreas-nuclear-brinkmanship|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China, Russia fuel North Korea's nuclear brinkmanship - The Korea Times",
+      "text_len": 2500,
+      "paragraph_1": "From left, Russian President Vladimir Putin, Chinese President Xi Jinping and North Korean leader Kim Jong-un are seen ahead of a military parade in Beijing, Sept. 3. TASS-Yonhap",
+      "paragraph_2": "China has repeatedly vowed to play a constructive role in denuclearizing the Korean Peninsula. Its actions, however, tell a different story.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 핵무기 개발과 중국·러시아의 지원을 주로 다루며, 남한은 미국과의 핵잠수함 외교 추진을 언급하는 수준으로 남북 간의 직접적인 국가급 행위(위협, 무력시위, 영공침범 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 북한의 핵 강화, 중러의 지원, 지역 핵군비경쟁 심화 등을 부정적으로 평가하고 있어 GoldsteinScale의 갈등적/부정적 방향과 "
+      }
+    },
+    "https://www.koreaherald.com/article/10985967|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 12월 16일 미사일을 시험 발사했으며, 이는 남한의 안보에 직접 영향을 주는 군사 행위로서 한국-북한 두 국가 사이의 사건이다. 조건2: 아니오 — 기사의 실제 논조는 북한 지도부가 미사일 능력을 긍정적으로 자평하고 외부 지원 의혹을 반박하는 내용으로, 북한 입장에서는 우호적이며, 갈등적/부정적 방향과 불일치한다. 조건3: 예 — 부정적 논조가 제3자 비판이 아니라 "
+      }
+    },
+    "https://whbl.com/2026/12/31/north-korean-leader-kim-attends-new-years-celebration-ceremony-kcna-reports/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korean leader Kim attends New Year’s celebration ceremony, KCNA reports | 1330 & 101.5 WHBL",
+      "text_len": 405,
+      "paragraph_1": "SEOUL, Jan 1 (Reuters) – North Korean ​leader ‌Kim Jong Un attended a New ‌Year’s ​celebration ⁠ceremony on ⁠Friday, state media KCNA reported.",
+      "paragraph_2": "Kim watched ​the ceremony, ⁠which ⁠took place ​at May ​Day stadium in ‌Pyongyang with performances and fireworks, ⁠and delivered a speech, saying ⁠2027 ‌would ⁠be “vibrant with ​the ‌greatness of ​the ⁠people.”",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 국내 신년 행사(평양 5월1일 경기장에서의 공연과 불꽃놀이)만 다루고 있으며, 한국을 겨냥한 행위나 한국-북한 간의 상호작용이 전혀 없습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 검토 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreaherald.com/article/10986002|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 내부 신년 행사(김정은의 신년 연설 및 축하 행사)만 다루고 있으며, 남한을 겨냥한 어떤 행위나 남한의 안보에 직접 영향을 주는 구체적 행동(미사일 발사, 위협, 침범 등)을 포함하지 않습니다. 조건2: 아니오 — 기사 내용은 북한의 내부 경제 발전과 국민 동원을 촉구하는 내용으로, 남북한 간 협력이나 우호적 상호작용을 다루지 않으므로 긍정적 점수(+3.4)"
+      }
+    },
+    "https://www.theage.com.au/world/asia/how-a-christmas-telegram-and-an-unexpected-letter-triggered-decades-of-pain-and-hope-for-an-australian-family-20270102-p61n1j.html|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Missing Australian soldiers: Why geopolitical tensions and the DMZ continue to stall the recovery of remains from the Korean War",
+      "text_len": 2500,
+      "paragraph_1": "You have reached your maximum number of saved items.",
+      "paragraph_2": "Remove items from your saved list to add more.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 전쟁 당시 호주군 조종사의 유해 수색에 관한 역사적 사건을 다루고 있으며, 현재 한국과 북한 간의 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 논조는 DMZ의 지정학적 긴장, 유해 수색의 어려움, 그리고 수십 년간 해결되지 않은 비극적 상황을 부정적으로 설명하고 있어, 갈등적/부정적 코드와 일치합니다. 조건3: 해당 없음 — 조건1이 거짓"
+      }
+    },
+    "https://www.politika.rs/scc/clanak/816084/kim-dzong-un-najavio-godinu-velikih-dostignuca-severne-koreje|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Ким Џонг Ун најавио годину великих достигнућа Северне Кореје",
+      "text_len": 1194,
+      "paragraph_1": "Севернокорејски лидер Ким Џонг Ун присуствовао је данас церемонији поводом дочека Нове године, јавила је севернокорејска државна новинска агенција КЦНА.",
+      "paragraph_2": "Свечаност је одржана на стадиону Првог маја у Пјонгјангу, уз уметнички програм и ватромет.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 국내 신년 행사와 김정은의 국내 정치 연설만을 다루고 있으며, 남한이나 남북한 간의 구체적 상호작용, 군사행동, 위협, 외교활동 등이 전혀 언급되지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://news.webindia123.com/news/Articles/World/20270101/4539231.html|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kim Jong-un expresses solidarity with Cuba, urges defence of sovereignty amid US military action",
+      "text_len": 2500,
+      "paragraph_1": "According to Yonhap News Agency, Kim conveyed the message in a congratulatory letter to Cuban President Miguel Diaz-Canel on the 68th anniversary of the Cuban Revolution, which led to the overthrow of the country's dictator in 1959, North Korea's Korean Central Broadcasting Station reported on Friday. \"I hope your country will firmly safeguard its sovereignty and security against threats of aggression and pressure from hostile forces,\" Kim said in the letter. Earlier, Kim had denounced the US military action against Cuba, describing it as an \"aggressive and barbaric\" violation of the country's sovereignty. He made the remarks while addressing the concluding session of a two-day meeting of North Korea's Supreme People's Assembly (SPA) on Tuesday. The US military action against Cuba has further strained relations between Washington and Havana, which have remained tense amid longstanding disagreements over sanctions, economic restrictions and regional security. The US administration has defended its military action by citing security concerns, while Cuba has condemned the operation as an infringement of its national sovereignty. Kim's remarks reflect North Korea's support for Havana amid the confrontation with Washington. Cuba and North Korea have maintained close bilateral ties for decades. The two countries described their relationship as one of \"brotherly solidarity\" in a bilateral treaty signed during then Cuban President Fidel Castro's visit to North Korea in March 1986. (ANI)",
+      "paragraph_2": "According to Yonhap News Agency, Kim conveyed the message in a congratulatory letter to Cuban President Miguel Diaz-Canel on the 68th anniversary of the Cuban Revolution, which led to the overthrow of the country's dictator in 1959, North Korea's Korean Central Broadcasting Station reported on Friday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한-쿠바 관계와 미국-쿠바 갈등이며, 남한은 언급되지 않으므로 한국-북한 양국 간 직접적인 사건이 아닙니다. 조건2: 아니오 — 기사 내용(북한의 쿠바 지지, 미국 비난)은 갈등적/비판적 성격인데 긍정적 코드(+3.5)가 부여되어 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreatimes.co.kr/opinion/blogs/morningcalmtales/20270101/morning-calm-tales-train-trip-on-new-years-day-1991|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "[MORNING CALM TALES] Train trip on New Year's Day 1991 - The Korea Times",
+      "text_len": 2500,
+      "paragraph_1": "Deluxe Saemaul train, published in The Korea Times Sept. 27, 1994. Korea Times Archive",
+      "paragraph_2": "I had been in Korea for less than a month when my friend and colleague Ken Celmer suggested that we spend a few days exploring Gyeongju, North Gyeongsang Province, and Busan. Everything about Korea was still new and exciting to me, and I was eager to see what lay beyond Seoul.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 1991년 개인의 기차 여행 경험담으로, 한국과 미국 정부/국가급 행위자 간의 사건이 아니라 민간인의 관광 활동일 뿐입니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.bbc.co.uk/sounds/play/p0pq8qj3|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Lives Less Ordinary - Min Jin Lee: from silent child to bestselling diaspora voice - BBC Sounds",
+      "text_len": 1839,
+      "paragraph_1": "Use BBC.com or the new BBC App to listen to BBC podcasts, Radio 4 and the World Service outside the UK.",
+      "paragraph_2": "Find out how to listen to other BBC stations",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 한국 태생의 소설가 Min Jin Lee의 개인적 삶과 문학적 성취에 관한 인물 프로필이며, 한국과 미국 정부(국가급 행위자) 사이의 국제관계 사건을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.bostonglobe.com/2026/12/31/nation/family-suspect-discussed-idaho-murders-before-his-arrest/|1823|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Family of suspect discussed Idaho murders before his arrest",
+      "text_len": 2500,
+      "paragraph_1": "In the days before police arrested Bryan Kohberger in the murders of four University of Idaho students, his family members debated whether he might have been responsible for the fatal stabbings.",
+      "paragraph_2": "His eldest sister, Amanda Kohberger, told FBI agents shortly after Bryan Kohberger’s arrest on Dec. 30, 2022, that some family members had discussed his car — a white Hyundai Elantra, the make and model they knew investigators were seeking. He had been acting odd, wanting to get his car out of Washington state and shopping for a new vehicle, she told the agents.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 내 개인 범죄 사건(아이다호 살인사건)을 다루고 있으며, 한국 정부나 국가급 행위자와 미국 정부/국가 간의 국제관계 사건이 아니다. 조건2: 해당사항 없음 조건3: 해당사항 없음 최종: 아니오"
+      }
+    },
+    "https://biz.heraldcorp.com/article/10986109|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "트럼프, 美 자동차 공장 신·증설 기업에 ‘10% 우대관세’…한국도 혜택받나 - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 일방적 관세 정책 발표를 다루고 있으며, 한국이 수혜 가능성만 언급될 뿐 한국-미국 간 직접적인 상호작용이나 국가급 행위자 간 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 한국 자동차 기업이 미국 투자 시 관세 인하 혜택을 받을 수 있는 긍정적 기회를 다루고 있어, GoldsteinScale +6.4의 협력적/긍정적 분류와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://worldtribune.com/china-jails-samsung-chip-engineer-for-8-years-after-he-reported-ccp-tech-theft-to-south-koreas-nis/|190|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China jails Samsung chip engineer for 8 years after he reported CCP tech theft to South Korea’s NIS – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch",
+      "text_len": 2500,
+      "paragraph_1": "by WorldTribune Staff , December 30, 2026 — Real World News",
+      "paragraph_2": "A Chinese court on Dec. 16 sentenced a former Samsung Electronics engineer to eight years in prison on espionage charges after he reported to South Korea’s National Intelligence Service (NIS) that the Chinese firm CXMT had obtained Samsung’s protected advanced chip technology.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 핵심은 중국이 삼성 엔지니어를 투옥한 사건이지만, 이는 한국-중국 두 국가 간의 직접적인 국가급 행위(위협, 제재, 군사행동 등)가 아니라 개인에 대한 사법 처벌이며, 한국 정부의 대응은 외교적 항의 수준일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 중국의 자의적 투옥, 보복 기소, 인도적 협력 거부 등으로 일관되게 부정적이며, GoldsteinScale -10"
+      }
+    },
+    "https://www.segye.com/newsView/20261230515323|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "김정은, 핵 실전 태세 강화 과시… 北·美 ‘군축 협상 초점’ 가능성 [한반도 비핵화 먹구름] | 세계일보",
+      "text_len": 2500,
+      "paragraph_1": "김정은 북한 국무위원장은 29일 최고인민회의 시정연설에서 북한의 핵보유국 지위 인정, 적대정책 철회를 전제조건으로 미국과 관계 개선 가능성을 열어뒀다.",
+      "paragraph_2": "그러나 비핵화 논의가 배제되면 북·미대화 의제가 북한의 핵·미사일 위협에 대한 미국의 안보 우려 해소와 양국 간 군사적 위협 관리에 맞춰질 가능성이 크다는 점에서, 한반도 문제의 당사자인 한국의 안보 우려가 협상에 충분히 반영되지 못할 수 있다는 점은 경계해야한다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 북한의 핵전력 강화, 비핵화 거부, 대미 협상 입장 등 북한-미국 간 사안이며, 한국-중국 간 직접 상호작용이나 한쪽이 다른 쪽을 겨냥한 행위가 없고, 중국은 북한의 우방으로만 언급될 뿐 한국과의 사건이 아닙니다. 조건2: 아니오 — 기사의 논조는 북한의 핵 강화, 비핵화 거부, 대남 적대 기조, 한국 배제 가능성 등 갈등적이고 부정적인 내용이나, CA"
+      }
+    },
+    "https://english.news.cn/20270101/65a8ef0b612d447cb8a558e9c0920668/c.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Shanghai records nearly 44 mln cross-border trips in 2026, up 2.4 pct-Xinhua",
+      "text_len": 2500,
+      "paragraph_1": "SHANGHAI, Jan. 1 (Xinhua) -- Shanghai recorded nearly 44 million cross-border trips in 2026, up 2.4 percent year on year, while foreign visitors made over 15.09 million cross-border trips through Shanghai, up 19.5 percent year on year, according to border inspection authorities.",
+      "paragraph_2": "Inbound trips by foreign visitors under visa-free policies exceeded 5 million, accounting for nearly 70 percent of total foreign arrivals. The figure comes as China has steadily eased visa rules to allow longer stays and wider travel for international visitors, currently offering unilateral visa-free entry to nationals of 50 countries, while its 240-hour visa-free transit program covers 57 countries.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 상하이의 관광 통계와 방문객 증가 추이를 다루는 것으로, 한국과 중국 정부(국가급 행위자) 간의 직접적인 상호작용이나 한쪽이 다른 쪽을 겨냥한 행위를 다루지 않으며, 한국은 단순히 방문객 출발국 통계에서 언급될 뿐입니다. 조건2: 예 — 기사의 실제 논조는 관광 활성화, 방문객 환영, 서비스 개선 등 명백히 협력적이고 긍정적인 내용이며, 이는 긍정적 코드(+3.0)"
+      }
+    },
+    "https://www.koreaherald.com/article/10985923|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Korean Air Welcomes first passengers of 2027 - The Korea Herald",
+      "text_len": 2240,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 민간 항공사(Korean Air)의 정기 항공편 운항 및 승객 환영 이벤트를 다루고 있으며, 한국과 일본 정부 간의 국가급 행위나 상호작용이 아닙니다. 조건2: 예 — 기사의 논조는 항공사의 신년 첫 운항 축하, 일본 여행객에 대한 우호적 선물 증정 등 긍정적이고 협력적인 내용으로 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.businesstoday.in/india/story/indias-defence-production-hits-record-rs1-78-lakh-crore-exports-jump-63-what-changed-in-2026-576744-2027-01-01|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "India's defence production hits record ₹1.78 lakh crore, exports jump 63%: What changed in 2026 - BusinessToday",
+      "text_len": 2500,
+      "paragraph_1": "India’s defence sector ended 2026 with a significant push towards military modernisation and self-reliance, recording its highest-ever defence production and exports while advancing plans to equip the armed forces with next-generation weapons, aircraft, naval platforms and unmanned systems.",
+      "paragraph_2": "The Ministry of Defence's year-end review highlighted record defence production of ₹1.78 lakh crore in FY26, a 15.6% increase over the previous year's ₹1.54 lakh crore. Defence exports also reached an all-time high of ₹38,424 crore, registering a 62.66% jump from ₹23,622 crore in FY25.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 인도의 국방 생산 및 수출 증가에 관한 내용이며, 한국과 일본 간의 직접적인 상호작용이나 한쪽이 다른 쪽을 겨냥한 행위가 전혀 언급되지 않았습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 검토 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://www.azernews.az/region/270235.html|150|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "North Korea announces successful test of new air defence system",
+      "text_len": 1511,
+      "paragraph_1": "North Korea has successfully tested a domestically developed air\ndefence system capable of intercepting ballistic missiles on\nDecember 16.",
+      "paragraph_2": "According to the Korean Central News Agency (KCNA), North Korean\nleader Kim Jong Un announced this during a visit to one of the\ncountry's military industrial facilities.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 북한이 남한을 겨냥한 방어 체계를 시험하고 미사일을 발사한 행위로, 남한의 안보에 직접 영향을 주는 일방적 군사행동이므로 두 국가 간 사건에 해당합니다. 조건2: 예 — 기사의 실제 내용은 북한의 미사일 시험 발사와 군사력 강화이며, 이는 갈등적/부정적 코드(GoldsteinScale: -7.2)와 일치합니다. 조건3: 예 — 부정적 논조는 북한의 미사일 발사 및 군사 시험이"
+      }
+    },
+    "https://mobile.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country|100|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "North Korea's Kim condemns US over Cuba, says nuclear weapons protect his country — Naharnet",
+      "text_len": 2500,
+      "paragraph_1": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and \"permanently cement\" the country as a nuclear weapons state, citing what he described as an international order destabilized by the \"rogue state\" United States, state media said Wednesday.",
+      "paragraph_2": "Speaking to North Korea 's rubber-stamp parliament in Pyongyang on Tuesday, Kim condemned U.S. airstrikes on Cuba as the Trump administration's latest \"tyrannical and outrageous\" use of force, following military actions in Venezuela and Iran. He used the attacks to justify his arms buildup, saying that his expanding arsenal of nuclear-capable missiles, including long-range weapons potentially capable of reaching the U.S. mainland, would protect North Korea against similar aggression.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 북한의 핵무기 확대 정책과 미국에 대한 비난을 다루고 있으며, 한국과 북한 간의 직접적인 행위(위협, 무력시위, 영토침범 등)를 다루지 않습니다. 조건2: 예 — 기사의 논조는 북한의 핵무기 확대, 군사력 증강, 미국에 대한 강경 입장 표현으로 갈등적/부정적이며, 음수 점수와 일치합니다. 조건3: 해당 없음 — 조건1이 거짓이므로 조건3을 검토할 필요가 없습니다. "
+      }
+    },
+    "https://www.segye.com/newsView/20261214519528|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "김여정, 2026년만 30건 담화 최다… 사활 건 ‘핵 문제’ 날선 반응 [2027 신년특집-‘기약’ 없는 남북 대화] | 세계일보",
+      "text_len": 2500,
+      "paragraph_1": "金 총무부장 ‘입’으로 본 남북관계 전망 2020∼2025년 65건 입장 발표해 대남·외교정책 기조 등 대외 전달 2026년엔 소재 확대·빈도 늘려 주목 한·미 연합훈련, 비핵화 등에 반발 전문가 “北 ‘적대적 두 국가’ 기조 2027년도 교착 국면 해소 어려울 듯”",
+      "paragraph_2": "‘주목할 것은 김여정의 입’ 2026년 북한의 대남, 대외 정책의 가늠자가 된 것은 김정은 국무위원장의 의지, 구상을 직접 반영한 김여정 노동당 총무부장의 담화였다. 같은 패턴이 이어질 가능성이 높다는 점에서 ‘2026 김여정 담화 분석’은 ‘2027 남북관계’를 전망하는 기준점이 될 수 있다.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 한국-북한 간 남북관계를 다루며, 북한의 김여정 담화를 통해 한국을 겨냥한 대남 정책 기조, 군사적 위협, 적대적 입장 등을 구체적으로 분석하고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 북한의 담화 발표 및 정책 입장에 대한 '분석과 보도'이며, 한국이 북한을 향해 직접 행한 위협·제재·충돌 행위는 언급되지 않습니다. 기사는 북한의 비핵화 거부, 적대적 기조 "
+      }
+    },
+    "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japan, South Korea and Europe push back against US chip export controls - Sunday World",
+      "text_len": 2500,
+      "paragraph_1": "Japan, South Korea and the European Union have voiced concerns over recent US legislation tightening semiconductor export controls on China, warning that its provisions could undermine their policy autonomy, disrupt global supply chains and hurt their own chip industries.",
+      "paragraph_2": "The US Congress has passed the Export Controls Modernisation Act of 2026 , a package of measures aimed at restricting China’s access to advanced semiconductors and related technologies. A key provision, the Match Act, seeks to bring US allies’ export controls on semiconductor manufacturing equipment into line with Washington’s restrictions. Under the legislation, Washington will assess whether their controls meet US requirements within 150 days and could impose its own restrictions if they do not.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 반도체 수출 규제에 대한 일본, 한국, EU의 우려를 다루고 있으며, 한국과 중국 간의 직접적인 국가급 행위(위협, 무력시위, 영공/영해 침범, 공개 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 미국 수출 규제에 대한 우려와 비판(부정적)이나, GDELT는 이를 한국-중국 간 \"협력적/긍정적\"(+6.4) 상호작용으로 분류했으므로"
+      }
+    },
+    "https://biz.heraldcorp.com/article/10983987|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "CDMO만으로 연 매출 5조 신기원…존 림의 ‘4E·3S’ 리더십 - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 기업(CDMO 회사)의 경영진과 비즈니스 성과에 관한 내용으로, 한국과 미국 정부/국가급 행위자 간의 국제 사건이 아닙니다. 조건2: 예 — 기사 내용은 기업의 성장과 경영 리더십에 관한 긍정적 내용으로, 협력적/긍정적 논조와 일치합니다. 최종: 아니오"
       }
     }
   }
