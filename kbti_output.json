@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:35:52.052295",
+  "generated_at": "2027-01-02T19:38:36.144448",
   "query_date": "2027-01-02",
   "total_rows": 293,
   "dates": [
@@ -1344,7 +1344,7 @@
           -2.4108,
           0.16,
           -1.8467,
-          -0.6091
+          -0.8784
         ],
         "USA_response": [
           -0.1882,
@@ -1377,7 +1377,7 @@
           -1.7614,
           -1.0546,
           -1.6931,
-          -1.1667
+          -1.9778
         ],
         "RUS_threat": [
           -1.581,
@@ -1447,11 +1447,11 @@
         ]
       },
       "carried_forward": {
-        "RUS_response": true,
         "USA_threat": true,
         "PRK_response": true,
         "PRK_threat": true,
-        "USA_response": true
+        "USA_response": true,
+        "RUS_response": true
       }
     },
     "military": {
@@ -1685,7 +1685,7 @@
           -0.1137,
           -0.0595,
           -0.0305,
-          -0.0155
+          -0.0059
         ],
         "USA_response": [
           0.0,
@@ -1718,7 +1718,7 @@
           -0.0401,
           -0.325,
           0.1666,
-          -0.1114
+          -0.0044
         ],
         "RUS_threat": [
           -0.0093,
@@ -1794,8 +1794,8 @@
         "JPN_response": 0.0,
         "CHN_threat": -0.0302,
         "CHN_response": 0.0,
-        "USA_threat": -0.0155,
-        "USA_response": -0.1114,
+        "USA_threat": -0.0059,
+        "USA_response": -0.0044,
         "RUS_threat": 0.0,
         "RUS_response": -0.6916
       },
@@ -2478,8 +2478,6 @@
       "carried_forward": {
         "RUS_response": true,
         "CHN_threat": true,
-        "USA_threat": true,
-        "USA_response": true,
         "PRK_threat": true
       }
     },
@@ -3507,9 +3505,9 @@
       "carried_forward": {
         "CHN_threat": true,
         "USA_response": true,
+        "USA_threat": true,
         "CHN_response": true,
         "JPN_threat": true,
-        "USA_threat": true,
         "PRK_threat": true,
         "RUS_threat": true
       }
@@ -4539,9 +4537,9 @@
         "RUS_response": true,
         "CHN_response": true,
         "CHN_threat": true,
+        "PRK_response": true,
         "RUS_threat": true,
-        "PRK_threat": true,
-        "PRK_response": true
+        "PRK_threat": true
       }
     },
     "cyber": {
@@ -4892,8 +4890,8 @@
     "window_days": 30,
     "run_date": "2027-01-02",
     "events": {
-      "total_events_matched": 7019,
-      "total_mentions_matched": 29289,
+      "total_events_matched": 7023,
+      "total_mentions_matched": 29309,
       "military_events": 290,
       "military_mentions": 1495,
       "supply_events": 198,
@@ -4920,7 +4918,7 @@
           "events_diplomatic": 140
         },
         "USA": {
-          "events_all": 2861,
+          "events_all": 2865,
           "events_military": 70,
           "events_supply": 49,
           "events_diplomatic": 400
@@ -4946,92 +4944,92 @@
     "audit": {
       "enabled": true,
       "date_audited": "2027-01-02",
-      "checked": 79,
+      "checked": 80,
       "flagged": 70,
       "flagged_urls": [
-        "https://www.segye.com:443/newsView/20261230515449",
-        "https://www.fnnews.com/news/202612281451410258",
-        "https://globalnews.ca/news/12209885/canada-lng-exports-october/",
-        "https://www.tt.com/artikel/30950120/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat",
-        "https://www.newspim.com/news/view/20261227000195",
-        "http://en.people.cn/n3/2026/1231/c90000-20534855.html",
-        "https://www.glas-javnosti.rs/vesti/svet/-zaharova-zahvalna-narodu-severne-koreje-evo-i-zasto",
-        "https://www.kyivpost.com/post/94295",
-        "https://worldtribune.com/china-jails-samsung-chip-engineer-for-8-years-after-he-reported-ccp-tech-theft-to-south-koreas-nis/",
-        "http://www.northkoreatimes.com/news/279534819/dprk-top-leader-strongly-condemns-us-military-attack-on-cuba",
-        "https://horseedmedia.net/iran-markabyada-shidaalka-khaliijka/430120/",
-        "https://mobile.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
-        "https://www.dailyliberal.com.au/story/9415211/n-koreas-kim-vows-nuclear-expansion-upbeat-on-trump/",
-        "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/china-squeezes-phone-making-machines-as-indias-own-tariffs-block-local-fixes/137185949",
-        "https://www.businesstimes.com.sg/international/can-pax-silica-survive-loss-its-architect-jacob-helberg",
-        "https://www.monitoruldegalati.ro/mapamond/coreea-de-nord-a-atins-un-record-istoric-de-furturi-de-criptomonede-in-2026-potrivit-rapoartelor-internationale.html",
-        "https://arynews.tv/samsung-android-laptops-appear-in-tips-app-ahead-of-expected-2027-launch",
-        "https://www.watoday.com.au/world/asia/how-a-christmas-telegram-and-an-unexpected-letter-triggered-decades-of-pain-and-hope-for-an-australian-family-20270102-p61n1j.html",
-        "https://www.koreaherald.com/article/10981678",
-        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
-        "https://vietnamnet.vn/en/vietnam-emerges-as-a-key-player-in-the-global-semiconductor-value-chain-2589220.html",
-        "https://ria.ru/20261230/kndr-2142366561.html",
-        "https://www.cubaheadlines.com/articles/349632",
-        "https://biz.heraldcorp.com/article/10986274",
-        "https://www.933thedrive.com/2026/12/31/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/",
-        "https://www.globaltimes.cn/page/202612/1376932.shtml",
-        "https://www.eurasiareview.com/30122026-us-strikes-on-cuba-dim-prospects-for-talks-with-north-korea-analysis/",
         "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270102/n-korean-leader-kim-visits-mausoleum-to-honor-late-leaders-on-new-years-day",
-        "https://www.obozrevatel.com/section-novosti-mir/news-rozvidka-ssha-kndr-modernizuye-svoyi-drony-cherez-vtraty-v-ukrayini-01-01-2027.html",
-        "https://veja.abril.com.br/mundo/a-reacao-de-kim-jong-un-ao-ataque-dos-eua-a-cuba-violacao-barbara/",
-        "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
-        "https://www.obozrevatel.com/section-novosti-mir/news-potuzhnyy-soyuznyk-kim-chen-yn-zayavyv-shcho-kndr-prodovzhyt-pidtrymuvaty-rosiyu-u-viyni-proty-ukrayiny-31-12-2026.html",
-        "https://www.koreaherald.com:443/article/10980941",
-        "https://www.aol.com/articles/stellantis-sell-stake-indiana-battery-141957000.html",
-        "https://kenya-today.com/report-mp-osoro-threatens-libel-action-against-former-deputy-president-gachagua-over-miru-tender-claims-48383/",
-        "https://www.donga.com/news/Inter/article/all/20261228/135279850/1",
-        "https://biz.heraldcorp.com/article/10986109",
-        "https://openthemagazine.com/world/explained-south-korea-can-build-a-nuclear-powered-submarine-why-does-it-need-america-to-fuel-it",
-        "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html",
-        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299102&PAGE_CD=ET001&BLCK_NO=1&CMPT_CD=T0016",
-        "https://www.perthnow.com.au/lifestyle/health-fitness/mers-cases-in-china-unusual-but-not-alarming-experts-c-23335773",
-        "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
-        "https://www.insight.co.kr/news/587765",
-        "https://news.mail.ru/politics/73666372/",
-        "https://www.koreaherald.com/article/10981000",
-        "https://www.koreaherald.com/article/10982415",
         "https://albeu.com/english/kim-jong-un-calls-u-s-attack-on-cuba-barbaric-but-leaves-door-open-to-closer-ties-with-trump/1159631/",
-        "https://www.etoday.co.kr/news/view/2665879",
-        "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/",
-        "https://www.kcrg.com/2026/12/30/more-than-700-iowans-will-get-part-hyundai-kia-settlement/",
         "https://www.vindy.com/life/lifestyles/2027/01/defectors-from-north-korea-face-perilous-journeys-in-attempts-to-reach-south-korea/",
-        "https://www.etoday.co.kr/news/view/2665136",
-        "https://www.fnnews.com/news/202701020701527926",
+        "https://news.mail.ru/politics/73666372/",
+        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299102&PAGE_CD=ET001&BLCK_NO=1&CMPT_CD=T0016",
+        "https://www.eurasiareview.com/30122026-us-strikes-on-cuba-dim-prospects-for-talks-with-north-korea-analysis/",
+        "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698",
+        "https://biz.heraldcorp.com/article/10986274",
+        "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
+        "https://www.riotimesonline.com/south-korea-wartime-operational-control-us-forces-2026/",
+        "https://www.newspim.com/news/view/20261227000195",
+        "https://www.koreatimes.co.kr/southkorea/defense/20270102/new-year-special-what-would-s-korean-led-defense-look-like-if-opcon-is-transferred",
+        "https://www.cubaheadlines.com/articles/349632",
         "https://www.blic.rs/vesti/svet/kim-dzong-un-otkrio-sta-ocekuje-od-donalda-trampa-i-odnosa-sa-sad/8w5sc6d",
-        "https://www.theepochtimes.com/us/hyundai-kia-settle-engine-fire-risk-allegations-with-50-states-and-washington-6143275",
-        "https://www.koreaherald.com/article/10980941",
-        "https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html",
-        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
-        "https://www.deccanchronicle.com/business/economics/trade-deficit-triples-in-a-decade-will-new-ftas-widen-the-gap-2017870",
-        "https://english.hani.co.kr/arti/english_edition/e_northkorea/864286.html",
-        "https://www.aljazeera.net/ebusiness/2026/12/26/%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%83%D8%B3%D8%B1",
         "https://www.openpr.com/news/4726254/kairun-offers-five-submersible-axial-flow-pump-installation",
         "https://rg.ru/2027/01/02/iuzhnokorejskie-aviakompanii-nadeiutsia-vernutsia-v-rossijskoe-nebo.html",
-        "https://www.koreatimes.co.kr/southkorea/defense/20270102/new-year-special-what-would-s-korean-led-defense-look-like-if-opcon-is-transferred",
+        "https://www.aljazeera.net/ebusiness/2026/12/26/%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%83%D8%B3%D8%B1",
+        "https://arynews.tv/samsung-android-laptops-appear-in-tips-app-ahead-of-expected-2027-launch",
+        "https://www.koreaherald.com/article/10980941",
+        "https://www.donga.com/news/Inter/article/all/20261228/135279850/1",
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+        "https://www.obozrevatel.com/section-novosti-mir/news-rozvidka-ssha-kndr-modernizuye-svoyi-drony-cherez-vtraty-v-ukrayini-01-01-2027.html",
+        "https://www.933thedrive.com/2026/12/31/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/",
         "https://www.autoweek.com/news/a74827443/chinese-cars-banned-in-the-us-through-2042/",
-        "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally",
+        "https://www.tt.com/artikel/30950120/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat",
+        "https://www.fnnews.com/news/202612281451410258",
+        "https://globalnews.ca/news/12209885/canada-lng-exports-october/",
+        "https://www.etoday.co.kr/news/view/2665879",
+        "https://vietnamnet.vn/en/vietnam-emerges-as-a-key-player-in-the-global-semiconductor-value-chain-2589220.html",
+        "https://www.businesstimes.com.sg/international/can-pax-silica-survive-loss-its-architect-jacob-helberg",
+        "https://biz.heraldcorp.com/article/10986109",
+        "https://openthemagazine.com/world/explained-south-korea-can-build-a-nuclear-powered-submarine-why-does-it-need-america-to-fuel-it",
+        "https://www.koreaherald.com/article/10981000",
+        "https://veja.abril.com.br/mundo/a-reacao-de-kim-jong-un-ao-ataque-dos-eua-a-cuba-violacao-barbara/",
+        "https://www.watoday.com.au/world/asia/how-a-christmas-telegram-and-an-unexpected-letter-triggered-decades-of-pain-and-hope-for-an-australian-family-20270102-p61n1j.html",
+        "http://www.northkoreatimes.com/news/279534819/dprk-top-leader-strongly-condemns-us-military-attack-on-cuba",
+        "https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html",
+        "https://www.perthnow.com.au/lifestyle/health-fitness/mers-cases-in-china-unusual-but-not-alarming-experts-c-23335773",
+        "https://www.koreaherald.com/article/10982415",
+        "https://www.islamicinvitationturkey.com/world-news/asia-pacific/korea/",
+        "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/",
+        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
+        "https://www.fnnews.com/news/202701020701527926",
+        "https://www.deccanchronicle.com/business/economics/trade-deficit-triples-in-a-decade-will-new-ftas-widen-the-gap-2017870",
+        "https://www.segye.com:443/newsView/20261230515449",
+        "https://www.glas-javnosti.rs/vesti/svet/-zaharova-zahvalna-narodu-severne-koreje-evo-i-zasto",
+        "https://www.kcrg.com/2026/12/30/more-than-700-iowans-will-get-part-hyundai-kia-settlement/",
+        "https://www.aol.com/articles/stellantis-sell-stake-indiana-battery-141957000.html",
+        "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/china-squeezes-phone-making-machines-as-indias-own-tariffs-block-local-fixes/137185949",
+        "https://ria.ru/20261230/kndr-2142366561.html",
+        "http://en.people.cn/n3/2026/1231/c90000-20534855.html",
+        "https://mobile.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
+        "https://www.etoday.co.kr/news/view/2665136",
         "https://news.webindia123.com/news/Articles/World/20261230/4538384.html",
         "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/trump-says-he-will-not-sign-ai-chip-bills/",
-        "https://www.islamicinvitationturkey.com/world-news/asia-pacific/korea/",
-        "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698"
+        "https://www.theepochtimes.com/us/hyundai-kia-settle-engine-fire-risk-allegations-with-50-states-and-washington-6143275",
+        "https://kenya-today.com/report-mp-osoro-threatens-libel-action-against-former-deputy-president-gachagua-over-miru-tender-claims-48383/",
+        "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
+        "https://www.insight.co.kr/news/587765",
+        "https://www.koreaherald.com/article/10981678",
+        "https://horseedmedia.net/iran-markabyada-shidaalka-khaliijka/430120/",
+        "https://worldtribune.com/china-jails-samsung-chip-engineer-for-8-years-after-he-reported-ccp-tech-theft-to-south-koreas-nis/",
+        "https://english.hani.co.kr/arti/english_edition/e_northkorea/864286.html",
+        "https://www.koreaherald.com:443/article/10980941",
+        "https://www.monitoruldegalati.ro/mapamond/coreea-de-nord-a-atins-un-record-istoric-de-furturi-de-criptomonede-in-2026-potrivit-rapoartelor-internationale.html",
+        "https://www.obozrevatel.com/section-novosti-mir/news-potuzhnyy-soyuznyk-kim-chen-yn-zayavyv-shcho-kndr-prodovzhyt-pidtrymuvaty-rosiyu-u-viyni-proty-ukrayiny-31-12-2026.html",
+        "https://www.globaltimes.cn/page/202612/1376932.shtml",
+        "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally",
+        "https://www.dailyliberal.com.au/story/9415211/n-koreas-kim-vows-nuclear-expansion-upbeat-on-trump/",
+        "https://www.kyivpost.com/post/94295"
       ],
       "corrections_applied": 27,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 7,
+      "api_calls": 1,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 13688,
-        "output_tokens": 1523,
+        "input_tokens": 1451,
+        "output_tokens": 290,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 67,
+      "cache_hits": 73,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.CHN_response",
@@ -5043,8 +5041,6 @@
         "military.CHN_threat",
         "military.PRK_threat",
         "military.RUS_response",
-        "military.USA_response",
-        "military.USA_threat",
         "overall.PRK_response",
         "overall.PRK_threat",
         "overall.RUS_response",
@@ -5058,7 +5054,7 @@
         "supply.USA_response",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 23
+      "carried_forward_count": 21
     }
   },
   "partner_names": {
@@ -5070,42 +5066,9 @@
   },
   "note": "KBTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
-    "overall": {
-      "RUS_response": [],
-      "USA_threat": [],
-      "PRK_response": [],
-      "PRK_threat": [],
-      "USA_response": [],
-      "CHN_response": [
-        {
-          "url": "https://www.koreaherald.com/article/10984560",
-          "goldstein": 1.0,
-          "mentions": 6,
-          "actor1": "SEOUL",
-          "actor2": "CHINESE",
-          "event_code": "040",
-          "title": "The unofficial businesses that thrive next to K-pop concerts - The Korea Herald",
-          "days_ago": 0
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.koreaherald.com/article/10984560",
-          "goldstein": 1.0,
-          "mentions": 6,
-          "actor1": "CHINESE",
-          "actor2": "SEOUL",
-          "event_code": "040",
-          "title": "The unofficial businesses that thrive next to K-pop concerts - The Korea Herald",
-          "days_ago": 0
-        }
-      ]
-    },
     "supply": {
       "CHN_threat": [],
       "USA_response": [],
-      "CHN_response": [],
-      "JPN_threat": [],
       "USA_threat": [],
       "JPN_response": [
         {
@@ -5119,11 +5082,15 @@
           "days_ago": 4
         }
       ],
+      "CHN_response": [],
+      "JPN_threat": [],
       "PRK_threat": [],
       "RUS_threat": []
     },
     "diplomatic": {
       "RUS_response": [],
+      "CHN_response": [],
+      "CHN_threat": [],
       "USA_threat": [
         {
           "url": "https://biz.heraldcorp.com/article/10983987",
@@ -5168,17 +5135,12 @@
           "days_ago": 4
         }
       ],
-      "CHN_response": [],
-      "CHN_threat": [],
+      "PRK_response": [],
       "RUS_threat": [],
-      "PRK_threat": [],
-      "PRK_response": []
+      "PRK_threat": []
     },
     "military": {
       "RUS_response": [],
-      "CHN_threat": [],
-      "USA_threat": [],
-      "USA_response": [],
       "PRK_response": [
         {
           "url": "https://www.azernews.az/region/270235.html",
@@ -5191,7 +5153,63 @@
           "days_ago": 1
         }
       ],
+      "USA_response": [
+        {
+          "url": "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html",
+          "goldstein": 2.8,
+          "mentions": 10,
+          "actor1": "SOUTH KOREA",
+          "actor2": "A US",
+          "event_code": "043",
+          "title": null,
+          "days_ago": 7
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "https://www.moneycontrol.com/world/south-korea-begins-nuclear-powered-submarine-programme-seeks-us-fuel-supply-article-14111712.html",
+          "goldstein": 1.9,
+          "mentions": 5,
+          "actor1": "A US",
+          "actor2": "SOUTH KOREA",
+          "event_code": "042",
+          "title": null,
+          "days_ago": 7
+        }
+      ],
+      "CHN_threat": [],
       "PRK_threat": []
+    },
+    "overall": {
+      "USA_threat": [],
+      "CHN_response": [
+        {
+          "url": "https://www.koreaherald.com/article/10984560",
+          "goldstein": 1.0,
+          "mentions": 6,
+          "actor1": "SEOUL",
+          "actor2": "CHINESE",
+          "event_code": "040",
+          "title": "The unofficial businesses that thrive next to K-pop concerts - The Korea Herald",
+          "days_ago": 0
+        }
+      ],
+      "PRK_response": [],
+      "PRK_threat": [],
+      "USA_response": [],
+      "RUS_response": [],
+      "CHN_threat": [
+        {
+          "url": "https://www.koreaherald.com/article/10984560",
+          "goldstein": 1.0,
+          "mentions": 6,
+          "actor1": "CHINESE",
+          "actor2": "SEOUL",
+          "event_code": "040",
+          "title": "The unofficial businesses that thrive next to K-pop concerts - The Korea Herald",
+          "days_ago": 0
+        }
+      ]
     }
   },
   "llm_top_articles": {
@@ -5661,19 +5679,13 @@
     }
   },
   "commentary": {
-    "ko": "미국 -> 한국 군사 채널이 어제 대비 +0.33 상승하여 +0.33을 기록했습니다. 북한의 미사일 부대 전투 태세 진입 선언과 대공 미사일 요격 성공 주장이 보도되면서 미국 측 긴장 신호가 증가한 것으로 보입니다. 다만 북한이 미국에 대해 대화의 여지를 남겼다는 보도도 있었습니다. 한-중 공급망 채널은 협력 쪽으로 -1.0 움직여 3일 전 기사 이후 값이 유지 중이며, 한-일, 한-러 관계는 측정된 변화가 없습니다.",
-    "en": "The US-toward-Korea military channel rose by +0.33 to register +0.33 compared to yesterday. Reports of North Korea's declaration to put missile units on combat alert and claims of successful anti-air missile interception appear to have driven increased US-side tension signals. However, reporting also indicated North Korea left room for dialogue with the United States. The Korea-China supply chain channel moved cooperatively by -1.0 and has remained stable since reporting three days ago, while Korea-Japan and Korea-Russia relations show no measured changes.",
+    "ko": "미국 -> 한국 군사 채널이 어제 대비 +0.33 상승하여 +0.33을 기록했다. 김정은의 미국 비난에 대한 미국의 긍정적 평가 보도가 긴장을 높였다. 한국 -> 중국 전체 채널은 2일 전 한국의 농식품 수출 지원 협력 보도 이후 협력 방향으로 이동했으며, 현재 값이 유지되고 있다. 한국 -> 미국 전체 채널과 한국 -> 북한 외교 채널은 최근 수일간의 보도 이후 현재 값이 유지되는 상태다.",
+    "en": "The US-toward-Korea military channel rose +0.33 from yesterday to +0.33. Reports of US positive assessment of Kim Jong-un's criticism of America drove tension higher. The Korea-toward-China overall channel has moved in a cooperative direction following reporting 2 days ago of South Korean agricultural export support cooperation, with current values maintained. The Korea-toward-US overall channel and Korea-toward-North Korea diplomatic channel remain at current levels following reporting over recent days.",
     "sources": [
       {
-        "url": "https://www.ibtimes.co.uk/north-korea-new-icbm-units-combat-alert-january-1841839",
-        "title": "Kim Says Two North Korean Missile Units Will Enter Combat Alert in January After Condemning US Strikes on Cuba | IBTimes UK",
-        "actor1": "북한",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.koreaherald.com/article/10985967",
-        "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception - The Korea Herald",
-        "actor1": "북한",
+        "url": "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698",
+        "title": "Nordkoreas Machthaber Kim lobt Trump - Südkorea \"Feindstaat\" - SN.at",
+        "actor1": "미국",
         "actor2": "한국"
       },
       {
@@ -5683,44 +5695,14 @@
         "actor2": "한국"
       },
       {
-        "url": "https://www.kmib.co.kr/article/20261230501841",
-        "title": "金 “韓 추악한 실체 불가역적 소거” 철벽⋯ 美엔 대화 여지 - 국민일보",
-        "actor1": "북한",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.kmib.co.kr/article/20261230501460",
-        "title": "김정은 “韓 추악한 실체 불가역적 소거”…韓엔 철벽, 美엔 여지 - 국민일보",
-        "actor1": "북한",
-        "actor2": "한국"
-      },
-      {
         "url": "https://biz.heraldcorp.com/article/10985522",
         "title": "13㎞씩 오가던 수출 상담 한곳에서…中 ‘K-마루’로 농식품 수출 지원 - 헤럴드경제",
         "actor1": "한국",
         "actor2": "중국"
-      },
-      {
-        "url": "https://www.sn.at/politik/weltpolitik/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat-art-691698",
-        "title": "Nordkoreas Machthaber Kim lobt Trump - Südkorea \"Feindstaat\" - SN.at",
-        "actor1": "미국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.tt.com/artikel/30950120/nordkoreas-machthaber-kim-lobt-trump-suedkorea-feindstaat",
-        "title": "Nordkoreas Machthaber Kim lobt Trump - Südkorea \"Feindstaat\" | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt.com",
-        "actor1": "미국",
-        "actor2": "한국"
-      },
-      {
-        "url": "https://www.koreaherald.com/article/10984871",
-        "title": "N. Korea's Kim vows 'unshakable' support for Putin ahead of new year - The Korea Herald",
-        "actor1": "러시아",
-        "actor2": "한국"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2027-01-02T12:37:48.326215",
+    "generated_at": "2027-01-02T19:39:31.628011",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }

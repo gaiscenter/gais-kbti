@@ -1,20 +1,20 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T12:37:43.409656",
+ "generated_at": "2027-01-02T19:39:27.570405",
  "codebook_fingerprint": "97aafd3a77dd1321",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 24,
- "n_coded": 24,
- "n_relevant": 1,
+ "n_articles": 25,
+ "n_coded": 25,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 18,
+  "api_calls": 1,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11762,
-  "cache_read": 199954,
-  "input_uncached": 3349,
+  "cache_read": 0,
+  "input_uncached": 84,
   "folded": 0
  },
  "articles": {
@@ -190,6 +190,18 @@
    },
    "mentions": 1,
    "title": "美 이란 공격 재개에 시민단체 \"국제법 유린한 명백한 침략행위\" | 연합뉴스"
+  },
+  "https://www.riotimesonline.com/south-korea-wartime-operational-control-us-forces-2026/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "PRK",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 10,
+   "title": "Why South Korea Wants Wartime Command Back From the US"
   }
  }
 }
